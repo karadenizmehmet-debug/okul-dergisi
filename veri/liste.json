@@ -1,0 +1,219 @@
+{
+ "okullar": [
+  {
+   "id": "sck",
+   "kisa": "Şehit Coşkun Karabulut İHO",
+   "ad": "Şehit Coşkun Karabulut İmam Hatip Ortaokulu",
+   "yer": "Akşehir, Konya",
+   "dergi": "Maya",
+   "tur": "Öğrenci dergisi",
+   "adres": "Yarenler Mahallesi, Küçükağa Sokak No: 29, Akşehir, Konya",
+   "tel": "0332 813 79 67",
+   "site": "sehitcoskunkarabulutiho.meb.k12.tr",
+   "mudurAd": "Ad Soyad",
+   "mudurGorev": "Okul Müdürü",
+   "editorAd": "Ad Soyad",
+   "editorGorev": "Editör",
+   "kunye": [
+    [
+     "Sahibi",
+     "Okul Müdürlüğü adına Ad Soyad"
+    ],
+    [
+     "Genel yayın yönetmeni",
+     "Ad Soyad"
+    ],
+    [
+     "Yazı işleri müdürü",
+     "Ad Soyad"
+    ],
+    [
+     "Editör",
+     "Ad Soyad"
+    ],
+    [
+     "Yayın kurulu",
+     "Ad Soyad, Ad Soyad, Ad Soyad, Ad Soyad"
+    ],
+    [
+     "Düzelti",
+     "Türkçe Zümresi"
+    ],
+    [
+     "Öğrenci muhabirler",
+     "Ad Soyad 6-A, Ad Soyad 7-A, Ad Soyad 7-B, Ad Soyad 8-A"
+    ],
+    [
+     "Fotoğraf",
+     "Ad Soyad"
+    ],
+    [
+     "Tasarım ve dijital yayın",
+     "Mehmet Karadeniz, 2026-2027"
+    ],
+    [
+     "Baskı",
+     "Matbaa adı, Akşehir, Ocak 2027"
+    ]
+   ],
+   "kunyeNot": "Yılda iki kez yayımlanır, ücretsizdir. Öğrenci yazı, resim ve fotoğrafları veli izniyle kullanılır. Yazıların sorumluluğu yazarlarına aittir. Bu sayı taslaktır: fotoğraflar, “Ad Soyad” geçen yerler ve metinlerin çoğu örnektir.",
+   "adBolum": "Şehidimiz",
+   "adBaslik": "Şehit Coşkun Karabulut",
+   "adGiris": "Okulumuzun kapısında onun adı yazıyor. Bu sayfaları onu tanımak ve tanıtmak için ayırdık.",
+   "adMetin": [
+    "Bu bölümün metni şehidimizin ailesinden, silah arkadaşlarından ve okul arşivinden alınacak bilgilerle yazılacak. İlk paragraf nerede doğduğunu, nasıl bir ailede büyüdüğünü anlatacak.",
+    "İkinci paragraf okul yıllarına ayrıldı. Öğretmenlerinin ve arkadaşlarının hatırladıkları burada, onların kendi cümleleriyle yer alacak.",
+    "Üçüncü paragraf mesleğe girişini, görev yaptığı yerleri ve şehadetini anlatacak. Tarihler ve yer adları yayımdan önce ailesine okutulacak.",
+    "Son paragraf adının okulumuza verilişine ayrıldı. O günden bir fotoğraf varsa bu sayfaya eklenecek."
+   ],
+   "adSoz": "Ailesinden bir cümle bu alana gelecek.",
+   "adBilgi": [
+    [
+     "Doğum yeri ve tarihi",
+     "Aileden alınacak"
+    ],
+    [
+     "Görevi",
+     "Aileden alınacak"
+    ],
+    [
+     "Şehadet yeri ve tarihi",
+     "Aileden alınacak"
+    ]
+   ],
+   "g": {
+    "mudur": {
+     "src": "gorsel/portre3.jpg"
+    },
+    "editor": {
+     "src": "gorsel/portre1.jpg"
+    }
+   },
+   "zaman": "2026-12-10T19:30:00Z"
+  },
+  {
+   "id": "aliakkanat",
+   "kisa": "Karahüyük Ali Akkanat Ortaokulu",
+   "ad": "Karahüyük Ali Akkanat Ortaokulu",
+   "yer": "Akşehir, Konya",
+   "dergi": "",
+   "tur": "Öğrenci dergisi",
+   "adres": "",
+   "tel": "",
+   "site": "",
+   "mudurAd": "",
+   "mudurGorev": "Okul Müdürü",
+   "editorAd": "",
+   "editorGorev": "Editör",
+   "kunye": [
+    [
+     "Sahibi",
+     ""
+    ],
+    [
+     "Genel yayın yönetmeni",
+     ""
+    ],
+    [
+     "Yazı işleri müdürü",
+     ""
+    ],
+    [
+     "Yayın kurulu",
+     ""
+    ],
+    [
+     "Düzelti",
+     ""
+    ],
+    [
+     "Fotoğraf",
+     ""
+    ],
+    [
+     "Tasarım ve dijital yayın",
+     "Mehmet Karadeniz, 2026-2027"
+    ],
+    [
+     "Baskı",
+     ""
+    ]
+   ],
+   "kunyeNot": "Öğrenci yazı, resim ve fotoğrafları veli izniyle kullanılır.",
+   "adBolum": "Okulumuzun adı",
+   "adBaslik": "",
+   "adGiris": "",
+   "adMetin": [],
+   "adSoz": "",
+   "adBilgi": [],
+   "g": {},
+   "zaman": "2026-12-10T19:30:00Z"
+  },
+  {
+   "id": "nahcivani",
+   "kisa": "Nimetullah Nahçivani İHO",
+   "ad": "Nimetullah Nahçivani İmam Hatip Ortaokulu",
+   "yer": "Akşehir, Konya",
+   "dergi": "",
+   "tur": "Öğrenci dergisi",
+   "adres": "",
+   "tel": "",
+   "site": "",
+   "mudurAd": "",
+   "mudurGorev": "Okul Müdürü",
+   "editorAd": "",
+   "editorGorev": "Editör",
+   "kunye": [
+    [
+     "Sahibi",
+     ""
+    ],
+    [
+     "Genel yayın yönetmeni",
+     ""
+    ],
+    [
+     "Yazı işleri müdürü",
+     ""
+    ],
+    [
+     "Yayın kurulu",
+     ""
+    ],
+    [
+     "Düzelti",
+     ""
+    ],
+    [
+     "Fotoğraf",
+     ""
+    ],
+    [
+     "Tasarım ve dijital yayın",
+     "Mehmet Karadeniz, 2026-2027"
+    ],
+    [
+     "Baskı",
+     ""
+    ]
+   ],
+   "kunyeNot": "Öğrenci yazı, resim ve fotoğrafları veli izniyle kullanılır.",
+   "adBolum": "Okulumuzun adı",
+   "adBaslik": "",
+   "adGiris": "",
+   "adMetin": [],
+   "adSoz": "",
+   "adBilgi": [],
+   "g": {},
+   "zaman": "2026-12-10T19:30:00Z"
+  }
+ ],
+ "sayilar": [
+  {
+   "okul": "sck",
+   "no": 1,
+   "tarih": "Ocak 2027",
+   "zaman": "2026-12-10T19:30:00Z"
+  }
+ ]
+}
