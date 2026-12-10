@@ -16,7 +16,7 @@ const ikili=(p,e,c='')=>L(p,e,([a,b])=>`<p><b>${kac(a)}</b>${kac(b)}</p>`,c);
 const D=(p,e)=>iz(p,'d',e,()=>al(p).map(d=>`<div>${kac(d)||'&nbsp;'}</div>`).join(''),'div');
 /* görsel çerçevesi: 'o:ad' okula, 'ad' sayıya ait */
 const gor=s=>s.startsWith('o:')?I.o.g?.[s.slice(2)]:I.g?.[s];
-const kaynak=s=>s?.startsWith('img:')?RES.get(s)||'':/^(gorsel|veri)\/[\w./-]+$/.test(s||'')?s:'';
+const kaynak=s=>RES.has(s)?RES.get(s):s?.startsWith('img:')?'':/^(gorsel|veri)\/[\w./-]+$/.test(s||'')?s:'';
 const G=(s,e,alt='')=>{const v=gor(s),u=kaynak(v?.src),z=v?.src==='cizim:egri';return`<div class="cer${u||z?'':' bos'}" data-g="${s}" data-e="${kac(e)}"${duzen?` tabindex="0" role="button" aria-label="${kac(e)}"`:''}>${z?egri():u?`<img src="${u}" alt="${kac(alt||e)}" style="object-position:${+v.x||(v.x===0?0:50)}% ${+v.y||(v.y===0?0:50)}%">`:duzen?`<span><b>+</b>${kac(e)}</span>`:''}</div>`};
 const varG=s=>duzen||!!gor(s)?.src,varY=p=>duzen||dolu(al(p));
 const bayrak=()=>{let d='';for(let i=0;i<10;i++){const a=Math.PI+i*Math.PI/5,r=i%2?12.5*.382:12.5;d+=(i?'L':'M')+(72.083+r*Math.cos(a)).toFixed(2)+' '+(50+r*Math.sin(a)).toFixed(2)}return`<svg viewBox="0 0 150 100" role="img" aria-label="Türk bayrağı"><rect width="150" height="100" fill="#E30A17"/><circle cx="50" cy="50" r="25" fill="#fff"/><circle cx="56.25" cy="50" r="20" fill="#E30A17"/><path d="${d}Z" fill="#fff"/></svg>`};

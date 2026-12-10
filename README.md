@@ -12,3 +12,15 @@ Adres: https://karadenizmehmet-debug.github.io/okul-dergisi/
 Yazı tipleri: Libre Franklin, Source Serif 4, Barlow Condensed (SIL Open Font License 1.1).
 
 © Mehmet Karadeniz, 2026-2027
+
+## Sohbetten içerik ekleme
+
+Panel ile repo aynı anda değişebilir; panel iki tarafı alan alan birleştirir, aynı alanda çakışma olursa paneldeki kalır. Repodan elle değişiklik yaparken:
+
+1. Önce `git pull`.
+2. Yazılar `veri/<okul>-<no>.json` içinde. Okula ait bilgiler (künye, müdür, editör, 6-7. sayfalar) `veri/liste.json` içindeki okulda.
+3. Görseller en çok 2600 piksel JPG olarak `veri/<okul>-<no>/` altına, yolu `g.<çerçeve>.src` alanına. Dosya adı küçük harf, rakam, `-`.
+4. Sayının `zaman` alanını hem kendi dosyasında hem `veri/liste.json` satırında aynı yeni UTC zamanına getir (okul değiştiyse okulun `zaman` alanını da). Bu yapılmazsa cihazlar yeniliği görmez.
+5. `veri/ilk/` klasörüne dokunma: v0.3.0 taslaklarını birleştirmek için gerekli.
+
+Sayfa ve alan adlarının karşılığı `js/sayfalar.js` içinde (`T('alan')`, `M('alan')`, `R(..., 'çerçeve')`).
