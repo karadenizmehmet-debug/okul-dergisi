@@ -28,7 +28,7 @@ const saklaO=async o=>{if(!o.degisti){o.temel=o.yayin||'';if(ASIL.has(o.id))o.ta
 /* fotoğraf: yönünü düzelt, baskıya yetecek boya küçült */
 const resimEkle=async f=>{if(!f.type.startsWith('image/'))throw Error('Bu dosya bir görsel değil.');let b;try{b=await createImageBitmap(f,{imageOrientation:'from-image'})}catch{throw Error('Bu görsel açılamadı. JPG veya PNG olarak dene.')}
  const o=Math.min(1,2600/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*o);c.height=Math.round(b.height*o);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.imageSmoothingQuality='high';x.drawImage(b,0,0,c.width,c.height);
- const j=await new Promise(t=>c.toBlob(t,'image/jpeg',.87)),id=Date.now().toString(36)+Math.random().toString(36).slice(2,7);await yazR(id,j);RES.set('img:'+id,URL.createObjectURL(j));return{src:'img:'+id,x:50,y:50,kucuk:Math.max(b.width,b.height)<1200}};
+ const j=await new Promise(t=>c.toBlob(t,'image/jpeg',.87)),id=Date.now().toString(36)+Math.random().toString(36).slice(2,7);await yazR(id,j);RES.set('img:'+id,URL.createObjectURL(j));return{src:'img:'+id,x:50,y:50,pw:c.width,ph:c.height,kucuk:Math.max(b.width,b.height)<1200}};
 const b64=b=>new Promise((t,r)=>{const f=new FileReader;f.onload=()=>t(f.result);f.onerror=()=>r(f.error);f.readAsDataURL(b)});
 const imgler=n=>Object.values(n?.g||{}).filter(g=>g?.src?.startsWith('img:'));
 /* yedek: tek dosyada metin + görsel */

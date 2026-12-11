@@ -68,18 +68,26 @@
    "g": {
     "mudur": {
      "src": "gorsel/yanki/mudur.jpg",
-     "y": 40
+     "y": 40,
+     "pw": 960,
+     "ph": 540
     },
     "ad": {
      "src": "gorsel/yanki/sehit.jpg",
-     "y": 30
+     "y": 30,
+     "pw": 225,
+     "ph": 225
     },
     "logo": {
-     "src": "gorsel/yanki/logo.jpg"
+     "src": "gorsel/yanki/logo.jpg",
+     "pw": 257,
+     "ph": 384
     },
     "kadro": {
      "src": "gorsel/yanki/kadro.jpg",
-     "y": 55
+     "y": 55,
+     "pw": 738,
+     "ph": 506
     }
    },
    "zaman": "2026-12-11T12:00:00Z",

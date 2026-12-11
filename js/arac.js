@@ -44,6 +44,6 @@ const icindekiler=()=>[[4,'Editörden','editorBaslik'],[5,'Müdürümüzden','mu
 const sigdir=kok=>{kok.querySelectorAll('.sg').forEach(e=>{const z=e.firstElementChild;if(!z)return;let o=1;z.style.zoom='';const h=()=>z.getBoundingClientRect().height,H=e.getBoundingClientRect().height,en=z.scrollWidth>z.clientWidth+2;if(!H)return;
   const tas=()=>h()>H*1.012||z.scrollWidth>z.clientWidth+2,az=e.matches('.b1')?.4:.66;while(tas()&&o>az){o-=.03;z.style.zoom=o}
   /* kısa metin sayfada kaybolmasın: okuma metnini biraz büyüt */
-  if(o===1&&!en&&z.querySelector('.metin:is(.buyuk,.iri,.rop):not(.bos)'))while(h()<H*.86&&o<1.2){o+=.03;z.style.zoom=o;if(tas()){o-=.03;z.style.zoom=o;break}}
+  const by=e.matches('.buyut');if(o===1&&!en&&(by||z.querySelector('.metin:is(.buyuk,.iri,.rop):not(.bos)')))while(h()<H*(by?.95:.86)&&o<(by?1.25:1.2)){o+=.03;z.style.zoom=o;if(tas()){o-=.03;z.style.zoom=o;break}}
   e.classList.toggle('tasti',h()>H*1.012)});
  kok.querySelectorAll('[data-en]').forEach(e=>{const z=e.firstElementChild;z.style.fontSize='';const c=getComputedStyle(e),w=z.getBoundingClientRect().width,W=e.getBoundingClientRect().width*(1-(parseFloat(c.paddingLeft)+parseFloat(c.paddingRight))/(e.offsetWidth||1));if(w>W)z.style.fontSize=Math.floor(W/w*96)+'%'})};

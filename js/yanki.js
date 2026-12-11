@@ -52,7 +52,7 @@ const YP=[
  {t:()=>al('kuranBaslik'),f:()=>YS(27,YZ('#FFFAEE')+K(10,8,190,282,KUR(),'bilgi1'))},
  {f:()=>YS(28,YZ('#B65A55')+YB(-3,-3,216,96,'#FBF4E4')+YK(13,4,T('o.dergi','Dergi adı'),'ymark',160)+K(13,49.5,180,0,T('kapakSoz','Kapak sözü'),'ysoz')+K(13,60.5,180,0,T('o.kapakAlt','Kapakta okulun adı'),'yokul')+`<div class="k ylogo buyuk" style="${mm(77,118,56,87)}">${G('o:logo','Okul logosu')}</div>`+K(15,222,180,0,`${kac(I.o.ad)}<br>${T('o.yer','İlçe, il')}`,'yarka')+K(15,262,180,0,`${kac(I.tarih)}, Sayı ${I.no}`,'yarka2'),'kapak')}
 ];
-const YTOC=()=>{const o=[];YP.forEach((p,i)=>{if(!p.t)return;const a=String(p.t()||'').trim();if(!a)return;const s=o.at(-1);if(s&&s.a===a&&s.b===i)s.b=i+1;else o.push({a,s:i+1,b:i+1})});return o.map(x=>[x.s===x.b?x.s-2:`${x.s-2}-${x.b-2}`,a(x.a),x.s]);function a(s){return s.toLocaleUpperCase('tr')}};
+const YTOC=(L=TASARIM[I?.tasarim]?.liste?YP:GPM)=>{const o=[];L.forEach((p,i)=>{if(!p.t)return;const a=String(p.t()||'').trim();if(!a)return;const s=o.at(-1);if(s&&s.a===a&&s.b===i)s.b=i+1;else o.push({a,s:i+1,b:i+1})});return o.map(x=>[x.s===x.b?x.s-2:`${x.s-2}-${x.b-2}`,a(x.a),x.s]);function a(s){return s.toLocaleUpperCase('tr')}};
 /* telefonda okuma */
 const yOKU=()=>{const Y=(id,k,ic,v=true)=>Bl(id,k,ic,'',v),P=(p,e)=>varY(p)?YM(p,e):'',FG=(s,e,p)=>F(s,e,p),i14=[...Array(14).keys()],e17=[...Array(17).keys()];
  return`<div id="okuic" ${ozn()}>

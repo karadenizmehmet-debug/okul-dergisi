@@ -281,173 +281,277 @@
   "kapak": {
    "src": "gorsel/yanki/kapak.jpg",
    "x": 50,
-   "y": 55
+   "y": 55,
+   "pw": 1400,
+   "ph": 789
   },
   "icfoto": {
    "src": "gorsel/yanki/icindekiler.jpg",
    "x": 78,
-   "y": 50
+   "y": 50,
+   "pw": 1600,
+   "ph": 900
   },
   "mars": {
    "src": "gorsel/yanki/mars.jpg",
    "x": 30,
-   "y": 50
+   "y": 50,
+   "pw": 2000,
+   "ph": 1333
   },
   "siir0": {
    "src": "gorsel/yanki/karakas.jpg",
    "x": 55,
-   "y": 40
+   "y": 40,
+   "pw": 1167,
+   "ph": 778
   },
   "ok0": {
-   "src": "gorsel/yanki/okul00.jpg"
+   "src": "gorsel/yanki/okul00.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok1": {
-   "src": "gorsel/yanki/okul01.jpg"
+   "src": "gorsel/yanki/okul01.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok2": {
-   "src": "gorsel/yanki/okul02.jpg"
+   "src": "gorsel/yanki/okul02.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok3": {
-   "src": "gorsel/yanki/okul03.jpg"
+   "src": "gorsel/yanki/okul03.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok4": {
-   "src": "gorsel/yanki/okul04.jpg"
+   "src": "gorsel/yanki/okul04.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok5": {
-   "src": "gorsel/yanki/okul05.jpg"
+   "src": "gorsel/yanki/okul05.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok6": {
-   "src": "gorsel/yanki/okul06.jpg"
+   "src": "gorsel/yanki/okul06.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok7": {
-   "src": "gorsel/yanki/okul07.jpg"
+   "src": "gorsel/yanki/okul07.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok8": {
-   "src": "gorsel/yanki/okul08.jpg"
+   "src": "gorsel/yanki/okul08.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok9": {
-   "src": "gorsel/yanki/okul09.jpg"
+   "src": "gorsel/yanki/okul09.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok10": {
-   "src": "gorsel/yanki/okul10.jpg"
+   "src": "gorsel/yanki/okul10.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok11": {
-   "src": "gorsel/yanki/okul11.jpg"
+   "src": "gorsel/yanki/okul11.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok12": {
-   "src": "gorsel/yanki/okul12.jpg"
+   "src": "gorsel/yanki/okul12.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "ok13": {
-   "src": "gorsel/yanki/okul13.jpg"
+   "src": "gorsel/yanki/okul13.jpg",
+   "pw": 1114,
+   "ph": 743
   },
   "turkce": {
    "src": "gorsel/yanki/gungor.jpg",
    "x": 60,
-   "y": 40
+   "y": 40,
+   "pw": 1114,
+   "ph": 743
   },
   "etk0": {
-   "src": "gorsel/yanki/etk00.jpg"
+   "src": "gorsel/yanki/etk00.jpg",
+   "pw": 960,
+   "ph": 541
   },
   "etk1": {
-   "src": "gorsel/yanki/etk01.jpg"
+   "src": "gorsel/yanki/etk01.jpg",
+   "pw": 640,
+   "ph": 480
   },
   "etk2": {
-   "src": "gorsel/yanki/etk02.jpg"
+   "src": "gorsel/yanki/etk02.jpg",
+   "pw": 1024,
+   "ph": 768
   },
   "etk3": {
-   "src": "gorsel/yanki/etk03.jpg"
+   "src": "gorsel/yanki/etk03.jpg",
+   "pw": 820,
+   "ph": 615
   },
   "etk4": {
-   "src": "gorsel/yanki/etk04.jpg"
+   "src": "gorsel/yanki/etk04.jpg",
+   "pw": 615,
+   "ph": 461
   },
   "etk5": {
-   "src": "gorsel/yanki/etk05.jpg"
+   "src": "gorsel/yanki/etk05.jpg",
+   "pw": 1000,
+   "ph": 750
   },
   "etk6": {
-   "src": "gorsel/yanki/etk06.jpg"
+   "src": "gorsel/yanki/etk06.jpg",
+   "pw": 820,
+   "ph": 615
   },
   "etk7": {
-   "src": "gorsel/yanki/etk07.jpg"
+   "src": "gorsel/yanki/etk07.jpg",
+   "pw": 640,
+   "ph": 360
   },
   "etk8": {
-   "src": "gorsel/yanki/etk08.jpg"
+   "src": "gorsel/yanki/etk08.jpg",
+   "pw": 600,
+   "ph": 450
   },
   "etk9": {
-   "src": "gorsel/yanki/etk09.jpg"
+   "src": "gorsel/yanki/etk09.jpg",
+   "pw": 1024,
+   "ph": 577
   },
   "etk10": {
-   "src": "gorsel/yanki/etk10.jpg"
+   "src": "gorsel/yanki/etk10.jpg",
+   "pw": 615,
+   "ph": 346
   },
   "etk11": {
-   "src": "gorsel/yanki/etk11.jpg"
+   "src": "gorsel/yanki/etk11.jpg",
+   "pw": 1536,
+   "ph": 1024
   },
   "etk12": {
-   "src": "gorsel/yanki/etk12.jpg"
+   "src": "gorsel/yanki/etk12.jpg",
+   "pw": 820,
+   "ph": 462
   },
   "etk13": {
-   "src": "gorsel/yanki/etk13.jpg"
+   "src": "gorsel/yanki/etk13.jpg",
+   "pw": 640,
+   "ph": 480
   },
   "etk14": {
-   "src": "gorsel/yanki/etk14.jpg"
+   "src": "gorsel/yanki/etk14.jpg",
+   "pw": 615,
+   "ph": 461
   },
   "etk15": {
-   "src": "gorsel/yanki/etk15.jpg"
+   "src": "gorsel/yanki/etk15.jpg",
+   "pw": 640,
+   "ph": 480
   },
   "etk16": {
-   "src": "gorsel/yanki/etk16.jpg"
+   "src": "gorsel/yanki/etk16.jpg",
+   "pw": 615,
+   "ph": 461
   },
   "hikaye": {
    "src": "gorsel/yanki/deniz.jpg",
-   "y": 60
+   "y": 60,
+   "pw": 1332,
+   "ph": 901
   },
   "kitap0": {
-   "src": "gorsel/yanki/kitap1.jpg"
+   "src": "gorsel/yanki/kitap1.jpg",
+   "pw": 717,
+   "ph": 404
   },
   "kitap1": {
-   "src": "gorsel/yanki/kitap2.jpg"
+   "src": "gorsel/yanki/kitap2.jpg",
+   "pw": 717,
+   "ph": 404
   },
   "kitap2": {
-   "src": "gorsel/yanki/kitap3.jpg"
+   "src": "gorsel/yanki/kitap3.jpg",
+   "pw": 717,
+   "ph": 404
   },
   "siir1": {
    "src": "gorsel/yanki/orman.jpg",
-   "x": 40
+   "x": 40,
+   "pw": 2000,
+   "ph": 1334
   },
   "anla": {
    "src": "gorsel/yanki/sema.jpg",
-   "y": 35
+   "y": 35,
+   "pw": 858,
+   "ph": 573
   },
   "sanal": {
    "src": "gorsel/yanki/pekmezci.jpg",
-   "y": 30
+   "y": 30,
+   "pw": 615,
+   "ph": 591
   },
   "sanal1": {
-   "src": "gorsel/yanki/oyun1.jpg"
+   "src": "gorsel/yanki/oyun1.jpg",
+   "pw": 615,
+   "ph": 461
   },
   "sanal2": {
-   "src": "gorsel/yanki/oyun2.jpg"
+   "src": "gorsel/yanki/oyun2.jpg",
+   "pw": 615,
+   "ph": 461
   },
   "tarih": {
    "src": "gorsel/yanki/okur.jpg",
-   "y": 35
+   "y": 35,
+   "pw": 743,
+   "ph": 1114
   },
   "gul0": {
-   "src": "gorsel/yanki/gul1.jpg"
+   "src": "gorsel/yanki/gul1.jpg",
+   "pw": 297,
+   "ph": 400
   },
   "gul1": {
-   "src": "gorsel/yanki/gul2.jpg"
+   "src": "gorsel/yanki/gul2.jpg",
+   "pw": 516,
+   "ph": 602
   },
   "gul2": {
-   "src": "gorsel/yanki/gul3.jpg"
+   "src": "gorsel/yanki/gul3.jpg",
+   "pw": 589,
+   "ph": 390
   },
   "gul3": {
-   "src": "gorsel/yanki/gul4.jpg"
+   "src": "gorsel/yanki/gul4.jpg",
+   "pw": 360,
+   "ph": 377
   },
   "gul4": {
-   "src": "gorsel/yanki/gul5.jpg"
+   "src": "gorsel/yanki/gul5.jpg",
+   "pw": 384,
+   "ph": 363
   },
   "gul5": {
-   "src": "gorsel/yanki/gul6.jpg"
+   "src": "gorsel/yanki/gul6.jpg",
+   "pw": 368,
+   "ph": 368
   }
  },
  "zaman": "2026-12-11T19:30:00Z"
