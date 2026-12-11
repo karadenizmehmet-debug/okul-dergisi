@@ -439,12 +439,6 @@
   "bulmaca": {
    "src": "gorsel/yanki/bulmaca.jpg"
   },
-  "matematik": {
-   "src": "gorsel/yanki/matematik.jpg"
-  },
-  "iman": {
-   "src": "gorsel/yanki/iman.jpg"
-  },
   "kuran": {
    "src": "gorsel/yanki/kuran.jpg"
   },
@@ -467,5 +461,5 @@
    "src": "gorsel/yanki/gul6.jpg"
   }
  },
- "zaman": "2026-12-11T12:00:00Z"
+ "zaman": "2026-12-11T13:00:00Z"
 }
