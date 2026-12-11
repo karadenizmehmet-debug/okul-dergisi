@@ -1,0 +1,399 @@
+{
+ "okul": "sck",
+ "no": 1,
+ "tarih": "Ocak 2027",
+ "yil": "2026-2027",
+ "tasarim": "kolaj",
+ "renk": "kiremit",
+ "g": {
+  "kapak": {
+   "src": "gorsel/kapak.jpg"
+  },
+  "h0": {
+   "src": "gorsel/sahne.jpg"
+  },
+  "h1": {
+   "src": "gorsel/bahce.jpg"
+  },
+  "h2": {
+   "src": "gorsel/konuk.jpg"
+  },
+  "h3": {
+   "src": "gorsel/avlu.jpg"
+  },
+  "h4": {
+   "src": "gorsel/anma.jpg"
+  },
+  "foto0": {
+   "src": "gorsel/salon.jpg",
+   "x": 50,
+   "y": 50
+  },
+  "foto1": {
+   "src": "gorsel/cicek.jpg"
+  },
+  "foto2": {
+   "src": "gorsel/konuk.jpg"
+  },
+  "rop": {
+   "src": "gorsel/portre2.jpg",
+   "x": 50,
+   "y": 20
+  },
+  "rop2": {
+   "src": "gorsel/sinif.jpg",
+   "x": 78,
+   "y": 50
+  },
+  "konu": {
+   "src": "gorsel/hoca.jpg"
+  },
+  "konu2": {
+   "src": "gorsel/kapak.jpg",
+   "x": 100,
+   "y": 38
+  },
+  "oyku": {
+   "src": "gorsel/raf.jpg"
+  },
+  "oyku2": {
+   "src": "gorsel/arka.jpg",
+   "x": 50,
+   "y": 90
+  },
+  "bilim": {
+   "src": "cizim:egri"
+  },
+  "bilim2": {
+   "src": "gorsel/kapak.jpg",
+   "x": 50,
+   "y": 84
+  },
+  "r0": {
+   "src": "gorsel/resim1.jpg"
+  },
+  "r1": {
+   "src": "gorsel/resim2.jpg"
+  },
+  "r2": {
+   "src": "gorsel/resim3.jpg"
+  },
+  "r3": {
+   "src": "gorsel/resim4.jpg"
+  },
+  "r4": {
+   "src": "gorsel/resim5.jpg"
+  },
+  "r5": {
+   "src": "gorsel/resim6.jpg"
+  },
+  "arka": {
+   "src": "gorsel/arka.jpg"
+  }
+ },
+ "kapakBaslik": "Ya tutarsa?",
+ "kapakAlt": "Nasreddin Hoca’nın göle çaldığı maya bize ne anlatıyor?",
+ "kapakYan": [
+  [
+   "Röportaj",
+   "Öğretmenimizle bir teneffüs"
+  ],
+  [
+   "Bilim",
+   "Yoğurt nasıl tutar?"
+  ],
+  [
+   "Öykü",
+   "Kütüphanedeki kaşık"
+  ]
+ ],
+ "editorBaslik": "Bir derginin ilk sayısı nasıl çıkar?",
+ "editorMetin": [
+  "Merhaba,",
+  "Elinizde tuttuğunuz dergi bir teneffüste başladı. Üç öğrenci, öğretmenler odasının kapısını çalıp “Bizim niye dergimiz yok?” diye sordu. İyi bir cevabımız yoktu. Onun yerine bir kutu koyduk, üstüne “Yazını buraya bırak” yazdık.",
+  "İlk hafta kutudan iki şiir ile bir yemekhane menüsü çıktı. İkinci hafta kutu doldu. Yazıları okuduk, seçtik, düzelttik, bazılarını geri gönderip “Biraz daha anlat” dedik. En çok bu kısmı sevdik, çünkü geri gelen her yazı öncekinden iyiydi.",
+  "Kapakta Nasreddin Hoca var. Akşehir’de yaşayıp ondan söz etmeden dergi çıkarmak olmazdı. Göle maya çalan birinin ne düşündüğünü merak ettik ve 14. sayfada bunun peşine düştük. 18. sayfada ise aynı mayayı tencerede denedik. O tuttu.",
+  "Sayfaları çevirirken bir yanlış bulursanız bize yazın. Bir eksik bulursanız daha iyi, onu ikinci sayıda siz yazarsınız.",
+  "İyi okumalar."
+ ],
+ "mudurBaslik": "Okulun sesi, öğrencinin sesidir",
+ "mudurMetin": [
+  "Bir okulu yalnız binası, sıraları ve sınavlarıyla anlatamazsınız. Koridorunda ne konuşulduğuna, bahçesinde ne oynandığına, kütüphanesinde hangi kitabın en çok yıprandığına bakmanız gerekir. Bu dergi, o küçük ayrıntıları kaydetmek için çıkıyor.",
+  "Öğrencilerimiz yazarken üç şey öğrendi: Soru sormayı, dinlemeyi ve yazdığını yeniden okumayı. Üçü de yalnız dergi için değil, hayat için gerekli.",
+  "Emeği geçen öğrencilerimize, onlara zaman ayıran öğretmenlerimize ve bizi her zaman destekleyen velilerimize teşekkür ediyorum. İlk sayımız hayırlı olsun."
+ ],
+ "mudurSoz": "Yazmak, düşündüğünü bir kez daha düşünmektir.",
+ "haberBaslik": "Ekimden kasıma altı gün",
+ "h0": {
+  "g": "29 Ekim",
+  "b": "Cumhuriyet’i birlikte kutladık",
+  "a": "Cumhuriyet Bayramı programı, çok amaçlı salon.",
+  "m": [
+   "Cumhuriyet Bayramı’nı çok amaçlı salonda düzenlenen programla kutladık. Öğrenciler sahnedeydi, veliler ve öğretmenler salondaydı.",
+   "Haberin devamında programı hazırlayan öğrencilerle kısa bir konuşma yer alacak: Kaç gün prova yaptılar, sahneye çıkmadan önce ne hissettiler, en çok hangi bölüm alkışlandı? İki öğrencinin ağzından birer cümle yeterli."
+  ]
+ },
+ "h1": {
+  "g": "13 Ekim",
+  "b": "Deprem tatbikatında sıraların altındaydık",
+  "a": "Tatbikatın ardından toplanma alanı.",
+  "m": [
+   "Zil çalınca sıraların yanına çöktük, kapandık, tutunduk. Ardından sınıf sınıf bahçeye çıktık. Buraya okulun kaç dakikada boşaldığı yazılacak."
+  ]
+ },
+ "h2": {
+  "g": "22 Ekim",
+  "b": "İmam Hatip Haftası’nda konuklarımız vardı",
+  "a": "Haftanın konukları öğretmenlerimizle.",
+  "m": [
+   "Hafta boyunca konuşmalar yapıldı, öğrenciler hazırladıkları etkinlikleri sundu. Akşehir İlim Yayma Cemiyeti ve İlçe Müftüsü Ahmet Müjdeci okulumuzu ziyaret etti."
+  ]
+ },
+ "h3": {
+  "g": "6 Kasım",
+  "b": "Vakti Kuşanmak projesi Yunus Emre Camii’nde",
+  "a": "Öğrencilerimiz cami avlusunda.",
+  "m": [
+   "Kız öğrencilerimiz öğretmenleriyle birlikte cuma namazı için Yunus Emre Camii’ndeydi. Katılan bir öğrencinin izlenimi buraya gelecek."
+  ]
+ },
+ "h4": {
+  "g": "10 Kasım",
+  "b": "Atatürk’ü saygıyla andık",
+  "a": "Anma programından.",
+  "m": [
+   "Öğrencilerimizin katıldığı programda Gazi Mustafa Kemal Atatürk’ü andık. Okunan şiirlerin adları ve okuyan öğrenciler bu paragrafa eklenecek."
+  ]
+ },
+ "kisa": [
+  [
+   "Okul takımı",
+   "Turnuva sonuçları ve oyuncuların adları."
+  ],
+  [
+   "Kütüphane",
+   "Dönemin en çok okunan üç kitabı."
+  ],
+  [
+   "Bilim fuarı",
+   "Başvuru tarihi ve danışman öğretmen."
+  ],
+  [
+   "Gezi",
+   "Gidilen yer, katılan sınıflar."
+  ]
+ ],
+ "fotoBaslik": "Salon doldu, sahne öğrencilerindi",
+ "fotoGiris": "24 Kasım Öğretmenler Günü’nde yöneticiler, öğretmenler ve öğrenciler çok amaçlı salonda buluştu.",
+ "fotoMetin": [
+  "Program başlamadan yarım saat önce kulis, salondan daha kalabalıktı. Bir köşede şiir tekrar ediliyor, öbür köşede kaybolan bir kurdele aranıyordu.",
+  "Bu bölüm o günün hikâyesini baştan sona anlatacak. Muhabirimiz üç soruya cevap arayacak: Kim ne hazırladı? Salonda en çok neye gülündü? Öğretmenler ne dedi?",
+  "Son paragraf, sahne toplandıktan sonrasına ayrıldı."
+ ],
+ "fotoA0": "Öğretmenler Günü programı, çok amaçlı salon.",
+ "fotoA1": "Öğretmenlerimize çiçek.",
+ "fotoA2": "Sahneden önce son tekrar.",
+ "fotoYazan": "Haber: Öğrenci adı, 7-A",
+ "ropBaslik": "“Merak eden çocuk, yarım kalan cümleyi tamamlamadan uyuyamaz”",
+ "ropGiris": "Yirmi dakikalık bir teneffüste ne konuşulur? Öğretmenimizle radyoları, mukavva saatleri ve iyi soruyu konuştuk.",
+ "ropKisi": "Ad Soyad, branş öğretmeni",
+ "ropYazan": "Röportaj: Öğrenci adı, 7-A. Fotoğraf: Öğrenci adı, 8-A",
+ "ropSoz": "Cevabı duyunca aklınıza ikinci bir soru geliyorsa, birincisi iyidir.",
+ "ropSoru": [
+  [
+   "Çocukken en çok neyi merak ederdiniz?",
+   "Radyonun içinde kimin oturduğunu. Evde kahverengi, büyük bir radyo vardı. Bir gün arkasını açtım, kimse yoktu. Hem üzüldüm hem rahatladım. Sonra o tellerin nasıl konuştuğunu öğrenmek istedim."
+  ],
+  [
+   "Öğretmen olmaya ne zaman karar verdiniz?",
+   "Kardeşime saat okumayı öğrettiğim gün. Üç kez anlattım, olmadı. Dördüncüde mukavvadan bir saat yaptık, kollarını kendi çevirdi ve yüzü aydınlandı. O yüzü tekrar görmek istedim."
+  ],
+  [
+   "Derste en sevdiğiniz an hangisi?",
+   "Sınıfın bir anda sustuğu an. Korkudan değil, düşünmekten susmuşlarsa. Üç saniye sürer ama o üç saniye için bütün gece hazırlanırım."
+  ],
+  [
+   "Teneffüste bizi izlerken ne düşünüyorsunuz?",
+   "Derste sessiz duran birinin bahçede oyun kurduğunu görüyorum. O zaman soruyu yanlış yerde sorduğumu anlıyorum."
+  ],
+  [
+   "Sizce iyi soru nasıl olur?",
+   "Cevabı duyunca aklınıza ikinci bir soru geliyorsa birincisi iyidir. “Kaç?” diye sorarsanız sayı alırsınız. “Nasıl oldu?” diye sorarsanız hikâye alırsınız."
+  ],
+  [
+   "Bize bir kitap ve bir alışkanlık önerir misiniz?",
+   "Kitap, elinizde yarım duran hangisiyse o. Alışkanlık da gün bitmeden bir cümle yazmak. Bir yıl sonra elinizde 365 cümle olur."
+  ]
+ ],
+ "ropAlt": "Dersten bir an.",
+ "konuBaslik": "Ya tutarsa?",
+ "konuGiris": "Yedi yüzyıldır aynı göle aynı kaşık uzanıyor. Hoca’nın en kısa fıkralarından biri neden hâlâ anlatılıyor?",
+ "konuYazan": "Yazan: Öğrenci adı, 8-B",
+ "konuMetin": [
+  "Fıkrayı herkes bilir. Hoca göl kıyısına çömelmiş, elindeki kaşıkla suya yoğurt çalıyor. Geçen biri duruyor, bakıyor, dayanamayıp soruyor: “Hocam, ne yapıyorsun?” Hoca, “Göle maya çalıyorum,” diyor. Adam gülüyor: “Hiç koca göl maya tutar mı?” Hoca kaşığı bir daha daldırıyor: “Ya tutarsa?”",
+  "Bu cümlede soru işareti var ama soru yok. Hoca gölün tutmayacağını biliyor. Yoldan geçen de biliyor. Aralarındaki fark, birinin bildiği hâlde denemesi.",
+  "Sınıfta küçük bir anket yaptık. “Olmayacağını bildiğin bir şeyi en son ne zaman denedin?” diye sorduk. Cevapların çoğu derslerle ilgili değildi. Biri küs olduğu arkadaşına mektup yazmış. Biri, seçilmeyeceğini düşündüğü takıma başvurmuş. Mektup cevapsız kalmış, takım seçmesi iyi geçmiş.",
+  "Hoca’nın türbesi şehrimizde. Kapısında kocaman bir kilit asılı durduğu, yanlarının ise açık olduğu anlatılır. Yani ölümünden sonra bile bir fıkrası var.",
+  "Göl ise eskisi gibi değil. Akşehir Gölü son yıllarda suyunun büyük bölümünü kaybetti. Hoca bugün kıyıya gelse kaşığı uzatmak için epey yürümesi gerekirdi. Belki fıkranın yeni hâli şöyle olurdu: Biri göle su taşıyor, öbürü soruyor, “Bir kovayla göl dolar mı?”",
+  "Cevabı biliyorsunuz."
+ ],
+ "konuSoz": "Hoca gölün tutmayacağını biliyor. Yine de deniyor.",
+ "konuKutuBaslik": "Hoca’yı tanıyalım",
+ "konuKutu": [
+  "1208’de Sivrihisar’ın Hortu köyünde doğduğu kabul edilir.",
+  "1284’te Akşehir’de vefat etti. Türbesi buradadır.",
+  "Akşehir’de her yıl 5-10 Temmuz’da Nasreddin Hoca Şenliği düzenlenir."
+ ],
+ "oykuBaslik": "Kütüphanedeki kaşık",
+ "oykuGiris": "Ansiklopedilerin arkasında bir kaşık. Sapında küçük bir yıldız. Kütüphanede kaşığın ne işi olur?",
+ "oykuYazan": "Yazan: Öğrenci adı, 7-B",
+ "oykuMetin": [
+  "Kaşığı, ansiklopedilerin arkasında buldum. Tahtaydı, sapında sekiz köşeli küçük bir yıldız vardı. Kütüphanede kaşığın ne işi olur, diye düşündüm ve cebime koydum.",
+  "O gün derste parmağımı kaldırdım. Normalde kaldırmam. Cevabı bilsem bile kaldırmam, çünkü sesim sınıfın ortasında küçülür. Ama elim cebimdeki kaşığa değmişti ve parmağım kendiliğinden kalktı.",
+  "“Söyle bakalım,” dedi öğretmen. Söyledim. Yanlıştı. Kimse gülmedi. Öğretmen tahtaya benim yanlışımı yazdı, altını çizdi ve “Buradan gidelim,” dedi. Ders oradan gitti.",
+  "Ertesi gün kaşığı Zeynep’e gösterdim. Öğle arasında yeni gelen kızın yanına oturmak istiyormuş, üç gündür oturamamış. Kaşığı aldı. O öğle iki kişiydiler, cuma günü beş."
+ ],
+ "oykuMetin2": [
+  "Kaşık sınıfı dolaştı. Ali onunla koroya yazıldı. Mert, ağabeyinden özür diledi. Elif, babaannesinin yoğurdunu ilk kez tek başına mayaladı. Kimse ne işe yaradığını anlatamıyordu ama herkes geri getirirken biraz daha uzun boyluydu.",
+  "Bir gün kaşık kayboldu. Sıraların altına, paltoların cebine, yemekhaneye baktık. O gün matematikten sözlü vardı ve hepimiz korkuyorduk. Yine de kalktık. Hepimiz. Kaşıksız.",
+  "Akşam, kaşık çantamın dibinden çıktı. Kimseye söylemedim.",
+  "Karne günü kütüphaneye gittim. Kütüphaneci kaşığı görünce güldü. “Onu ben koydum,” dedi. “Her yıl başka bir rafa koyarım.”",
+  "“Sihirli mi?” diye sordum.",
+  "“Değil,” dedi. “Pazardan aldım. Ama tutuyor.”",
+  "Kaşığı aldım, coğrafya rafına yürüdüm. Göller kitabının arkasına koydum. Seneye biri bulsun diye."
+ ],
+ "oykuSoz": "Herkes kaşığı geri getirirken biraz daha uzun boyluydu.",
+ "bilimBaslik": "Yoğurt nasıl tutar?",
+ "bilimGiris": "Göl tutmaz ama tencere tutar. Farkı yaratan iki bakteri ve doğru sıcaklık.",
+ "bilimYazan": "Hazırlayan: Öğrenci adı, 7-C",
+ "bilimMetin": [
+  "Bir kaşık yoğurtta milyonlarca bakteri yaşar. İkisi işin ustasıdır: çubuk biçimli Lactobacillus bulgaricus ile boncuk gibi dizilen Streptococcus thermophilus. Ilık sütü bulunca çoğalmaya başlarlar.",
+  "İkisi de süt şekerini, yani laktozu yer ve laktik asit üretir. Süt ekşir. Asit arttıkça süt proteinleri birbirine tutunup bir ağ kurar, su bu ağın içinde kalır. Kaşığı daldırdığınızda titreyen şey o ağdır.",
+  "Göle gelince: Göl suyunda yeterince şeker ve protein yok, su soğuk, bakteriler de çok seyrek kalır. Hoca haklıydı, tutmazdı."
+ ],
+ "adimBaslik": "Dört adımda yoğurt",
+ "adim": [
+  [
+   "Isıt",
+   "Süt yaklaşık 90 derecede birkaç dakika tutulur. İstenmeyen mikroplar azalır."
+  ],
+  [
+   "Ilıt",
+   "43-45 dereceye inmesi beklenir. Daha sıcakta bakteriler ölür."
+  ],
+  [
+   "Mayala",
+   "Bir kaşık yoğurt, biraz ılık sütle açılıp tencereye eklenir."
+  ],
+  [
+   "Bekle",
+   "4-6 saat sarılıp bekletilir. Tutunca buzdolabına alınır."
+  ]
+ ],
+ "deneBaslik": "Evde dene",
+ "dene": "Aynı sütten iki kavanoz mayala. Birini battaniyeye sar, birini buzdolabına koy. Altı saat sonra karşılaştır. Sıcak sütle çalışırken yanında bir büyüğün olsun.",
+ "siir0": {
+  "ad": "Göl",
+  "yazan": "Öğrenci adı, 6-C",
+  "d": [
+   "Bir taş attım,",
+   "göl önce şaşırdı,",
+   "sonra gülümsedi.",
+   "",
+   "Gülümsemesi",
+   "karşı kıyıya",
+   "benden önce vardı."
+  ]
+ },
+ "siir1": {
+  "ad": "Zil",
+  "yazan": "Öğrenci adı, 8-A",
+  "d": [
+   "Kırk dakika boyunca",
+   "bahçeyi düşündüm.",
+   "",
+   "Zil çaldı,",
+   "bahçede on dakika",
+   "seni.",
+   "",
+   "Sen o sırada",
+   "içeride kalmış",
+   "defterini arıyordun."
+  ]
+ },
+ "resimBaslik": "Öğrencilerin duvarı",
+ "resimGiris": "Resim atölyesinden altı çalışma.",
+ "resim": [
+  [
+   "Dağda akşam",
+   "Ad Soyad, 5-A"
+  ],
+  [
+   "Bahçeden çiçek",
+   "Ad Soyad, 5-B"
+  ],
+  [
+   "Gece",
+   "Ad Soyad, 6-A"
+  ],
+  [
+   "Gölün balığı",
+   "Ad Soyad, 6-B"
+  ],
+  [
+   "Sonbahar",
+   "Ad Soyad, 7-A"
+  ],
+  [
+   "Okulun kedisi",
+   "Ad Soyad, 8-B"
+  ]
+ ],
+ "kitapBaslik": "Tatil için beş kitap",
+ "kitapGiris": "Kütüphane kolu seçti. Hepsini okumak zorunda değilsiniz, birini bitirin yeter.",
+ "kitap": [
+  [
+   "Küçük Prens",
+   "Antoine de Saint-Exupéry",
+   "Bir pilot çöle düşer, karşısına bir çocuk çıkar ve koyun çizmesini ister. Bir günde biter, yıllarca akılda kalır."
+  ],
+  [
+   "Momo",
+   "Michael Ende",
+   "Dinlemeyi çok iyi bilen bir kız ile insanların zamanını çalan gri adamlar. “Vaktim yok” diyenlere."
+  ],
+  [
+   "Beyaz Diş",
+   "Jack London",
+   "Kuzeyin soğuğunda doğan bir kurt köpeğinin insana güvenmeyi öğrenmesi. Kışın, battaniye altında okunur."
+  ],
+  [
+   "Kaşağı",
+   "Ömer Seyfettin",
+   "Küçük bir yalanın ne kadar büyüyebileceğini anlatan kısa bir öykü. Yirmi dakikada okunur, uzun süre düşündürür."
+  ],
+  [
+   "Martı",
+   "Richard Bach",
+   "Yalnız yiyecek bulmak için değil, uçmak için uçan bir martı. Sürüden ayrılmayı düşünenlere."
+  ]
+ ],
+ "bulmacaBaslik": "Kalemini hazırla",
+ "kelimeler": [
+  "MAYA",
+  "KAŞIK",
+  "GÖL",
+  "HOCA",
+  "YOĞURT",
+  "HALKA",
+  "ÇİNİ",
+  "YILDIZ",
+  "TUTARSA",
+  "AKŞEHİR",
+  "KAVUK",
+  "SULTAN"
+ ],
+ "arkaBaslik": "İkinci sayıyı birlikte yazalım",
+ "arkaMetin": "Öykünü, şiirini, resmini, haberini Türkçe öğretmenine ya da kütüphanedeki kutuya bırak.",
+ "zaman": "2026-12-10T19:30:00Z"
+}

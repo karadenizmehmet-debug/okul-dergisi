@@ -1,7 +1,7 @@
 /* Telefonda okunan kaydırmalı sürüm. Boş bölümler okura görünmez, düzenlemede görünür. */
 const F=(s,e,p,c='')=>varG(s)?`<figure class="${c}">${G(s,e)}${p?`<figcaption>${T(p,'Fotoğraf altı')}</figcaption>`:''}</figure>`:'',Bl=(id,k,ic,c='',v=true)=>v||duzen?`<article id="b${id}" class="${c}">${k?`<p class="kicker">${kac(k)}</p>`:''}${ic}</article>`:'';
 const B2=(p,e)=>varY(p)?`<h2>${T(p,e)}</h2>`:'',Gr=p=>varY(p)?`<p class="giris">${T(p,'Giriş cümlesi')}</p>`:'',Yz=p=>varY(p)?`<p class="yazan">${T(p,'Yazan')}</p>`:'',Sz=p=>varY(p)?`<p class="soz">${T(p,'Öne çıkan cümle')}</p>`:'',Bil=p=>dolu(al(p));
-const OKU=()=>`<div id="okuic" ${ozn()}>
+const OKU=()=>TASARIM[I.tasarim]?.oku?.()??OKU0(),OKU0=()=>`<div id="okuic" ${ozn()}>
 <section id="okapak"><h1 data-en>${T('o.dergi','Dergi adı')}</h1><p class="ks"><span>${kac(I.o.ad)}</span><span>${ust2()}</span></p><div class="kg">${G('kapak','Kapak görseli')}<div class="kgy"><strong>${T('kapakBaslik','Kapak başlığı')}</strong>${T('kapakAlt','Kapak alt başlığı')}</div></div></section>
 ${Bl(3,'',`<h2>İçindekiler</h2><nav>${icindekiler().filter(x=>duzen||x[2]).map(([n,a,b])=>`<button data-git="${n}"><b>${n}</b><span><strong>${kac(a)}</strong>${kac(b)}</span></button>`).join('')}</nav>`)}
 ${Bl(2,'',`<div class="bayrak">${bayrak()}</div><h2>İstiklâl Marşı</h2><p class="mars">${MARS.join('<br>')}</p><p class="yazan">Mehmet Âkif Ersoy</p>`,'marsb')}

@@ -1,3 +1,23 @@
+@font-face{font-family:'Gloock';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/gloock-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Gloock';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/gloock-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Abril Fatface';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/abril-fatface-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Abril Fatface';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/abril-fatface-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Bungee';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/bungee-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Bungee';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/bungee-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Prompt';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/prompt-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Prompt';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/prompt-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Arimo';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/arimo-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Arimo';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/arimo-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Arimo';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/arimo-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Arimo';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/arimo-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Tinos';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/tinos-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Tinos';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/tinos-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Tinos';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/tinos-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Tinos';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/tinos-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Comic Relief';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/comic-relief-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Comic Relief';font-weight:400;font-style:normal;font-display:swap;src:url(yazi/comic-relief-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Comic Relief';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/comic-relief-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Comic Relief';font-weight:700;font-style:normal;font-display:swap;src:url(yazi/comic-relief-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:'Maya Baslik';font-display:swap;src:url(yazi/maya-baslik.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:italic;font-display:swap;src:url(yazi/cormorant-garamond-latin-500-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:normal;font-display:swap;src:url(yazi/cormorant-garamond-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122}
@@ -215,3 +235,117 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .klogo{font-family:var(--bf);font-weight:var(--bk)}.sayfa[data-tas] .siir h2{font-size:38pt;line-height:1;letter-spacing:-.02em}.sayfa[data-tas=riso] .siir h2{font-size:30pt;color:var(--ki)}.sayfa:is([data-tas=isvicre],[data-tas=cini],[data-tas=retro],[data-tas=canli]) .kagit .gun{color:inherit}
 .sayfa:is([data-tas=isvicre],[data-tas=riso]) .km svg,.sayfa[data-tas=gazete] .km{display:none}.sayfa[data-tas=isvicre] .km{background:var(--ki)}.sayfa[data-tas=riso] .km{background:radial-gradient(circle,var(--ha) 38%,transparent 40%) 0 0/5mm 5mm}.sayfa[data-tas=isvicre] .orta2{text-align:left}
 #okuic:is([data-tas=isvicre],[data-tas=riso]) .km svg{display:none}#okuic:is([data-tas=isvicre],[data-tas=riso]) .km{background:var(--ki)}#okuic:is([data-tas=gazete],[data-tas=sade]) .km{display:none}
+
+/* 0.5: Yankı tasarımı (Canva ilk sayısının düzeni) */
+.sayfa.yk{--yk:#C0392B;--ar:Arimo,Arial,sans-serif;--tn:Tinos,'Times New Roman',serif;--cm:'Comic Relief','Comic Sans MS',cursive;--gl:Gloock,Georgia,serif;font:9pt/1.4 var(--ar);color:#1B1F22;background:#fff}
+.yk .k{box-sizing:border-box}.yk .r{background:#d9d9d9}.yk .yimg{object-fit:cover;max-width:none}
+.yk h4{margin:0;font-weight:700}
+.yk .yfol{position:absolute;left:0;right:0;bottom:1.5mm;text-align:center;font:700 8.5pt/1 var(--ar);color:#222}
+.yk.fb .yfol{color:#fff}
+.yk .ym p{margin:0}.yk .ym p+p{margin-top:1.6mm}.yk .ym p.al{text-align:center;font-style:italic}
+.yk [data-en]>div{display:inline-block;white-space:nowrap}
+/* kapak */
+.yk .ymark{font:400 46mm/1 var(--gl);color:#C73B2C;text-transform:uppercase;letter-spacing:.02em}
+.yk .ysoz{font:400 6.7mm/1.1 var(--gl);color:#9A5CEB;text-transform:uppercase}
+.yk .yokul{font:700 4.1mm/1.2 var(--ar);text-transform:uppercase;color:#111}
+.yk .ytarih{font:400 4.6mm/1 var(--ar);text-transform:uppercase;color:#222;display:flex;gap:15mm}
+.yk .ybar svg{fill:#111}
+.yk .ylogo{background:#fff;padding:2mm 1.5mm}.yk .ylogo .cer,.yk .ylogo img{width:100%;height:100%;object-fit:contain!important;background:none}
+.yk .ylogo.buyuk{border-radius:2mm}
+.yk .yliste p{font:700 4.23mm/1.85 var(--ar);color:#fff;text-transform:uppercase}.yk .yliste.sag{text-align:right}
+/* künye */
+.yk .ykm{text-align:center;font:400 18.9mm/1 'Abril Fatface',serif;text-transform:uppercase;color:#111}
+.yk .ykm2{text-align:center;font:400 4.23mm/1 'Abril Fatface',serif;text-transform:uppercase}
+.yk .ykun .zi{text-align:center;font:400 4.23mm/1.36 var(--cm)}.yk .ykun .kg{margin-bottom:8.5mm}
+.yk .ykun h4{font:400 5.05mm/1.3 'Abril Fatface',serif;margin-bottom:1.6mm}.yk .ykun p+p{margin-top:4.6mm}
+.yk .ykun .yan>div{display:flex;justify-content:space-between;padding:0 18mm}.yk .ykun .yan p+p{margin-top:0}
+.yk .yknot{text-align:center;font:400 2.7mm/1.3 var(--ar);color:#666}
+/* içindekiler */
+.yk .yicb{font:700 14.8mm/1 Prompt,var(--ar);color:var(--yk);text-transform:uppercase;letter-spacing:-.01em}
+.yk .yic .zi>div{display:grid;grid-template-columns:25mm 1fr;align-items:baseline;min-height:10mm;cursor:pointer}
+.yk .yic b{font:700 6mm/1 Prompt,var(--ar);color:#C0392B;white-space:nowrap}.yk .yic span{font:700 5.1mm/1.15 var(--ar);color:#C0392B}
+/* marş */
+.yk .ymars .zi{text-align:center;color:#fff;font:700 3.53mm/1.5 var(--ar);text-shadow:0 0 1.2mm rgba(0,40,90,.45)}
+.yk .ymars h3{font:700 5.64mm/1 var(--ar);text-transform:uppercase;margin:3mm 0 7mm;color:#fff}
+.yk .ymars .sair{text-align:right;margin-right:22mm}
+/* müdür */
+.yk .ymud{text-align:center;color:#C13A2E;font:400 3.56mm/1.16 var(--ar)}.yk .ymud h4{font:400 4.27mm/1.3 var(--ar);margin:2.6mm 0 .6mm}.yk .ymud h4:first-child{margin-top:0}.yk .ymud p+p{margin-top:1mm}
+.yk .ymimza{text-align:center;color:#C13A2E;font:400 3.56mm/1.25 var(--ar)}
+/* biz kimiz */
+.yk .yb6{font:400 17.6mm/1.05 var(--gl);text-transform:uppercase;color:#111}
+.yk .yonca{background:none;-webkit-mask:radial-gradient(circle 24mm at 24mm 24mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 64mm 24mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 24mm 54mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 64mm 54mm,#000 99%,#0000) no-repeat,linear-gradient(#000,#000) 24mm 24mm/40mm 30mm no-repeat;mask:radial-gradient(circle 24mm at 24mm 24mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 64mm 24mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 24mm 54mm,#000 99%,#0000) no-repeat,radial-gradient(circle 24mm at 64mm 54mm,#000 99%,#0000) no-repeat,linear-gradient(#000,#000) 24mm 24mm/40mm 30mm no-repeat}
+.yk .ysbas{font:700 5.2mm/1.2 var(--tn);text-transform:uppercase}.yk .ystar{font:700 4.5mm/1.2 var(--tn);text-align:center}
+.yk .ybio{font:400 4.3mm/1.3 var(--tn)}.yk .ybio p+p{margin-top:0}
+.yk .ysoz6{font:400 4.94mm/1.6 var(--gl);color:#F7E8D2}.yk .ysoz6y{font:400 4.94mm/1 var(--gl);color:#F7E8D2}
+.yk .yb7{font:700 14.1mm/1.08 Prompt,var(--ar);color:#fff;text-transform:uppercase}
+.yk .yo7{font:700 4.66mm/1.2 var(--ar);color:#fff;text-transform:uppercase}
+.yk .yokm{font:400 3.95mm/1.52 var(--ar);color:#fff}.yk .yokm p{text-indent:2mm}.yk .yokm p+p{margin-top:4mm}
+.yk .yr6{border-radius:5mm}.yk .yr4{border-radius:3.5mm}
+.yk .ykadro .zi{text-align:center;color:#fff;font:400 3.63mm/1.55 var(--ar)}.yk .ykadro h4{font:700 4.69mm/1 var(--ar);text-transform:uppercase;margin-bottom:5mm}.yk .ykadro p+p{margin-top:2.6mm}
+/* şiir */
+.yk .ysb8{text-align:center;font:400 6mm/1 var(--cm);text-transform:uppercase}
+.yk .ysiir{font:400 3.53mm/1.37 var(--cm)}.yk .ysiir .kita+.kita{margin-top:4.6mm}
+.yk .ysuper{border-radius:15mm}
+.yk .yimz8{font:400 3.53mm/1.37 var(--cm)}
+/* okulumuz */
+.yk .ytepe{object-fit:fill}
+.yk .yark text{font:400 16.6px var(--cm);fill:#1E4E7A;font-family:'Comic Relief','Comic Sans MS',cursive}
+.yk .ytorn{background:#ccc}
+.yk .ycap9{text-align:center;font:700 3.5mm/1.2 var(--ar);color:#1B1F22}
+/* türkçe */
+.yk .ytb{text-align:center;font:700 7.4mm/1 var(--tn);color:#B73E3A}
+.yk .ytk{font:400 4.59mm/1.19 var(--tn);color:#A93A38}.yk .ytk p{text-indent:4mm}.yk .ytk p.al{text-indent:0;font-style:normal}.yk .ytk.orta p{text-align:center;text-indent:0}.yk .ytk p+p{margin-top:.4mm}
+.yk .ytimza{text-align:right;font:400 4.59mm/1.2 var(--tn);color:#A93A38}
+/* etkinlikler */
+.yk .ykubbe{border-radius:30mm 30mm 0 0}.yk .yalt{border-radius:0 0 7mm 7mm}.yk .yoval{border-radius:50%/45%}
+.yk .ycapb{font:400 6.4mm/1.1 var(--ar);color:#fff;padding-left:15mm;text-align:left}
+.yk .ybung{text-align:center;font:400 16.6mm/1 Bungee,var(--ar);text-transform:uppercase}
+.yk .ybung>div{background:linear-gradient(90deg,#7A3BE6,#B54BEB);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(.5mm .5mm 0 #2BD9F5)}
+.yk .ybung>div .y{color:transparent}
+.yk .ycapi{text-align:center;font:700 4.59mm/1.2 var(--ar);color:#fff;text-shadow:0 0 1mm #000,0 0 2mm rgba(0,0,0,.6)}
+.yk .ycapa{text-align:center;font:700 4.6mm/1.2 var(--ar);color:#111}.yk .ycapa.w{color:#fff;font-weight:400;font-size:4.3mm}.yk .ycapa.sm{font-size:3.8mm}
+.yk .ycapa.com,.yk .ycom{font-family:var(--cm);color:#fff}.yk .ycom{text-align:center;font-size:5.9mm;line-height:1;text-transform:uppercase}
+.yk .yarim{text-align:center;font:400 5.9mm/1 var(--ar);color:#fff;text-transform:uppercase}
+/* hikâye */
+.yk .y3{columns:3;column-gap:6.5mm;column-fill:auto}
+.yk .yhm{font:400 4.23mm/1.35 var(--tn);color:#111}.yk .yhm p{text-indent:4mm}.yk .yhm p+p{margin-top:2mm}
+.yk .yhb{text-align:center;font:700 5.64mm/1.25 var(--ar);text-transform:uppercase}
+.yk .yhimza{text-align:center;font:700 3.3mm/1.4 var(--tn);text-transform:uppercase}.yk .yhimza .y+br+.y{text-transform:none;font-weight:400;font-size:4mm}
+/* kitap */
+.yk .ykb{font:400 18.5mm/1.04 var(--gl);color:#C0392B}
+.yk .yks{font:700 3.88mm/1.4 var(--ar)}.yk .yksy{text-align:right;font:700 3.88mm/1 var(--ar)}
+.yk .ykg{font:400 3.99mm/1.21 var(--ar)}
+.yk .ykit{font:400 4.3mm/1.35 var(--tn)}.yk .ykit h4{font:700 4.6mm/1.35 var(--tn);margin-bottom:4mm}
+/* şiir 2 */
+.yk .ysiir2 .zi{font:400 3.99mm/1.35 var(--tn)}.yk .ysiir2 h4{font:400 3.99mm/1 var(--tn);text-transform:uppercase;margin:0 0 6mm 7mm}
+.yk .ysiir2 .yimz{text-align:right;margin-top:6mm}
+/* insanı anlamak */
+.yk .ykubbe2{border-radius:92mm 92mm 0 0/70mm 70mm 0 0}
+.yk .yab{font:400 5.12mm/1 var(--gl);color:#C0392B;text-transform:uppercase}
+.yk .yam{columns:2;column-gap:10mm;font:400 3.53mm/1.4 var(--cm)}.yk .yam p{text-indent:4mm}.yk .yam p+p{margin-top:3mm}
+.yk .yaimza{text-align:right;font:400 3.53mm/1.4 var(--cm)}
+/* sanal tehlike */
+.yk .ysb{text-align:center;font:700 6.24mm/1 var(--ar);color:#C0392B;text-transform:uppercase}
+.yk .ysm{font:400 3.53mm/1.4 var(--ar);color:#A2261F}.yk .ysm p{text-indent:4mm}.yk .ysm p+p{margin-top:.3mm}.yk .ysm h4{font-size:3.53mm;text-align:center;margin:2.4mm 0 .4mm}.yk .ysm h4:first-child{margin-top:0}
+.yk .ysimza{text-align:right;font:400 3.67mm/1.4 var(--ar);color:#A2261F}
+.yk .ydan .cer{position:absolute;inset:8%;width:auto;height:auto}.yk .ydan>img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+/* tarih */
+.yk .ytrb{text-align:center;font:700 4.59mm/1 var(--tn);text-transform:uppercase}
+.yk .ytr{font:400 4.23mm/1.35 var(--tn)}.yk .ytr p{text-indent:4mm}.yk .ytr p+p{margin-top:2.6mm}
+.yk .ytrimza{text-align:center;font:400 4.23mm/1.35 var(--tn)}
+/* tam sayfa görseller, gülelim */
+.yk .ytam{background:none}.yk .ytam img{object-fit:contain!important}
+.yk .ygb{text-align:center;font:400 16mm/1.1 'Abril Fatface',serif;color:#E2312B;text-transform:uppercase}
+.yk .ygul{background:none;overflow:visible}.yk .ygul img{object-fit:contain!important;filter:drop-shadow(0 .6mm 1mm rgba(0,0,0,.25))}
+/* arka */
+.yk .yaib{text-align:center;font:400 12mm/1.1 var(--gl);color:#C0392B}
+.yk .yaim{text-align:center;font:400 4.2mm/1.5 var(--ar)}.yk .yaim p+p{margin-top:4mm}
+.yk .yqr svg{width:100%;height:100%}
+.yk .yadres{text-align:center;font:400 3.6mm/1.6 var(--ar);color:#555}
+.yk .yarka{text-align:center;font:700 4.4mm/1.45 var(--ar);color:#fff;text-transform:uppercase}.yk .yarka2{text-align:center;font:400 4mm/1 var(--ar);color:#fff;text-transform:uppercase}
+/* okuma görünümü */
+#okuic[data-tas=yanki]{--bf:Gloock,Georgia,serif}
+#okuic[data-tas=yanki] .ym h4{font:700 1.02rem/1.3 Arimo,var(--gv);margin:1.2rem 0 .4rem}
+#okuic[data-tas=yanki] .ym p.al{font-style:italic;text-align:center;margin:1rem 0}
+#okuic[data-tas=yanki] .ym p+p{margin-top:.8rem}
+#okuic[data-tas=yanki] .kg>div+div{margin-top:1rem}#okuic[data-tas=yanki] .kg h4{font-size:1rem}

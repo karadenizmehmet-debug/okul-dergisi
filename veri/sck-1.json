@@ -3,397 +3,469 @@
  "no": 1,
  "tarih": "Ocak 2027",
  "yil": "2026-2027",
- "tasarim": "kolaj",
- "renk": "kiremit",
+ "tasarim": "yanki",
+ "renk": "kirmizi",
+ "cilt": "1",
+ "kapakSoz": "“Siz haykırın, bizde yankılansın.”",
+ "kapakSol": [
+  "Biz Kimiz?",
+  "Yazabiliyor musunuz?",
+  "Gülelim, Düşünelim"
+ ],
+ "kapakSag": [
+  "Sınıflarımız",
+  "Etkinliklerimiz",
+  "Türkçe Öksüz Kalmasın!",
+  "İnsanı Anlamak Üzerine..."
+ ],
+ "mudurMetin": [
+  "# Değerli Şehit Coşkun Karabulut İmam Hatip Ortaokulu Ailesi,",
+  "Eğitim, geciktirilmeden verilmesi gereken ve yararları uzun dönemde görülebilen bir hizmettir. Bu hizmetin sağlıklı bir ortamda ve çağın gereklerine göre verilebilmesi için devletimizin tüm kurumları, elinden geleni yapmaktadır. Biz eğitimciler de bu hizmette yapılabileceklerin bize düşen kısmının en iyisini yapmanın gayreti içerisindeyiz. İlk sayısını çıkarmış olduğumuz dergimiz bu eğitim gayretimizin bir ürünüdür. İlk sayısını çıkardığımız dergimizin uzun soluklu olması dileğiyle diyerek başlamak istiyorum.",
+  "# Sevgili öğrenciler,",
+  "Sizden sahip olmanızı istediğim üç şey sağlığınız, mutluluğunuz, ahlaklı ve başarılı olmanızdır. Hızla değişen bu dünyada değişimi kavrayınız. Kavrayınız ki çağdaş medeniyetler seviyesine bizleri taşıyınız. Sizlerden dürüst, adil, iyi bir insan; değer ve tutumlara bağlı bireyler olmanızı arzuluyorum.",
+  "# Sevgili öğrenciler,",
+  "İdeal, bir yıldıza benzer. Ona yetişmek için işe güçlü ve kararlılık dolu bir istekle başlamalıyız. Bu, muhtemelen sizin sandığınızdan daha önemlidir. Eğer isteğiniz zayıf ve güçsüzse başarılarınız da buna paralel bir güç ve tutarlılıkta olacaktır. Ne var ki, işinize dört elle sarılır ve tükenmez bir enerji ile dolu olursanız hiçbir şey sizi yolunuzdan döndüremez.",
+  "Bu nedenle çalışmalarınızda coşkulu olun. Kendinize güvenin. Çok çalışın; inançla, kararlılıkla çalışın! Kazanacağınız meziyetlerin sosyal açıdan size neler kazandıracağını, edineceğiniz arkadaşları, yapacağınız etkiyi, elde edebileceğiniz başarıları düşünün.",
+  "# Değerli Gençler,",
+  "Bütün toplumların ve ulusların umutları ve güvenceleri genç nesillerdir. Elbette bizim de geleceğimiz ve güvencemiz sizlersiniz. İnanıyorum ki sizler de umutlar ve güveni boşa çıkarmayacak ülkemizi çağdaş uygarlık düzeyine çıkaracaksınız.",
+  "# Değerli veliler",
+  "Çocuklarımız bu ülkenin yarınlarıdır. Bu yüzden sadece kendi çocuklarımıza değil tüm çocuklara karşı sorumluyuz. Anne baba olarak bizlerin yapması gereken tüm okul hayatı boyunca çocuklarımıza destek olmaktır. Onların ufuklarını açıp her zaman onların yanında olmalıyız.",
+  "Okulumuz Şehit Coşkun Karabulut İmam Hatip Ortaokulu ailesinin emekleri sonucunda çıkartılan bu derginin ilk sayısını sizlere ulaştırdığımız için mutluyuz. Ayrıca derginin hazırlanmasında emeği geçen tüm öğretmen ve öğrencilerimize teşekkür eder, kendilerine başarılar dilerim."
+ ],
+ "siir0": {
+  "ad": "Beyaz Güvercin Uçurdum",
+  "d": [
+   "Beyaz bir güvercin uçurdum bugün,",
+   "Umutla sararak yaralı kanatlarını",
+   "Sana uçurdum.",
+   "Ellerine uçurdum.",
+   "Yüreğine uçurdum;",
+   "Ayaza vuran bir gecede",
+   "Pencerenin pervazına konup",
+   "Bir lahza gökyüzüne dalan gözlerine",
+   "Sonsuza dek baksın diye…",
+   "",
+   "Bir güvercin uçurdum sana.",
+   "Beyaz ve yaralı…",
+   "Sana uçurdum ben",
+   "Geçerken birer birer kanyonları,",
+   "En güzelini koparıp bir kır çiçeğinin,",
+   "En derin uykudayken sen,",
+   "Yatağının başucuna bıraksın diye..",
+   "",
+   "Sana bir güvercin uçurdum.",
+   "Yaralı fakat beyaz…",
+   "Sana uçurdum",
+   "Uçarken bir bir sürgün köyleri,",
+   "Toprak damlı evlerin,",
+   "Camı yok pencerelerinden bakan",
+   "Çaresiz, masum, dünya güzeli çocukların",
+   "Gözlerindeki mutluluğu toplayıp",
+   "Odanın her köşesine serpiştirsin diye…",
+   "",
+   "Bir güvercin uçurdum sana ben",
+   "Bembeyaz ama yaralı",
+   "Yüreğine uçurdum",
+   "Geçerken Mecnun’un çölünden,",
+   "Her gece Leyla’sına yanarak seyrettiği",
+   "Tüm yıldızları toplayıp",
+   "Saçının her bir teline taksın diye…",
+   "",
+   "Evet, bir güvercin uçurdum sana",
+   "Bir güvercin, yaralı…",
+   "Bir parçasıyla yaptım yüreğimin",
+   "Kalan parçasını kanatlarına bağladım",
+   "Ve sana uçurdum",
+   "Ellerine uçurdum",
+   "Soğuk bir kış gecesi",
+   "Şehrin sessizliğinde",
+   "Sokak lambaları altında",
+   "Yaralı yüreğimi",
+   "Avuçlarına koysun diye..",
+   "",
+   "Ve bir güvercin uçurdum ben sana",
+   "Sana uçurdum, sadece sana",
+   "Beyaz, bembeyaz bir güvercin",
+   "Yüreğimden yaptım",
+   "Avuçlarına koyamadığım parçasından",
+   "Aşkınla boyadım sonra",
+   "Ve sana uçurdum",
+   "Yüreğine uçurdum",
+   "Bir gece yarısı apansız",
+   "Sen en tatlı rüyalarına koşarken",
+   "Sonsuza dek seni seyrederek",
+   "Pencerenin kenarında sessizce",
+   "Ölsün diye…",
+   "Sessizce.."
+  ],
+  "yazan": "Muhammed Mesut KARAKAŞ",
+  "gorev": "Türkçe Öğretmeni"
+ },
+ "okulBaslik": "Okulumuzu Tanıyalım",
+ "ok": [
+  "Müdür Odası",
+  "Okul Girişi",
+  "Öğretmenler Odası",
+  "Çok Amaçlı Salon",
+  "Müdür Yardımcısı Odası",
+  "Kütüphane",
+  "Laboratuvar",
+  "Rehberlik Servisimiz",
+  "Mescidler",
+  "Öğrenci Lavaboları",
+  "",
+  "Memur Odası",
+  "Teknoloji Tasarım Sınıfımız",
+  "Koridorlar"
+ ],
+ "turkceBaslik": "Türkçe Öksüz Kalmasın!",
+ "turkceMetin": [
+  "İnsanın duygu, düşünce ve hayallerini aktarma aracı olan dil; kendi içinde sürekli gelişen, yenilenen, seslerden örülmüş bir sistemdir. Dil aynı zamanda insan zekasının ve insanın diğer canlılardan farkının en önemli göstergelerinden biridir. Yusuf Has Hacip,",
+  "> “Dildedir mutluluk, dildedir değer;\nDili olmayana insan mı derler?\nİnsanda değişir dilince kader,\nYa yurda baş olur ya başı gider.”",
+  "derken insanı insan yapan unsurların başına dili koyar.",
+  "Dil, insanların toplumdaki konumlarını belirleyen bir güce sahiptir. Çünkü insan, yaşadığı toplumda dili kullanma yeterliliğine göre değer ve muamele görür. “Dilim seni dilim dilim dileyim, başıma geleni senden bileyim.” sözü bu hususu destekler niteliktedir.",
+  "Duygu ve düşüncelerimizi ana dilimizle diğer milletlerden farklı bir şekilde ifade ederiz. O hâlde dil, farklılığın bir nişanesidir. Bu özelliğiyle dil, insan topluluklarına millet olma imtiyazı kazandırır. Dil bir anlamda insanın kimliğidir.",
+  "Her yemeğin her ülkede yenildiği, çeşit çeşit kıyafetlerin her ülkede giyilebildiği, fiziksel görünüşünden birinin hangi millete mensup olduğunun pek de anlaşılmadığı günümüz dünyasında dil, mensubiyeti yansıtan bir ayna görevi görmektedir.",
+  "Dil, hayatımızda oldukça önemli bir yere sahiptir. Onu doğru ve etkili bir şekilde kullanabilmemiz ise kıymete değer bir eylemdir. Bir gün Çin filozofu Konfüçyüs’e sorarlar “Bir ülkeyi yönetmeye çağrılsaydınız ilk iş olarak ne yapardınız?” diye. Konfüçyüs şöyle yanıtlar:"
+ ],
+ "turkceMetin2": [
+  "> “Hiç kuşkusuz dili gözden geçirmekle işe başlardım. Çünkü düşünce iyi anlatılmazsa yapılması gereken şeyler doğru yapılmaz. Ödevler gereği gibi yapılmazsa idare ve kültür bozulur. İdare ve kültür bozulursa adalet yanlış yola sapar. Adalet yoldan çıkarsa şaşkınlık içine düşen halk; ne yapacağını, işin nereye varacağını bilemez. İşte bunun içindir ki hiçbir şey dilden daha önemli değildir.”",
+  "Buradan da anlaşılacağı üzere ana dile sahip çıkıp onun varlığını sürdürmesini sağlamak bir milleti korumak anlamına gelirken onu yozlaştırmak, yabancılaştırmak da bir milleti kültüründen, özünden uzaklaştırmak demektir.",
+  "Dil, bizim kültürümüzde farklı anlamlar yüklediğimiz canlı bir varlıktır. Dil vatandır, gurbette bir dost sesidir. Dil bir sevdadır, gereken ilgi gösterilmediğinde küsen nazlı bir yârdır. Dil; bir âşığın sazındaki, sözündeki efkârdır. Dil, dumanlı dağların tepesindeki erimeyen kardır. İplik iplik, nakış nakış işlendiğinde ise yanımıza kârdır."
+ ],
+ "turkceMetin3": [
+  "Türk milletine mensup olmak, ana sütü gibi tertemiz olan dilimize sahip çıkmayı ve Türkçeciliği gerektirir. Türkçeciliğin gayesi ise Türkçeyi sevmek, onun zenginliğine inanmak, varlığını devam ettirmek, onu diğer dillerin sömürüsüne karşı korumak ve etkili bir edebiyat dili hâline getirmektir.",
+  "Kelimelerin bilinçsizce kullanıldığı, dilimize düşünülmeden ve gereğinden fazla yabancı sözcüğün girdiği bir çağda yaşıyoruz ne yazık ki. Peki ya böyle bir dönemde dilimize daha fazla sahip çıkmamız gerekmez mi? Son olarak “Türkçe öksüz kalmasın!” diyor ve kalemiyle, kelâmıyla, dil sevdasıyla Türkçeyi koruyacak, ona sahip çıkacak kişileri bu konuda duyarlı olmaya davet ediyorum."
+ ],
+ "turkceYazan": "Uğur GÜNGÖR",
+ "turkceGorev": "Türkçe Öğretmeni",
+ "etkBaslik": "Etkinliklerimiz",
+ "etkBaslik2": "29 Ekim Cumhuriyet Bayramımız",
+ "etkBaslik3": "Müftülük Ziyaretimiz...",
+ "etk": [
+  "Filistin’e Destek Etkinliğimizden... “Filistin” konusunu işlerken...",
+  "Deprem Tatbikatımız...",
+  "Yangın Tatbikatımız...",
+  "Çanakkale Gezici Müzesi ziyareti",
+  "İlk gün heyecanı...",
+  "",
+  "",
+  "Cumhuriyet’imizin 103. yıldönümünü coşku ile kutladık.",
+  "",
+  "Camiler ve Din Görevlileri Haftası Ziyaretlerimiz",
+  "",
+  "",
+  "İlçe müftümüzden iade-i ziyaret...",
+  "",
+  "İmam Hatipliler Haftası kutlamaları",
+  "10 Kasım Atatürk’ü Anma Haftası",
+  "Dünya Yürüyüş Günü ve Sokak Hayvanlarına Yiyecek Bırakma Etkinliği"
+ ],
+ "hikayeBaslik": "Vatan, Bayrağın Dalgalandığı Yerdir.",
+ "hikayeMetin": [
+  "Ali Bey bir zamanlar Türkiye'de mutlu mesut yaşayan bir gençti. Ta ki mezun olup iş arayışına girene kadar. Annesi hasta, babası ise yaşlı olduğundan kendini bildiğinden beri para hep sıkıntı olmuştu. En sonunda güzel bir iş bulmuştu ama tek sorun bu işin Rusya'da olmasıydı. Vatanını, yurdunu, sevdiklerini ve seveceklerini bırakıp gitmek zorunda kaldı. İş güzel bir işti, iyi bir maaşı ve iyi çalışma saatleri vardı. Fakat taşındığı ilk günden itibaren sanki farklı bir dünyadaymış gibi geldi ona.",
+  "Derken oraya da alıştı ama vatanının hasreti hiç bitmedi. Bir aile sahibi oldu. Bir karısı ve iki küçük çocuğu vardı. Sık sık anne ve babasına para gönderirdi. Bu vatanını neden bıraktığını hep hatırladığının işaretiydi.",
+  "Günlerden bir gün karısının ısrarıyla bir etkinliğe katıldı. Gittiği yerin biraz ilerisinde bir Türk bayrağının dalgalandığını fark etti. Bu bayrağın ne olduğunu merak etti. Sorduğunda bayrağın dalgalandığı evde yıllardır bir Türk’ün yaşadığını, şu an çok yaşlı ve hasta olduğu için birkaç gün önce bakımevine götürüldüğünü öğrendi.",
+  "Adam o kadar memleketine hasretti ki ben gidemiyorsam, ülkemi buraya getiririm demiş ve bu bayrağı asmıştı. Çok şaşırdı Ali. Al bayrak bütün anılarını, o unutulmaz memleketini hatırlattı yeniden, hiç unutmamıştı aslında hep aklındaydı. Bayrağa bir bakış bile sanki onu hasret kaldığı vatanına götürmüştü. Vatanına duyduğu sevgi, vatanına hasret kaldığı yıllarda körelmemiş aksine güçlenmişti. Bir anda kızının koluna hafifçe asılması ile gerçekliğe geri döndü. Biraz afallamıştı ama ona büyük, masum gözlerle bakan kızına döndü ve ne istediğini söylemesini bekledi. Kızı ona: “Baba bu nerenin bayrağı?” diye sordu masum bir merakla.",
+  "Bu soru Ali’yi bir an düşünceye soktu. Sonra kızının gözlerine bakıp dedi ki: “Bu benim vatanımın bayrağı. Benim güzel vatanım Türkiye'nin.” diye basitçe açıkladı. Çünkü kızı daha 6 yaşında küçük, meraklı bir çocuktu. Minik kız çok da anlamış gibi durmadı ama bir soru daha sormadan da duramadı. “Peki orası nerede?” dedi o küçük sesiyle. Ali derin bir nefes aldı ve bunu 6 yaşında bir kıza nasıl açıklayabileceğini düşündü. En sonunda da doğruyu çok kafasını karıştırmadan söylemeye karar kıldı. Dedi ki “Çok uzaklarda kızım.” Sonra bir saniyeliğine durup düşündü. Bu bayrağı dalgalandıran ihtiyar haklıydı. Kızına dönüp ekledi “Ama bayrağın dalgalandığı her yer vatandır kızım.” Minik Vera’nın onu anlayamayacağını biliyordu ama yine de söyledi. Vera tahmin ettiği gibi anlamadı ama sadece kafasını aşağı yukarı sallayarak anlamış gibi yaptı ve o gün onlar için normal bir günden farklı oldu çünkü Ali eve gider gitmez, bir Türk bayrağı alarak evinin çatısına dikti."
+ ],
+ "hikayeYazan": "Muhammed BÜYÜKBAYRAM",
+ "hikayeSinif": "5/B öğrencisi",
+ "kitapBaslik": "Her Kitap Bir Dünya",
+ "kitapSoz": "“Bir insanın sahip olabileceği en büyük servet, okuduğu kitaplardır.”",
+ "kitapSozYazan": "Sabahattin Ali",
+ "kitapGiris": [
+  "Kitap beğenisi tamamen zevk işidir. Her okur, kendini bulduğu kitabın aşığıdır. Kimisi polisiye sever, kimisi fantastik... Kimi bilimkurgu okur, kimi şiirsiz yapamaz. Bu sebeple çocuklarımıza tavsiye kitap almaktan daha da önemlisi onlara “kitabını almayı” öğretmek ve kendi kitabını seçtirmektir. Bunu farkında olsak da birkaç kitap tavsiyesi yapmadan da duramayacağız."
+ ],
+ "kitap": [
+  [
+   "“Apartıman Çocukları”",
+   "Romanının Konusu",
+   "Apartıman Çocukları romanı Müslüman geçinen, para düşkünü Hacı Suduri Efendi’nin apartmanında ucuza oturan kiracılarını dairelerinden çıkartmak için yaptıklarını konu alır. Sırf apartman sakinlerini rahatsız edip kaçırsın diye Almanya’dan yüksek meblağlar ödeyerek cins bir köpek getirir."
+  ],
+  [
+   "“Haritada Kaybolmak”",
+   "Kitabının Konusu",
+   "Haritada Kaybolmak, okuyucularını zamanın uçup gittiği bir dünya turuna çıkarıyor. İpuçları olan ülkeler dünya atlasının yardımıyla bulmaya çalışan romanın kahramanları, okyanusları, dağları ve kıtaları aştığı olaylar konu ediniyor."
+  ],
+  [
+   "“Anadolu Efsanelerinin Peşinde”",
+   "Kitabının Konusu",
+   "Kitapta, Çanakkale’den Tahta At Efsanesi, Hatay’dan Defne’nin Gözyaşları, İzmir’den Büyük İskender’in Rüyası gibi birçok efsane yer alıyor. Çeşitli coğrafyalarda geçen, şiddet içermeyen, ayrımcılığı dışarıda bırakan efsaneleri zevkli bir dille anlatılmaktadır."
+  ]
+ ],
+ "siir1": {
+  "ad": "Beyaz Bir Huzur",
+  "d": [
+   "Sessizdi rüzgar, dağ başından inen.",
+   "Yeni doğmuş bir ışık gibiydi sabah.",
+   "Karanlıklar ardında bıraktın ne varsa,",
+   "Söz oldu yankılandı taş duvarlarda.",
+   "",
+   "Bir yürek attı, bin yankı buldu.",
+   "Köprüler kuruldu zamanın ötesine.",
+   "Ufukta parlayan sessiz bir ateş,",
+   "Nice yılın özlemi ile yandı derinden.",
+   "",
+   "Adını koymadık henüz bugünün,",
+   "Ama herkes biliyor içten içe.",
+   "Kırmızıya çalan bir coşku var havada,",
+   "Ve beyaz bir huzur doluyor göğsümüze."
+  ],
+  "yazan": "İlayda ABOKHALİL",
+  "gorev": "6/A Sınıfı Öğrencisi"
+ },
+ "anlaBaslik": "İnsanı Anlamak Üzerine...",
+ "anlaMetin": [
+  "“Anladım ki maksat Allah’ı aramakmış, Marifet bu, gerisi yalnız çelik çomakmış.” demiş büyük üstad Necip Fazıl Kısakürek ve ne de güzel söylemiş. İnsanı insan yapan en önemli unsur içindeki mânâ arayışıdır zira… Yaşamak, beraberinde anlamayı da getirirse hakkıyla yaşamak olur. Bizi depremi önceden fark edip uluyan köpeklerden, uçuşan kuşlardan bir şeyler ayırmalıdır. Madem önceden hissedemiyoruz olacakları, o halde hakkı ile idrak edebilmeli yaşananları…",
+  "Anlamak yolunda, Hakikat arayışında ilk iş benlik, toplum, tarih ve tabiat gibi engelleri aşmaktır. Bu engeller ancak tersten aşılabilir. Sahip olmak, elde etmek gibi hırsları bir kenara bırakıp bunlardan vazgeçerek sahip oluruz daha kıymetlilerine... Maalesef bizler ulaşmak isteyip ulaşamadıklarımızdan muzdaribiz her daim, hayat serüveninde yaşadığımız en küçük olumsuzluktan bile şikayetleniriz. Oysa her gerilim kötü değildir! Gerilmeyen bir yay oku ne kadar uzağa fırlatabilir? \"Gözden yaş inmeyince gönülde ot bitmez\" der Mevlana, bu yüzden acılar, hakikate açılan bir kapıdır aslında... Doğru yerden bakılırsa sıkıntılar insanı daha ileriye taşır, olgunlaştırır ve Hakikat arayışına ulaştırır.",
+  "Bir hakikat araştırmacısına sunulan yöntem metodolojisinde 4 unsur vardır. Bunlar Şeriat, Tarikat, Hakikat ve Marifettir. Şeriat; üstten (Allah'tan ) gelendir. O gelen temizdir, kâmildir. Birebir Hakikate ulaşmak için vardır ve bir ölçektir. Tarikat mevzusu seçim mevzusudur, gidilecek yol belirlenir. Hakikat; haktan gelir, hakkı temsil eder. Kendi başına var olan ve varlığı için başka şeye ihtiyacı olmayan tek şey Hakikattir. Ancak bu Hakikatin anlaşılması için gerekli olan şey marifettir. Marifet kendi aciziyetinle Hakikate dahil olmandır. Herkesin kendinde olanı hamura katmasıdır. İnsan yoksa her şey olduğu yerde kalır. Bu yüzden en önemli unsur Marifettir. Çünkü aslında Hakikat içerisindeki hakikati temsil eden şey de Marifettir.",
+  "Hakikat arayışının en önemli araştırmacılarından biri şüphesiz Gazali olmuştur. Gazali gençliğinden beri hakikatleri kavramaya susamış olmasının, Allah tarafından yaratılışından ileri geldiğini, kendisinin bu hususta bir ihtiyacının olmadığını söylemiştir. Kendisindeki bu hal ile insanın anlam arayışında karşısına çıkan başlangıçta değindiğimiz; benlik, toplum, tarih ve tabiat engellerini aşmış, bu istidat ile taklit bağını da geçerek geleneksel akîdelerden âzâde kalmıştır. İlk sorusu \"Bilgi nedir?\" olmuş, bu hususta mahsusat ve zaruriyet üzerine düşünmüş, bilgi düzeyinde vardığı son noktaya Allah'ın kalbine attığı nur sayesinde ulaştığını belirtmiştir. Hakikat araştırmacıları olarak kabul ettiği Mütekellimler, Ehl-i Tâlim ve Felsefeciler Hakikat arayışında onu tatmin etmemiştir. Aradığı Hakikate ancak Allah ve Nübüvvet ziyası ile ulaşacağını anlaması onu Tasavvuf tarîkinin özüne ulaştırmıştır. Tasavvuf tabii ki ilim ve amelden ibarettir. Bu sebeple bu tarikin ilim cihetine vakıf olur ancak bu gayeye öğrenmekle değil yaşamak ve tatmakla ulaşılacağını anlar. Zira sarhoşluğu bilmek ile sarhoş olmak aynı şey değildir. Dünya ile bağlarını koparıp Allah'a yöneldiği 10 senelik inziva döneminde anlar ki mutasavvıflar Allah'ın yolunu tutanlardır ve Şems'in de dediği gibi \"Mânâ Allah'tır\". Bu sırra erdikten sonra yeniden tedris ve irşad yoluna girer, 53 yaşında vefat eder. Vefat etmeden evvel ömrünü ibadete adamış olan kardeşi Ahmet Gazali için \"Biz aradık, o buldu” der.",
+  "Nasıl ki seven kimse her yüzde sevdiğinin gözlerini ararsa insanın da her yerde aradığı şey Yaradan’dır aslında. Zira \"Kalpler ancak Allah'ı anmakla huzur bulur \" (Ra’d Suresi 28.ayet) ve alemde her ne var ise Hakk'ın nurudur. Bu yüzden kişi annesinden doğduğu gün değil Allah'ı bulduğu gün doğmuştur."
+ ],
+ "anlaYazan": "Emine ATÇEKEN",
+ "anlaGorev": "Din Kültürü ve Ahlak Bilgisi Öğretmeni",
+ "sanalBaslik": "Sanal Tehlike",
+ "sanalMetin": [
+  "Bir zamanlar çocukların dünyasını sokaklar, oyun alanları, okul bahçeleri ve arkadaş sohbetleri şekillendirirdi. Merak ettikleri soruların yanıtlarını büyüklerine sorar, çevrelerini gözlemleyerek keşfeder, arkadaşlık ilişkileri içinde kendilerini tanırlardı. Bugün ise çocukluğun sınırları değişti. Çocuklar artık yalnızca sokaklarda ve okul bahçelerinde değil, algoritmaların yön verdiği, sınırları çoğu zaman belirsiz dijital alanlarda da büyüyor.",
+  "Dijital dünya çocuklara öğrenme, üretme, bilgiye erişme ve iletişim kurma konusunda önemli fırsatlar sunuyor. Ancak bu imkânlar, henüz gelişimini sürdüren çocukların baş etmekte zorlanabileceği riskleri de beraberinde getiriyor. Okuldan eve dönen bir çocuğun dünyası, odasının kapısını kapatmasıyla sona ermiyor. Küçük bir ekranın ardında, kuralları her zaman görünür olmayan geniş bir dünya uzanıyor. Üstelik burada yaşananların önemli bir bölümü yetişkinlerin bilgisi dışında gerçekleşebiliyor.",
+  "# Merakın Karşısındaki Görünmez Tehlikeler",
+  "Çocukları dijital dünyaya yönelten nedenlerin başında merak, eğlenme, arkadaşlarıyla bağ kurma, kabul görme ve kendini ifade etme ihtiyacı geliyor. Bunlar çocukluk ve ergenlik döneminin doğal gelişimsel özellikleri. Özellikle beynin gelişimini sürdürdüğü bu yıllarda anlık haz veren uyaranlara yönelme güçlü iken dürtüleri düzenleme ve davranışların uzun vadeli sonuçlarını değerlendirme becerileri henüz olgunlaşma aşamasındadır.",
+  "Ortaokul yıllarında akranların düşünceleri, beğenilme arzusu ve bir gruba ait olma ihtiyacı giderek önem kazanır. Dijital platformlar da tam bu ihtiyaçların kesiştiği noktada yer alır. Beğeniler, takipçi sayıları, yorumlar ve çevrim içi gruplar çocuğun kendisini ve başkalarıyla ilişkisini değerlendirme biçimini etkileyebilir.",
+  "Üstelik otomatik oynatma, bildirimler, oyun ödülleri ve sürekli yenilenen içerikler dikkati ekranda tutacak biçimde tasarlanmıştır. Bir sonraki videonun kendiliğinden başlaması ya da yeni bir ödül kazanma ihtimali, çocuğun içerik akışından ayrılmasını zorlaştırabilir. Böylece çocuk, ne kadar zamandır ekran karşısında olduğunu fark etmeden bitmek bilmeyen bir akışın içinde bulabilir kendisini.",
+  "Bu akışta karşılaşılabilecek tehlikeler oldukça çeşitlidir: şiddet içerikleri, siber zorbalık, çevrim içi istismar, mahremiyet ihlalleri, zararlı akımlar, gerçek dışı yaşam modelleri ve kontrolsüz kullanım... Üstelik tehlikeler her zaman tehlikeli görünerek ortaya çıkmaz. Bazen bir oyun daveti, arkadaşlık isteği veya sıradan bir sohbet olarak başlayan etkileşim, zamanla kişisel bilgilerin paylaşılmasına, duygusal manipülasyona ya da istismara dönüşebilir.",
+  "Çocukların karşılaştıkları her bilgiyi eleştirel bir süzgeçten geçirebileceklerini, gerçek ile kurguyu her durumda ayırt edebileceklerini veya kendilerini bütün tehlikelere karşı koruyabileceklerini düşünmek gerçekçi değildir. Sınırlı yaşam deneyimleri ve gelişmekte olan bilişsel-duygusal becerileri nedeniyle dijital güvenlik, yalnızca çocuğun dikkatli olmasına bırakılabilecek bir sorumluluk değildir."
+ ],
+ "sanalMetin2": [
+  "# Çocuklar Neden Dijital Dünyada Kayboluyor?",
+  "Çocuğun ekranla kurduğu ilişkiyi anlamak için yalnızca teknolojiye değil, iç dünyasına da bakmak gerekir. Bazen ekran, sıkılan bir çocuğun eğlence arayışıdır; bazen yalnızlık hissine verdiği bir yanıttır. Bazen de gerçek yaşamda başaramadığı, kabul görmediği veya kontrol edemediği durumların karşısında kendisini güçlü hissettiği bir alana dönüşür.",
+  "Özellikle ergenlikte akran kabulü, sosyal karşılaştırma ve aidiyet ihtiyacı belirginleşir. Sosyal medyada alınan beğeniler, takipçi sayıları ve başkalarının yaşamlarına ilişkin paylaşımlar, gencin kendilik algısını etkileyebilir. Gerçek yaşamda karşılanmayan duygusal ihtiyaçlar sanal ortamlarda geçici olarak giderildiğinde çocuk dijital dünyada daha fazla zaman geçirmeye yönelebilir.",
+  "Dolayısıyla dijital risklerin bir bölümü, çocukların gelişimsel ihtiyaçlarının istismar edilmesiyle ilişkilidir. Bu meseleyi yalnızca ekran süresi veya teknik önlemler üzerinden değerlendirmek eksik kalır. Çocuğun dijital ortamda ne aradığını, orada hangi ihtiyacını karşılamaya çalıştığını anlamak da koruyucu yaklaşımın temel parçalarındandır."
+ ],
+ "sanalMetin3": [
+  "Dijital tehlikeler karşısında yetişkinlerin ilk tepkisi çoğu zaman yasaklamak, kısıtlamak veya daha sıkı kontrol etmek oluyor. Yaşa uygun olmayan içeriklere erişimin sınırlandırılması, ekran süresinin düzenlenmesi ve ebeveyn denetim araçlarının kullanılması elbette önemli. Ancak güvenliği yalnızca yasaklarla sağlamak mümkün değil. Çünkü çocuk, yetişkinin gözetiminde olmadığı zamanlarda da karşılaştığı durumları değerlendirebilmeli ve güvenli kararlar verebilmelidir.",
+  "Tanımadığı birinin arkadaşlık isteğini neden kabul etmemesi gerektiğini, kişisel bilgilerini niçin paylaşmaması gerektiğini ve kendisini rahatsız eden bir mesajla karşılaştığında ne yapabileceğini bilmelidir. Daha da önemlisi, dijital ortamda bir hata yaptığında veya uygunsuz bir içerikle karşılaştığında cezalandırılma korkusuyla sessiz kalmamalıdır.",
+  "Bir çocuk çevrim içi zorbalığa uğradığında, istemediği bir görüntüyle karşılaştığında ya da tanımadığı biriyle riskli bir iletişim kurduğunda ailesine veya güvendiği bir yetişkine bunu anlatabilmelidir. Bunun yolu korkuya değil güvene dayalı bir ilişkiden geçer. Çocuk, yaşadıklarını paylaştığında suçlanmayacağını, dinleneceğini ve çözüm için destek göreceğini bilmelidir. Aksi hâlde tehlikeler kadar, çocuğun bunlar karşısında sessiz kalması da ciddi bir risk oluşturur.",
+  "Çocukları korumak, yalnızca hangi uygulamaları kullanmamaları gerektiğini söylemek değildir. Onlara tehlikeleri tanımayı, istemedikleri durumlara hayır diyebilmeyi, kişisel sınırlarını korumayı ve gerektiğinde yardım istemeyi öğretmektir.",
+  "# Ekranın Ötesinde Bir Çocukluk",
+  "Çocuklar dijital dünyaya yalnızca eğlenmek veya vakit geçirmek için yönelmiyor. Bazen sıkıldıkları, yalnız hissettikleri ya da anlaşılmadıkları için; bazen de gerçek yaşamda karşılayamadıkları aidiyet ve kabul görme ihtiyaçlarını sanal ortamlarda gidermeye çalıştıkları için orada bulunuyorlar. Bu nedenle dijital risklerle mücadeleyi yalnızca ekran süresine indirgemek, meselenin önemli bir bölümünü gözden kaçırmak demektir. Çocuğun duygusal ihtiyaçlarını anlamak, onunla güven ilişkisi kurmak ve gerçek yaşam bağlarını güçlendirmek de en az teknik önlemler kadar önemlidir.",
+  "Aile içindeki iletişim, arkadaşlık ilişkileri ve sosyal etkinlikler, çocuğun dijital dünyayla kurduğu ilişkinin niteliğini etkiler. Çünkü çocuk yalnızca bilgi edinerek değil, hayatı deneyimleyerek gelişir. Arkadaşlarıyla oynarken iş birliğini, bir oyunu kaybettiğinde yeniden denemeyi, anlaşmazlık yaşadığında çözüm aramayı öğrenir. Gerçek yaşam ona sabretmeyi, hayal kırıklığıyla baş etmeyi, başkalarının duygularını anlamayı ve davranışlarının sonuçlarını görmeyi öğretir.",
+  "Dijital dünya ise kimi zaman bu deneyimlerin hızlandırılmış ve filtrelenmiş benzerlerini sunar. Bir tuşla yeni bir oyun başlatılabilir; ancak bozulan bir arkadaşlığı onarmak aynı kolaylıkta değildir. Bir video birkaç saniyede değiştirilebilir; fakat bir insanın duygularını anlamak zaman, dikkat ve çaba gerektirir.",
+  "İşte bu nedenle çocukların dijital dünyadaki varlıklarını güçlendirmeye çalışırken gerçek dünyadaki varlıklarını zayıflatmamalıyız. Onlara yalnızca daha fazla ekran değil, daha fazla temas; yalnızca sanal etkileşim değil, gerçek iletişim sunmalıyız. Çocuğun anlattıklarını dinlemek yerine sürekli telefonumuzu kontrol ettiğimizde, onun dijital dünyasını anlamaya çalışmadan eleştirdiğimizde aramızdaki mesafeyi büyütebiliriz.",
+  "Çocukları dijital dünyanın bütün tehlikelerinden uzak tutmak mümkün olmayabilir. Ancak onları bu dünyada savunmasız bırakmamak yetişkinlerin sorumluluğudur. Güvenli internet kullanmayı öğretmek kadar, kendilerini güvende hissedecekleri ilişkiler kurmak da önemlidir.",
+  "Çünkü teknoloji ne kadar gelişirse gelişsin, bir çocuğun karşılaştığı güçlükleri paylaşabilmesini, tehlikeleri fark edebilmesini ve yardım isteyebilmesini sağlayan en güçlü unsur, hâlâ güven duyduğu bir insanla kurduğu bağdır."
+ ],
+ "sanalYazan": "Pınar PEKMEZCİ",
+ "sanalGorev": "Rehberlik ve Psikolojik Danışmanı",
+ "tarihBaslik": "Geçmişin Işığında Geleceğe Yürümek",
+ "tarihMetin": [
+  "Tarih; yalnızca takvim yapraklarına sıkışmış olaylar bütünü değil, bugünü anlamlandıran ve yarını inşa eden en güçlü pusuladır. Geçmişin tecrübesiyle aydınlanan bir gelecek için tarih bilincinin toplumsal ve bireysel hayatımızdaki yerine yakından bakıyoruz.",
+  "Bir insan için hafıza ne kadar hayatiyse, bir millet için de tarih bilinci o denli önemlidir. Atalarımızın \"Geçmişini bilmeyen geleceğine yön veremez.\" sözü, bu hakikatin en güzel ifadesidir. Nesiller arasında görünmez ama sarsılmaz bir köprü kuran tarih; bugünü anlamlandırmamızı, geçmişteki hatalardan ders çıkarmamızı ve geleceğimize sağlam bir rota çizmemizi sağlar. Bu yönüyle tarih bilinci, bir milletin varlığını sürdürmesini sağlayan en temel güçtür.",
+  "Tarih bilinci, yalnızca geçmişteki savaşları ya da antlaşma tarihlerini ezberlemekten ibaret değildir. Eğitimci bir gözle bakıldığında asıl meselenin, yaşanan olayların neden ve sonuçlarını kavrayarak bu birikimden bugüne dair çıkarımlar yapabilmek olduğu görülür. Zira tarih, insanlığa yol gösteren dev bir tecrübe hazinesidir."
+ ],
+ "tarihMetin2": [
+  "Günümüzde tanıklık ettiğimiz siyasi, sosyal ve ekonomik sınamaların çoğunun kökleri geçmişteki olaylara uzanır. \"Tarih tekerrürden ibarettir.\" sözü de dün ile bugün arasındaki bu kopmaz bağı hatırlatır. Dolayısıyla tarihi doğru okumak ve analiz etmek, geleceğin inşasında kritik bir rol oynar. Aynı zamanda tarih, insanlığa tutulan en dürüst aynadır. Kibirle yıkılan imparatorlukları, cehaletin getirdiği karanlıkları ve savaşların savurduğu hayatları gördükçe kalbimizdeki vicdan derinleşir. Öte yandan, en ağır yıkımların bile ardından küllerinden yeniden doğan medeniyetlere tanıklık etmek, insana en umutsuz anlarda dahi ayağa kalkma cesareti verir. Geçmişin hüznünden pay çıkarmak, bugünün adımlarını çok daha şefkatli ve bilinçli atmamızı sağlar."
+ ],
+ "tarihMetin3": [
+  "Bununla birlikte tarih bilinci, toplumları bir arada tutan en güçlü mayadır. Ortak bir geçmişi paylaşan ve benzer zorlukların üstesinden gelmiş insanların birbirine kenetlenmesi çok daha kolaydır. \"Ağaç kökünden büyür.\" atasözünde vurgulandığı gibi, kendi köklerini tanıyan ve kültürel mirasına sahip çıkan toplumlar geleceğe daha emin adımlarla yürür. Bizler de öz değerlerimizi unutmadan, geçmişimizden aldığımız ilhamla kendimizi ve yeni nesilleri sürekli geliştirmeliyiz.",
+  "Nihayetinde tarih, insanlığın ortak hatıra defteridir. Bu defterin sayfalarını aralamak yalnızca geçmişi öğrenmek değil, insan olmanın kırılganlığını ve büyüklüğünü yeniden keşfetmektir. Kendi hikâyemizin nereden başladığını bilerek yola devam ettiğimiz sürece ne geçmişin izleri silinir ne de yarına dair umutlarımız tükenir. Mustafa Kemal Atatürk'ün, \"Türk çocuğu ecdadını tanıdıkça daha büyük işler yapmak için kendinde kuvvet bulacaktır.\" sözü ise bizlere en büyük sorumluluğumuzu hatırlatır. Tarih bilincine sahip bireyler ve eğitimciler olarak geçmişimizi derinlemesine öğrenmeli, gelecek nesillere bu sağlam mirası aktarmalıyız."
+ ],
+ "tarihYazan": "Ömer OKUR",
+ "tarihGorev": "Sosyal Bilgiler Öğretmeni",
+ "bulmacaBaslik": "Sarmal Bulmaca",
+ "matBaslik": "Matematik Köşesi",
+ "gulBaslik": "Gülelim, Düşünelim",
+ "imanBaslik": "Bilgi Seli",
+ "kuranBaslik": "Kur’an-ı Kerim’i Tanıyalım",
+ "arkaIcBaslik": "Senin de sesin yankılansın",
+ "arkaIcMetin": [
+  "Yazın, şiiriniz, resminiz ya da fotoğrafınız bir sonraki sayımızda yer alabilir. Çalışmalarınızı Türkçe öğretmenlerimize teslim edin.",
+  "Dergimizin internet sürümünü okumak için kodu telefonunuzla okutun."
+ ],
  "g": {
   "kapak": {
-   "src": "gorsel/kapak.jpg"
-  },
-  "h0": {
-   "src": "gorsel/sahne.jpg"
-  },
-  "h1": {
-   "src": "gorsel/bahce.jpg"
-  },
-  "h2": {
-   "src": "gorsel/konuk.jpg"
-  },
-  "h3": {
-   "src": "gorsel/avlu.jpg"
-  },
-  "h4": {
-   "src": "gorsel/anma.jpg"
-  },
-  "foto0": {
-   "src": "gorsel/salon.jpg",
+   "src": "gorsel/yanki/kapak.jpg",
    "x": 50,
-   "y": 50
+   "y": 55
   },
-  "foto1": {
-   "src": "gorsel/cicek.jpg"
-  },
-  "foto2": {
-   "src": "gorsel/konuk.jpg"
-  },
-  "rop": {
-   "src": "gorsel/portre2.jpg",
-   "x": 50,
-   "y": 20
-  },
-  "rop2": {
-   "src": "gorsel/sinif.jpg",
+  "icfoto": {
+   "src": "gorsel/yanki/icindekiler.jpg",
    "x": 78,
    "y": 50
   },
-  "konu": {
-   "src": "gorsel/hoca.jpg"
+  "mars": {
+   "src": "gorsel/yanki/mars.jpg",
+   "x": 30,
+   "y": 50
   },
-  "konu2": {
-   "src": "gorsel/kapak.jpg",
-   "x": 100,
-   "y": 38
+  "siir0": {
+   "src": "gorsel/yanki/karakas.jpg",
+   "x": 55,
+   "y": 40
   },
-  "oyku": {
-   "src": "gorsel/raf.jpg"
+  "ok0": {
+   "src": "gorsel/yanki/okul00.jpg"
   },
-  "oyku2": {
-   "src": "gorsel/arka.jpg",
-   "x": 50,
-   "y": 90
+  "ok1": {
+   "src": "gorsel/yanki/okul01.jpg"
   },
-  "bilim": {
-   "src": "cizim:egri"
+  "ok2": {
+   "src": "gorsel/yanki/okul02.jpg"
   },
-  "bilim2": {
-   "src": "gorsel/kapak.jpg",
-   "x": 50,
-   "y": 84
+  "ok3": {
+   "src": "gorsel/yanki/okul03.jpg"
   },
-  "r0": {
-   "src": "gorsel/resim1.jpg"
+  "ok4": {
+   "src": "gorsel/yanki/okul04.jpg"
   },
-  "r1": {
-   "src": "gorsel/resim2.jpg"
+  "ok5": {
+   "src": "gorsel/yanki/okul05.jpg"
   },
-  "r2": {
-   "src": "gorsel/resim3.jpg"
+  "ok6": {
+   "src": "gorsel/yanki/okul06.jpg"
   },
-  "r3": {
-   "src": "gorsel/resim4.jpg"
+  "ok7": {
+   "src": "gorsel/yanki/okul07.jpg"
   },
-  "r4": {
-   "src": "gorsel/resim5.jpg"
+  "ok8": {
+   "src": "gorsel/yanki/okul08.jpg"
   },
-  "r5": {
-   "src": "gorsel/resim6.jpg"
+  "ok9": {
+   "src": "gorsel/yanki/okul09.jpg"
   },
-  "arka": {
-   "src": "gorsel/arka.jpg"
+  "ok10": {
+   "src": "gorsel/yanki/okul10.jpg"
+  },
+  "ok11": {
+   "src": "gorsel/yanki/okul11.jpg"
+  },
+  "ok12": {
+   "src": "gorsel/yanki/okul12.jpg"
+  },
+  "ok13": {
+   "src": "gorsel/yanki/okul13.jpg"
+  },
+  "turkce": {
+   "src": "gorsel/yanki/gungor.jpg",
+   "x": 60,
+   "y": 40
+  },
+  "etk0": {
+   "src": "gorsel/yanki/etk00.jpg"
+  },
+  "etk1": {
+   "src": "gorsel/yanki/etk01.jpg"
+  },
+  "etk2": {
+   "src": "gorsel/yanki/etk02.jpg"
+  },
+  "etk3": {
+   "src": "gorsel/yanki/etk03.jpg"
+  },
+  "etk4": {
+   "src": "gorsel/yanki/etk04.jpg"
+  },
+  "etk5": {
+   "src": "gorsel/yanki/etk05.jpg"
+  },
+  "etk6": {
+   "src": "gorsel/yanki/etk06.jpg"
+  },
+  "etk7": {
+   "src": "gorsel/yanki/etk07.jpg"
+  },
+  "etk8": {
+   "src": "gorsel/yanki/etk08.jpg"
+  },
+  "etk9": {
+   "src": "gorsel/yanki/etk09.jpg"
+  },
+  "etk10": {
+   "src": "gorsel/yanki/etk10.jpg"
+  },
+  "etk11": {
+   "src": "gorsel/yanki/etk11.jpg"
+  },
+  "etk12": {
+   "src": "gorsel/yanki/etk12.jpg"
+  },
+  "etk13": {
+   "src": "gorsel/yanki/etk13.jpg"
+  },
+  "etk14": {
+   "src": "gorsel/yanki/etk14.jpg"
+  },
+  "etk15": {
+   "src": "gorsel/yanki/etk15.jpg"
+  },
+  "etk16": {
+   "src": "gorsel/yanki/etk16.jpg"
+  },
+  "hikaye": {
+   "src": "gorsel/yanki/deniz.jpg",
+   "y": 60
+  },
+  "kitap0": {
+   "src": "gorsel/yanki/kitap1.jpg"
+  },
+  "kitap1": {
+   "src": "gorsel/yanki/kitap2.jpg"
+  },
+  "kitap2": {
+   "src": "gorsel/yanki/kitap3.jpg"
+  },
+  "siir1": {
+   "src": "gorsel/yanki/orman.jpg",
+   "x": 40
+  },
+  "anla": {
+   "src": "gorsel/yanki/sema.jpg",
+   "y": 35
+  },
+  "sanal": {
+   "src": "gorsel/yanki/pekmezci.jpg",
+   "y": 30
+  },
+  "sanal1": {
+   "src": "gorsel/yanki/oyun1.jpg"
+  },
+  "sanal2": {
+   "src": "gorsel/yanki/oyun2.jpg"
+  },
+  "tarih": {
+   "src": "gorsel/yanki/okur.jpg",
+   "y": 35
+  },
+  "bulmaca": {
+   "src": "gorsel/yanki/bulmaca.jpg"
+  },
+  "matematik": {
+   "src": "gorsel/yanki/matematik.jpg"
+  },
+  "iman": {
+   "src": "gorsel/yanki/iman.jpg"
+  },
+  "kuran": {
+   "src": "gorsel/yanki/kuran.jpg"
+  },
+  "gul0": {
+   "src": "gorsel/yanki/gul1.jpg"
+  },
+  "gul1": {
+   "src": "gorsel/yanki/gul2.jpg"
+  },
+  "gul2": {
+   "src": "gorsel/yanki/gul3.jpg"
+  },
+  "gul3": {
+   "src": "gorsel/yanki/gul4.jpg"
+  },
+  "gul4": {
+   "src": "gorsel/yanki/gul5.jpg"
+  },
+  "gul5": {
+   "src": "gorsel/yanki/gul6.jpg"
   }
  },
- "kapakBaslik": "Ya tutarsa?",
- "kapakAlt": "Nasreddin Hoca’nın göle çaldığı maya bize ne anlatıyor?",
- "kapakYan": [
-  [
-   "Röportaj",
-   "Öğretmenimizle bir teneffüs"
-  ],
-  [
-   "Bilim",
-   "Yoğurt nasıl tutar?"
-  ],
-  [
-   "Öykü",
-   "Kütüphanedeki kaşık"
-  ]
- ],
- "editorBaslik": "Bir derginin ilk sayısı nasıl çıkar?",
- "editorMetin": [
-  "Merhaba,",
-  "Elinizde tuttuğunuz dergi bir teneffüste başladı. Üç öğrenci, öğretmenler odasının kapısını çalıp “Bizim niye dergimiz yok?” diye sordu. İyi bir cevabımız yoktu. Onun yerine bir kutu koyduk, üstüne “Yazını buraya bırak” yazdık.",
-  "İlk hafta kutudan iki şiir ile bir yemekhane menüsü çıktı. İkinci hafta kutu doldu. Yazıları okuduk, seçtik, düzelttik, bazılarını geri gönderip “Biraz daha anlat” dedik. En çok bu kısmı sevdik, çünkü geri gelen her yazı öncekinden iyiydi.",
-  "Kapakta Nasreddin Hoca var. Akşehir’de yaşayıp ondan söz etmeden dergi çıkarmak olmazdı. Göle maya çalan birinin ne düşündüğünü merak ettik ve 14. sayfada bunun peşine düştük. 18. sayfada ise aynı mayayı tencerede denedik. O tuttu.",
-  "Sayfaları çevirirken bir yanlış bulursanız bize yazın. Bir eksik bulursanız daha iyi, onu ikinci sayıda siz yazarsınız.",
-  "İyi okumalar."
- ],
- "mudurBaslik": "Okulun sesi, öğrencinin sesidir",
- "mudurMetin": [
-  "Bir okulu yalnız binası, sıraları ve sınavlarıyla anlatamazsınız. Koridorunda ne konuşulduğuna, bahçesinde ne oynandığına, kütüphanesinde hangi kitabın en çok yıprandığına bakmanız gerekir. Bu dergi, o küçük ayrıntıları kaydetmek için çıkıyor.",
-  "Öğrencilerimiz yazarken üç şey öğrendi: Soru sormayı, dinlemeyi ve yazdığını yeniden okumayı. Üçü de yalnız dergi için değil, hayat için gerekli.",
-  "Emeği geçen öğrencilerimize, onlara zaman ayıran öğretmenlerimize ve bizi her zaman destekleyen velilerimize teşekkür ediyorum. İlk sayımız hayırlı olsun."
- ],
- "mudurSoz": "Yazmak, düşündüğünü bir kez daha düşünmektir.",
- "haberBaslik": "Ekimden kasıma altı gün",
- "h0": {
-  "g": "29 Ekim",
-  "b": "Cumhuriyet’i birlikte kutladık",
-  "a": "Cumhuriyet Bayramı programı, çok amaçlı salon.",
-  "m": [
-   "Cumhuriyet Bayramı’nı çok amaçlı salonda düzenlenen programla kutladık. Öğrenciler sahnedeydi, veliler ve öğretmenler salondaydı.",
-   "Haberin devamında programı hazırlayan öğrencilerle kısa bir konuşma yer alacak: Kaç gün prova yaptılar, sahneye çıkmadan önce ne hissettiler, en çok hangi bölüm alkışlandı? İki öğrencinin ağzından birer cümle yeterli."
-  ]
- },
- "h1": {
-  "g": "13 Ekim",
-  "b": "Deprem tatbikatında sıraların altındaydık",
-  "a": "Tatbikatın ardından toplanma alanı.",
-  "m": [
-   "Zil çalınca sıraların yanına çöktük, kapandık, tutunduk. Ardından sınıf sınıf bahçeye çıktık. Buraya okulun kaç dakikada boşaldığı yazılacak."
-  ]
- },
- "h2": {
-  "g": "22 Ekim",
-  "b": "İmam Hatip Haftası’nda konuklarımız vardı",
-  "a": "Haftanın konukları öğretmenlerimizle.",
-  "m": [
-   "Hafta boyunca konuşmalar yapıldı, öğrenciler hazırladıkları etkinlikleri sundu. Akşehir İlim Yayma Cemiyeti ve İlçe Müftüsü Ahmet Müjdeci okulumuzu ziyaret etti."
-  ]
- },
- "h3": {
-  "g": "6 Kasım",
-  "b": "Vakti Kuşanmak projesi Yunus Emre Camii’nde",
-  "a": "Öğrencilerimiz cami avlusunda.",
-  "m": [
-   "Kız öğrencilerimiz öğretmenleriyle birlikte cuma namazı için Yunus Emre Camii’ndeydi. Katılan bir öğrencinin izlenimi buraya gelecek."
-  ]
- },
- "h4": {
-  "g": "10 Kasım",
-  "b": "Atatürk’ü saygıyla andık",
-  "a": "Anma programından.",
-  "m": [
-   "Öğrencilerimizin katıldığı programda Gazi Mustafa Kemal Atatürk’ü andık. Okunan şiirlerin adları ve okuyan öğrenciler bu paragrafa eklenecek."
-  ]
- },
- "kisa": [
-  [
-   "Okul takımı",
-   "Turnuva sonuçları ve oyuncuların adları."
-  ],
-  [
-   "Kütüphane",
-   "Dönemin en çok okunan üç kitabı."
-  ],
-  [
-   "Bilim fuarı",
-   "Başvuru tarihi ve danışman öğretmen."
-  ],
-  [
-   "Gezi",
-   "Gidilen yer, katılan sınıflar."
-  ]
- ],
- "fotoBaslik": "Salon doldu, sahne öğrencilerindi",
- "fotoGiris": "24 Kasım Öğretmenler Günü’nde yöneticiler, öğretmenler ve öğrenciler çok amaçlı salonda buluştu.",
- "fotoMetin": [
-  "Program başlamadan yarım saat önce kulis, salondan daha kalabalıktı. Bir köşede şiir tekrar ediliyor, öbür köşede kaybolan bir kurdele aranıyordu.",
-  "Bu bölüm o günün hikâyesini baştan sona anlatacak. Muhabirimiz üç soruya cevap arayacak: Kim ne hazırladı? Salonda en çok neye gülündü? Öğretmenler ne dedi?",
-  "Son paragraf, sahne toplandıktan sonrasına ayrıldı."
- ],
- "fotoA0": "Öğretmenler Günü programı, çok amaçlı salon.",
- "fotoA1": "Öğretmenlerimize çiçek.",
- "fotoA2": "Sahneden önce son tekrar.",
- "fotoYazan": "Haber: Öğrenci adı, 7-A",
- "ropBaslik": "“Merak eden çocuk, yarım kalan cümleyi tamamlamadan uyuyamaz”",
- "ropGiris": "Yirmi dakikalık bir teneffüste ne konuşulur? Öğretmenimizle radyoları, mukavva saatleri ve iyi soruyu konuştuk.",
- "ropKisi": "Ad Soyad, branş öğretmeni",
- "ropYazan": "Röportaj: Öğrenci adı, 7-A. Fotoğraf: Öğrenci adı, 8-A",
- "ropSoz": "Cevabı duyunca aklınıza ikinci bir soru geliyorsa, birincisi iyidir.",
- "ropSoru": [
-  [
-   "Çocukken en çok neyi merak ederdiniz?",
-   "Radyonun içinde kimin oturduğunu. Evde kahverengi, büyük bir radyo vardı. Bir gün arkasını açtım, kimse yoktu. Hem üzüldüm hem rahatladım. Sonra o tellerin nasıl konuştuğunu öğrenmek istedim."
-  ],
-  [
-   "Öğretmen olmaya ne zaman karar verdiniz?",
-   "Kardeşime saat okumayı öğrettiğim gün. Üç kez anlattım, olmadı. Dördüncüde mukavvadan bir saat yaptık, kollarını kendi çevirdi ve yüzü aydınlandı. O yüzü tekrar görmek istedim."
-  ],
-  [
-   "Derste en sevdiğiniz an hangisi?",
-   "Sınıfın bir anda sustuğu an. Korkudan değil, düşünmekten susmuşlarsa. Üç saniye sürer ama o üç saniye için bütün gece hazırlanırım."
-  ],
-  [
-   "Teneffüste bizi izlerken ne düşünüyorsunuz?",
-   "Derste sessiz duran birinin bahçede oyun kurduğunu görüyorum. O zaman soruyu yanlış yerde sorduğumu anlıyorum."
-  ],
-  [
-   "Sizce iyi soru nasıl olur?",
-   "Cevabı duyunca aklınıza ikinci bir soru geliyorsa birincisi iyidir. “Kaç?” diye sorarsanız sayı alırsınız. “Nasıl oldu?” diye sorarsanız hikâye alırsınız."
-  ],
-  [
-   "Bize bir kitap ve bir alışkanlık önerir misiniz?",
-   "Kitap, elinizde yarım duran hangisiyse o. Alışkanlık da gün bitmeden bir cümle yazmak. Bir yıl sonra elinizde 365 cümle olur."
-  ]
- ],
- "ropAlt": "Dersten bir an.",
- "konuBaslik": "Ya tutarsa?",
- "konuGiris": "Yedi yüzyıldır aynı göle aynı kaşık uzanıyor. Hoca’nın en kısa fıkralarından biri neden hâlâ anlatılıyor?",
- "konuYazan": "Yazan: Öğrenci adı, 8-B",
- "konuMetin": [
-  "Fıkrayı herkes bilir. Hoca göl kıyısına çömelmiş, elindeki kaşıkla suya yoğurt çalıyor. Geçen biri duruyor, bakıyor, dayanamayıp soruyor: “Hocam, ne yapıyorsun?” Hoca, “Göle maya çalıyorum,” diyor. Adam gülüyor: “Hiç koca göl maya tutar mı?” Hoca kaşığı bir daha daldırıyor: “Ya tutarsa?”",
-  "Bu cümlede soru işareti var ama soru yok. Hoca gölün tutmayacağını biliyor. Yoldan geçen de biliyor. Aralarındaki fark, birinin bildiği hâlde denemesi.",
-  "Sınıfta küçük bir anket yaptık. “Olmayacağını bildiğin bir şeyi en son ne zaman denedin?” diye sorduk. Cevapların çoğu derslerle ilgili değildi. Biri küs olduğu arkadaşına mektup yazmış. Biri, seçilmeyeceğini düşündüğü takıma başvurmuş. Mektup cevapsız kalmış, takım seçmesi iyi geçmiş.",
-  "Hoca’nın türbesi şehrimizde. Kapısında kocaman bir kilit asılı durduğu, yanlarının ise açık olduğu anlatılır. Yani ölümünden sonra bile bir fıkrası var.",
-  "Göl ise eskisi gibi değil. Akşehir Gölü son yıllarda suyunun büyük bölümünü kaybetti. Hoca bugün kıyıya gelse kaşığı uzatmak için epey yürümesi gerekirdi. Belki fıkranın yeni hâli şöyle olurdu: Biri göle su taşıyor, öbürü soruyor, “Bir kovayla göl dolar mı?”",
-  "Cevabı biliyorsunuz."
- ],
- "konuSoz": "Hoca gölün tutmayacağını biliyor. Yine de deniyor.",
- "konuKutuBaslik": "Hoca’yı tanıyalım",
- "konuKutu": [
-  "1208’de Sivrihisar’ın Hortu köyünde doğduğu kabul edilir.",
-  "1284’te Akşehir’de vefat etti. Türbesi buradadır.",
-  "Akşehir’de her yıl 5-10 Temmuz’da Nasreddin Hoca Şenliği düzenlenir."
- ],
- "oykuBaslik": "Kütüphanedeki kaşık",
- "oykuGiris": "Ansiklopedilerin arkasında bir kaşık. Sapında küçük bir yıldız. Kütüphanede kaşığın ne işi olur?",
- "oykuYazan": "Yazan: Öğrenci adı, 7-B",
- "oykuMetin": [
-  "Kaşığı, ansiklopedilerin arkasında buldum. Tahtaydı, sapında sekiz köşeli küçük bir yıldız vardı. Kütüphanede kaşığın ne işi olur, diye düşündüm ve cebime koydum.",
-  "O gün derste parmağımı kaldırdım. Normalde kaldırmam. Cevabı bilsem bile kaldırmam, çünkü sesim sınıfın ortasında küçülür. Ama elim cebimdeki kaşığa değmişti ve parmağım kendiliğinden kalktı.",
-  "“Söyle bakalım,” dedi öğretmen. Söyledim. Yanlıştı. Kimse gülmedi. Öğretmen tahtaya benim yanlışımı yazdı, altını çizdi ve “Buradan gidelim,” dedi. Ders oradan gitti.",
-  "Ertesi gün kaşığı Zeynep’e gösterdim. Öğle arasında yeni gelen kızın yanına oturmak istiyormuş, üç gündür oturamamış. Kaşığı aldı. O öğle iki kişiydiler, cuma günü beş."
- ],
- "oykuMetin2": [
-  "Kaşık sınıfı dolaştı. Ali onunla koroya yazıldı. Mert, ağabeyinden özür diledi. Elif, babaannesinin yoğurdunu ilk kez tek başına mayaladı. Kimse ne işe yaradığını anlatamıyordu ama herkes geri getirirken biraz daha uzun boyluydu.",
-  "Bir gün kaşık kayboldu. Sıraların altına, paltoların cebine, yemekhaneye baktık. O gün matematikten sözlü vardı ve hepimiz korkuyorduk. Yine de kalktık. Hepimiz. Kaşıksız.",
-  "Akşam, kaşık çantamın dibinden çıktı. Kimseye söylemedim.",
-  "Karne günü kütüphaneye gittim. Kütüphaneci kaşığı görünce güldü. “Onu ben koydum,” dedi. “Her yıl başka bir rafa koyarım.”",
-  "“Sihirli mi?” diye sordum.",
-  "“Değil,” dedi. “Pazardan aldım. Ama tutuyor.”",
-  "Kaşığı aldım, coğrafya rafına yürüdüm. Göller kitabının arkasına koydum. Seneye biri bulsun diye."
- ],
- "oykuSoz": "Herkes kaşığı geri getirirken biraz daha uzun boyluydu.",
- "bilimBaslik": "Yoğurt nasıl tutar?",
- "bilimGiris": "Göl tutmaz ama tencere tutar. Farkı yaratan iki bakteri ve doğru sıcaklık.",
- "bilimYazan": "Hazırlayan: Öğrenci adı, 7-C",
- "bilimMetin": [
-  "Bir kaşık yoğurtta milyonlarca bakteri yaşar. İkisi işin ustasıdır: çubuk biçimli Lactobacillus bulgaricus ile boncuk gibi dizilen Streptococcus thermophilus. Ilık sütü bulunca çoğalmaya başlarlar.",
-  "İkisi de süt şekerini, yani laktozu yer ve laktik asit üretir. Süt ekşir. Asit arttıkça süt proteinleri birbirine tutunup bir ağ kurar, su bu ağın içinde kalır. Kaşığı daldırdığınızda titreyen şey o ağdır.",
-  "Göle gelince: Göl suyunda yeterince şeker ve protein yok, su soğuk, bakteriler de çok seyrek kalır. Hoca haklıydı, tutmazdı."
- ],
- "adimBaslik": "Dört adımda yoğurt",
- "adim": [
-  [
-   "Isıt",
-   "Süt yaklaşık 90 derecede birkaç dakika tutulur. İstenmeyen mikroplar azalır."
-  ],
-  [
-   "Ilıt",
-   "43-45 dereceye inmesi beklenir. Daha sıcakta bakteriler ölür."
-  ],
-  [
-   "Mayala",
-   "Bir kaşık yoğurt, biraz ılık sütle açılıp tencereye eklenir."
-  ],
-  [
-   "Bekle",
-   "4-6 saat sarılıp bekletilir. Tutunca buzdolabına alınır."
-  ]
- ],
- "deneBaslik": "Evde dene",
- "dene": "Aynı sütten iki kavanoz mayala. Birini battaniyeye sar, birini buzdolabına koy. Altı saat sonra karşılaştır. Sıcak sütle çalışırken yanında bir büyüğün olsun.",
- "siir0": {
-  "ad": "Göl",
-  "yazan": "Öğrenci adı, 6-C",
-  "d": [
-   "Bir taş attım,",
-   "göl önce şaşırdı,",
-   "sonra gülümsedi.",
-   "",
-   "Gülümsemesi",
-   "karşı kıyıya",
-   "benden önce vardı."
-  ]
- },
- "siir1": {
-  "ad": "Zil",
-  "yazan": "Öğrenci adı, 8-A",
-  "d": [
-   "Kırk dakika boyunca",
-   "bahçeyi düşündüm.",
-   "",
-   "Zil çaldı,",
-   "bahçede on dakika",
-   "seni.",
-   "",
-   "Sen o sırada",
-   "içeride kalmış",
-   "defterini arıyordun."
-  ]
- },
- "resimBaslik": "Öğrencilerin duvarı",
- "resimGiris": "Resim atölyesinden altı çalışma.",
- "resim": [
-  [
-   "Dağda akşam",
-   "Ad Soyad, 5-A"
-  ],
-  [
-   "Bahçeden çiçek",
-   "Ad Soyad, 5-B"
-  ],
-  [
-   "Gece",
-   "Ad Soyad, 6-A"
-  ],
-  [
-   "Gölün balığı",
-   "Ad Soyad, 6-B"
-  ],
-  [
-   "Sonbahar",
-   "Ad Soyad, 7-A"
-  ],
-  [
-   "Okulun kedisi",
-   "Ad Soyad, 8-B"
-  ]
- ],
- "kitapBaslik": "Tatil için beş kitap",
- "kitapGiris": "Kütüphane kolu seçti. Hepsini okumak zorunda değilsiniz, birini bitirin yeter.",
- "kitap": [
-  [
-   "Küçük Prens",
-   "Antoine de Saint-Exupéry",
-   "Bir pilot çöle düşer, karşısına bir çocuk çıkar ve koyun çizmesini ister. Bir günde biter, yıllarca akılda kalır."
-  ],
-  [
-   "Momo",
-   "Michael Ende",
-   "Dinlemeyi çok iyi bilen bir kız ile insanların zamanını çalan gri adamlar. “Vaktim yok” diyenlere."
-  ],
-  [
-   "Beyaz Diş",
-   "Jack London",
-   "Kuzeyin soğuğunda doğan bir kurt köpeğinin insana güvenmeyi öğrenmesi. Kışın, battaniye altında okunur."
-  ],
-  [
-   "Kaşağı",
-   "Ömer Seyfettin",
-   "Küçük bir yalanın ne kadar büyüyebileceğini anlatan kısa bir öykü. Yirmi dakikada okunur, uzun süre düşündürür."
-  ],
-  [
-   "Martı",
-   "Richard Bach",
-   "Yalnız yiyecek bulmak için değil, uçmak için uçan bir martı. Sürüden ayrılmayı düşünenlere."
-  ]
- ],
- "bulmacaBaslik": "Kalemini hazırla",
- "kelimeler": [
-  "MAYA",
-  "KAŞIK",
-  "GÖL",
-  "HOCA",
-  "YOĞURT",
-  "HALKA",
-  "ÇİNİ",
-  "YILDIZ",
-  "TUTARSA",
-  "AKŞEHİR",
-  "KAVUK",
-  "SULTAN"
- ],
- "arkaBaslik": "İkinci sayıyı birlikte yazalım",
- "arkaMetin": "Öykünü, şiirini, resmini, haberini Türkçe öğretmenine ya da kütüphanedeki kutuya bırak.",
- "zaman": "2026-12-10T19:30:00Z"
+ "zaman": "2026-12-11T12:00:00Z"
 }

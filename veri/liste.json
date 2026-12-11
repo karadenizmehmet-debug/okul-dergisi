@@ -5,91 +5,170 @@
    "kisa": "Şehit Coşkun Karabulut İHO",
    "ad": "Şehit Coşkun Karabulut İmam Hatip Ortaokulu",
    "yer": "Akşehir, Konya",
-   "dergi": "Maya",
+   "dergi": "Yankı",
    "tur": "Öğrenci dergisi",
    "adres": "Yarenler Mahallesi, Küçükağa Sokak No: 29, Akşehir, Konya",
    "tel": "0332 813 79 67",
    "site": "sehitcoskunkarabulutiho.meb.k12.tr",
-   "mudurAd": "Ad Soyad",
+   "mudurAd": "Erkut PEKER",
    "mudurGorev": "Okul Müdürü",
-   "editorAd": "Ad Soyad",
-   "editorGorev": "Editör",
+   "editorAd": "Muhammed Mesut KARAKAŞ",
+   "editorGorev": "Türkçe Öğretmeni",
    "kunye": [
     [
-     "Sahibi",
-     "Okul Müdürlüğü adına Ad Soyad"
+     "İmtiyaz Sahibi",
+     "Konya/Akşehir Şehit Coşkun Karabulut İmam Hatip Ortaokulu adına; Erkut PEKER, Okul Müdürü"
     ],
     [
-     "Genel yayın yönetmeni",
-     "Ad Soyad"
+     "Editörler",
+     "Muhammed Mesut KARAKAŞ, Türkçe Öğretmeni; Uğur GÜNGÖR, Türkçe Öğretmeni"
     ],
     [
-     "Yazı işleri müdürü",
-     "Ad Soyad"
+     "Yayın Kurulu",
+     "Erkut PEKER, Okul Müdürü; Muhammed Mesut KARAKAŞ, Türkçe Öğretmeni; Uğur GÜNGÖR, Türkçe Öğretmeni; Ömer OKUR, Sosyal Bilgiler Öğretmeni"
     ],
     [
-     "Editör",
-     "Ad Soyad"
+     "Kapak Tasarım",
+     "Muhammed Mesut KARAKAŞ, Türkçe Öğretmeni"
     ],
     [
-     "Yayın kurulu",
-     "Ad Soyad, Ad Soyad, Ad Soyad, Ad Soyad"
+     "Yazı İnceleme Kurulu",
+     "Muhammed Mesut KARAKAŞ, Türkçe Öğretmeni; Uğur GÜNGÖR, Türkçe Öğretmeni"
     ],
     [
-     "Düzelti",
-     "Türkçe Zümresi"
-    ],
-    [
-     "Öğrenci muhabirler",
-     "Ad Soyad 6-A, Ad Soyad 7-A, Ad Soyad 7-B, Ad Soyad 8-A"
-    ],
-    [
-     "Fotoğraf",
-     "Ad Soyad"
-    ],
-    [
-     "Tasarım ve dijital yayın",
-     "Mehmet Karadeniz, 2026-2027"
-    ],
-    [
-     "Baskı",
-     "Matbaa adı, Akşehir, Ocak 2027"
+     "Dijital Yayın",
+     "Mehmet KARADENİZ, Bilgisayar Öğretmeni"
     ]
    ],
-   "kunyeNot": "Yılda iki kez yayımlanır, ücretsizdir. Öğrenci yazı, resim ve fotoğrafları veli izniyle kullanılır. Yazıların sorumluluğu yazarlarına aittir. Bu sayı taslaktır: fotoğraflar, “Ad Soyad” geçen yerler ve metinlerin çoğu örnektir.",
-   "adBolum": "Şehidimiz",
+   "kunyeNot": "Öğrenci yazı, resim ve fotoğrafları veli izniyle kullanılır. Yazıların sorumluluğu yazarlarına aittir.",
+   "adBolum": "Biz Kimiz?",
    "adBaslik": "Şehit Coşkun Karabulut",
-   "adGiris": "Okulumuzun kapısında onun adı yazıyor. Bu sayfaları onu tanımak ve tanıtmak için ayırdık.",
+   "adGiris": "",
    "adMetin": [
-    "Bu bölümün metni şehidimizin ailesinden, silah arkadaşlarından ve okul arşivinden alınacak bilgilerle yazılacak. İlk paragraf nerede doğduğunu, nasıl bir ailede büyüdüğünü anlatacak.",
-    "İkinci paragraf okul yıllarına ayrıldı. Öğretmenlerinin ve arkadaşlarının hatırladıkları burada, onların kendi cümleleriyle yer alacak.",
-    "Üçüncü paragraf mesleğe girişini, görev yaptığı yerleri ve şehadetini anlatacak. Tarihler ve yer adları yayımdan önce ailesine okutulacak.",
-    "Son paragraf adının okulumuza verilişine ayrıldı. O günden bir fotoğraf varsa bu sayfaya eklenecek."
+    "Şehit Piyade Uzman Çavuş Coşkun Karabulut 3 Kasım 1989 tarihinde Isparta ili Şarkikaraağaç ilçesinde doğmuştur. Babası Hüseyin Karabulut, Akşehir Belediyesinden emekli olmuştur. Şehidimiz 5 kardeştir. İlk, orta ve lise tahsilini Akşehir’de tamamlamıştır. Akşehir İsmet İnönü Teknik ve Endüstri Meslek Lisesini bitirmeye müteakip Afyon Kocatepe Üniversitesi, Afyon Meslek Yüksekokulu Otomotiv Bölümü’nden 05.02.2010 tarihinde mezun olmuştur. 2010 yılı içerisinde askerlik görevine başlamış olup 24.08.2011 tarihinde terhis olmuştur. 2011-2013 yılları arasında çeşitli mesleklerde çalışmıştır. 25 Mart- 7 Temmuz 2013 tarihleri arasında İç Güvenlik Eğitim ve Tatbikat Merkezi, Komando Eğitim Alayı, 12 Komando Eğitim Taburu 2. Komando Eğitim Bölüğü Isparta Eğirdir emrinde komando eğitimini tamamlamıştır."
    ],
-   "adSoz": "Ailesinden bir cümle bu alana gelecek.",
+   "adSoz": [
+    "Ey şehid oğlu şehid, isteme benden makber,",
+    "Sana ağuşunu açmış duruyor Peygamber."
+   ],
    "adBilgi": [
     [
-     "Doğum yeri ve tarihi",
-     "Aileden alınacak"
+     "Doğum",
+     "3 Kasım 1989, Şarkikaraağaç, Isparta"
     ],
     [
      "Görevi",
-     "Aileden alınacak"
+     "Piyade Uzman Çavuş"
     ],
     [
-     "Şehadet yeri ve tarihi",
-     "Aileden alınacak"
+     "Şehadet",
+     "21 Şubat 2016, Sur, Diyarbakır"
     ]
    ],
    "g": {
     "mudur": {
-     "src": "gorsel/portre3.jpg"
+     "src": "gorsel/yanki/mudur.jpg",
+     "y": 40
     },
-    "editor": {
-     "src": "gorsel/portre1.jpg"
+    "ad": {
+     "src": "gorsel/yanki/sehit.jpg",
+     "y": 30
+    },
+    "logo": {
+     "src": "gorsel/yanki/logo.jpg"
+    },
+    "kadro": {
+     "src": "gorsel/yanki/kadro.jpg",
+     "y": 55
     }
    },
-   "zaman": "2026-12-10T19:30:00Z"
+   "zaman": "2026-12-11T12:00:00Z",
+   "kapakAlt": "Şehit Coşkun Karabulut İmam Hatip Ortaokulu Dergisidir.",
+   "adTarih": "(1989-2016)",
+   "adMetin2": [
+    "8 Temmuz 2013 tarihinde 1.Komando Tugayı 3.Komando Taburu 7.Komando Bölüğü emrinde “keskin nişancı” olarak profesyonel askerlik hayatına Kayseri’de başlamıştır. Üç yıllık uzman çavuş olan şehit Karabulut, bağlı olduğu Kayseri 1. Komando Tugay Komutanlığından geçici görevle Diyarbakır’ın Sur ilçesine gönderilmiştir. Şehit Coşkun Karabulut 2014 yılında Suriye’de Süleyman Şah Karakolu ile Hakkari Çukurca’da geçici olarak görev yapmıştır. Şehit Karabulut 21 Şubat 2016 Pazar günü saat 12.34’te teröristlerle mücadele kapsamında Diyarbakır ili Sur merkez ilçesinde yürütülen operasyonlar sırasında bir grup bölücü terör örgütü üyesiyle girilen çatışmada ağır yaralanmış ve Diyarbakır Askeri Hastanesinde tedavi altına alınmıştır. Yapılan tüm müdahalelere karşın 21 Şubat 2016 saat 13.00’te şehadet şerbetini içmiştir.",
+    "Şehidimizin ruhu şad olsun!"
+   ],
+   "adSozYazan": "Mehmet Akif ERSOY",
+   "okulMetin": [
+    "Konya ili, Akşehir ilçesinde bulunmaktadır. Okulumuz, 13 öğretmen ve 89 öğrenci ile eğitim ve öğretime devam etmektedir. Şehit Coşkun Karabulut İmam Hatip Ortaokulunda toplam 8 dersliğimiz bulunmaktadır. Isınma şeklimiz doğal gazdır. Tam gün öğretim yapan okulumuzda ders saatlerimiz 08.30 -15.30 arasındadır. Okulumuz, şehir merkezine olup “Yarenler Mah. Küçükağa Caddesi, No: 25 Akşehir/Konya” adresinde eğitime devam etmektedir. Hizmet bölgemiz 1, Hizmet alanımız 1, Hizmet puanımız 10'dir.",
+    "Vizyonumuz: Şehit Coşkun Karabulut İmam Hatip Ortaokulu Müdürlüğü olarak, milli eğitim temel kanununun amaçları ile Atatürk ilke ve inkılapları doğrultusunda, bağlı olduğumuz tüm kurum, okul ve eğitim çalışanlarının beklentilerini karşılamak ve çağın ihtiyaçlarına uygun bir hizmet sunmak; kurum, okul ve eğitim çalışanlarımızın imkan ve yeterliliklerini arttırarak, etkililik ve verimliliklerini yükseltmek ve böylece Türk Milli Eğitim sistemine katkıda bulunmaktır.",
+    "Misyonumuz: Şehit Coşkun Karabulut İmam Hatip Ortaokulu Müdürlüğü olarak bizler çağdaş eğitim ve bilgi çağının gerektirdiği tüm millî ve manevi değerlere bağlı, bilgi ve teknolojileri kullanan,Türk eğitim sisteminde ve diğer hizmet sektörlerinde de örnek olabilmek için bunları bir yaşam biçimi haline getirmiş, öğrenen ve sürekli kendini geliştiren çağdaş bir kurum olmaktır."
+   ],
+   "kadro": [
+    [
+     "Erkut PEKER",
+     "Okul Müdürü"
+    ],
+    [
+     "Ömer ABUSKA",
+     "Müdür Yardımcısı"
+    ],
+    [
+     "Pınar ABİT",
+     "Rehber Öğretmeni"
+    ],
+    [
+     "Aynur ALTUN SARICA",
+     "Teknoloji ve Tasarım Öğretmeni"
+    ],
+    [
+     "Muhittin ÇÖTE",
+     "Fen Bilimleri Öğretmeni"
+    ],
+    [
+     "Ayten CEYLAN",
+     "İngilizce Öğretmeni"
+    ],
+    [
+     "Şengül ALTUNBAY",
+     "Din Kültürü ve Ahlak Bilgisi Öğretmeni"
+    ],
+    [
+     "Musa Sami ÇAYIR",
+     "Din Kültürü ve Ahlak Bilgisi Öğretmeni"
+    ],
+    [
+     "Büşra ONAY",
+     "Arapça Öğretmeni"
+    ],
+    [
+     "Muhammed Mesut KARAKAŞ",
+     "Türkçe Öğretmeni"
+    ],
+    [
+     "Uğur GÜNGÖR",
+     "Türkçe Öğretmeni"
+    ],
+    [
+     "Nilgün ŞAHİN",
+     "İlköğretim Matematik Öğretmeni"
+    ],
+    [
+     "Hakan ÖZDEMİR",
+     "İlköğretim Matematik Öğretmeni"
+    ],
+    [
+     "Ömer OKUR",
+     "Sosyal Bilgiler Öğretmeni"
+    ],
+    [
+     "Özlem ÇOBAN",
+     "Beden Eğitimi ve Spor Öğretmeni"
+    ],
+    [
+     "Ayşe Songül EMEÇ",
+     "Yabancı Dil Öğretmeni"
+    ],
+    [
+     "Tuncay YALIM",
+     "Fen Bilimleri Öğretmeni"
+    ],
+    [
+     "Mehmet KARADENİZ",
+     "Bilgisayar Öğretmeni"
+    ]
+   ]
   },
   {
    "id": "aliakkanat",
@@ -213,7 +292,7 @@
    "okul": "sck",
    "no": 1,
    "tarih": "Ocak 2027",
-   "zaman": "2026-12-10T19:30:00Z"
+   "zaman": "2026-12-11T12:00:00Z"
   }
  ]
 }
