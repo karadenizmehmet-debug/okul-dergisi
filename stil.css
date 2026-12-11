@@ -533,3 +533,5 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .frfir .f0{background:#F5B800}.frfir .f1{background:#2CB5A8;color:#fff}.frfir .f2{background:#F27BAA}.frfir .f3{background:#3E7CC6;color:#fff}
 .frbig{background:#F5B800;color:#1B2A4A;display:flex;align-items:center;justify-content:center;text-align:center;font:800 italic 17pt/1.05 'Libre Franklin',sans-serif;transform:rotate(-5deg);border-radius:4mm 14mm 5mm 12mm/10mm 4mm 12mm 5mm;box-shadow:0 1mm 4mm rgba(0,0,0,.35)}
 .edbar svg{height:12.5mm!important;display:block}.akbarc svg{height:17.5mm!important;display:block}
+.galt{display:flex;align-items:flex-start;font:600 8.5pt/1.15 var(--gv);color:#333;padding-top:.6mm;overflow:hidden}.gir2 p{font-size:12.5pt;line-height:1.38;font-style:italic;margin:0}.gkad{columns:3!important;column-gap:5mm}.gkad p{break-inside:avoid;font-size:9.5pt;margin-bottom:1.6mm}
+.gtx .gkh,.gtx .gkad{column-span:all}
