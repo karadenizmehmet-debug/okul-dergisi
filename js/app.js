@@ -1,4 +1,4 @@
-const APP_VERSION='0.6.1',kok=document.documentElement,MMP=96/25.4;let N=SAYFALAR.length;
+const APP_VERSION='0.7.0',kok=document.documentElement,MMP=96/25.4;let N=SAYFALAR.length;
 const hal=k=>{try{return localStorage.getItem(k)}catch{return null}},halK=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 $('#surum').textContent='v'+APP_VERSION;
 const ayS='<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5Z"/>',gunS='<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>';

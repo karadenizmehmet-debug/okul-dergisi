@@ -535,3 +535,31 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .edbar svg{height:12.5mm!important;display:block}.akbarc svg{height:17.5mm!important;display:block}
 .galt{display:flex;align-items:flex-start;font:600 8.5pt/1.15 var(--gv);color:#333;padding-top:.6mm;overflow:hidden}.gir2 p{font-size:12.5pt;line-height:1.38;font-style:italic;margin:0}.gkad{columns:3!important;column-gap:5mm}.gkad p{break-inside:avoid;font-size:9.5pt;margin-bottom:1.6mm}
 .gtx .gkh,.gtx .gkad{column-span:all}
+
+/* 0.7: kırpmasız fotoğraf, tasarıma göre iç sayfalar */
+.gnat{background:none}.gnat img{object-fit:cover}
+.fr-polar{box-shadow:0 0 0 2.6mm #fff,0 1.4mm 4mm 2.6mm rgba(0,0,0,.22);overflow:visible}.fr-polar.fa{transform:rotate(1.4deg)}.fr-polar.fb{transform:rotate(-1.2deg)}
+.fr-golge{box-shadow:2.8mm 2.8mm 0 var(--ki);overflow:visible}
+.fr-yuv{border-radius:5mm}
+.fr-cerc{outline:.7mm solid var(--ki);outline-offset:1.8mm}
+.fr-ince{outline:.25mm solid #1B1F22;outline-offset:1.4mm}
+.fr-cizgi{border-bottom:1mm solid #1B1F22}
+.fr-bant{box-shadow:0 0 0 2mm #fff,0 1mm 3mm 2mm rgba(0,0,0,.2);overflow:visible}.fr-bant::before{content:'';position:absolute;top:-4.5mm;left:50%;width:22mm;height:7mm;margin-left:-11mm;background:rgba(246,214,120,.75);transform:rotate(-3deg);z-index:2}.fr-bant.fa{transform:rotate(-1deg)}.fr-bant.fb{transform:rotate(1.2deg)}
+.gyan2{display:flex;flex-direction:column;gap:3mm}.gyan2 .gir2 p{font-size:11pt}
+.gtx2{columns:2}
+/* sayfa zeminleri */
+.sayfa[data-tas=kolaj]:not(.kapak){background:#F7F1E6}
+.sayfa[data-tas=defter]:not(.kapak){background:#FBFAF4 repeating-linear-gradient(transparent 0 7.6mm,#D9E4F0 7.6mm 7.8mm)}
+.sayfa[data-tas=retro]:not(.kapak){background:#F4EAD5}
+.sayfa[data-tas=cini]:not(.kapak){background:#FBF7EF}
+.sayfa[data-tas=gazete]:not(.kapak){background:#F6F3EC}
+.sayfa[data-tas=renkli]:not(.kapak){background:#FFFDF6}
+.sayfa[data-tas=akademi]:not(.kapak){background:#F7F9FC}
+/* sütunlar ve başlık hizası */
+.sayfa:is([data-tas=isvicre],[data-tas=gazete],[data-tas=editoryal],[data-tas=klasik]) .gtx:not(.gtx2){columns:3;column-gap:5mm}
+.sayfa[data-tas=gazete] .gtx{column-rule:.25mm solid #1B1F22}
+.sayfa:is([data-tas=sade],[data-tas=klasik],[data-tas=cini],[data-tas=gazete]) .b1{text-align:center}
+.sayfa[data-tas=sade] .gtx{column-gap:12mm}
+/* ilk harf */
+.sayfa:is([data-tas=gazete],[data-tas=klasik],[data-tas=editoryal],[data-tas=cini],[data-tas=kolaj],[data-tas=sade]) .gtx>.ym:first-child>p:first-of-type::first-letter{float:left;font:700 3.3em/.82 var(--bf);margin:1mm 1.8mm 0 0;color:var(--ki)}
+.gtx1{columns:1!important}
