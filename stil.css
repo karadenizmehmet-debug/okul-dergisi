@@ -461,3 +461,75 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .gkad3{columns:3;column-gap:6mm}.gkad3 p{break-inside:avoid;margin-bottom:2.4mm;font-size:10pt}
 .gkit h3{margin-bottom:2mm}.gkit p{font-size:10pt;line-height:14pt}
 .gic .zi{columns:2;column-gap:10mm}.gic .zi>div{break-inside:avoid}
+/* 0.6: beş yeni tasarım */
+.sayfa[data-tas=editoryal]{--hf:'Libre Franklin',Arial,sans-serif;--bf:'Playfair Display',Georgia,serif;--bk:900;--gv:'Source Serif 4',Georgia,serif;--m:#1F2A44;--alt:#B8863B}
+.sayfa[data-tas=renkli]{--hf:'Barlow Condensed',Arial,sans-serif;--bf:'Barlow Condensed',Arial,sans-serif;--bk:800;--gv:'Libre Franklin',Arial,sans-serif;--alt:#F6C21C}
+.sayfa[data-tas=akademi]{--hf:'Libre Franklin',Arial,sans-serif;--bf:'Libre Franklin',Arial,sans-serif;--bk:900;--gv:'Libre Franklin',Arial,sans-serif;--m:#1F2D4F;--alt:#E2683C}
+.sayfa[data-tas=serit]{--hf:'Barlow Condensed',Arial,sans-serif;--bf:'Barlow Condensed',Arial,sans-serif;--bk:800;--gv:'Libre Franklin',Arial,sans-serif;--m:#1D2B4A;--alt:#1F6FB2}
+.sayfa[data-tas=firca]{--hf:'Libre Franklin',Arial,sans-serif;--bf:Unbounded,Arial,sans-serif;--bk:800;--gv:'Libre Franklin',Arial,sans-serif;--m:#1B2A4A;--alt:#F5B800}
+/* iç sayfa başlık şeritleri ve numaralar */
+.sayfa:is([data-tas=editoryal],[data-tas=renkli],[data-tas=akademi],[data-tas=serit],[data-tas=firca]) .bas1{display:flex;border:0;padding:0;background:none}
+.sayfa:is([data-tas=editoryal],[data-tas=renkli],[data-tas=akademi],[data-tas=serit],[data-tas=firca]) .folyo{display:flex}
+.sayfa[data-tas=editoryal] .bas1{top:8mm;border-bottom:.35mm solid var(--alt);padding-bottom:1.6mm}
+.sayfa[data-tas=editoryal] .bas1 b{font:700 7.5pt/1 var(--hf);letter-spacing:.12em;text-transform:uppercase;color:var(--m);background:none;padding:0}
+.sayfa[data-tas=editoryal] .b1{color:var(--m);letter-spacing:-.01em}
+.sayfa[data-tas=editoryal] .folyo b{color:var(--alt);background:none;font:700 11pt/1 var(--hf)}
+.sayfa[data-tas=editoryal] .soz{color:var(--alt);border-color:var(--alt)}
+.sayfa[data-tas=renkli] .bas1{top:7mm}
+.sayfa[data-tas=renkli] .bas1 b{background:var(--ki);color:#fff;padding:1.6mm 4mm;font:800 11pt/1 var(--hf);text-transform:uppercase;transform:rotate(-2deg);display:inline-block}
+.sayfa[data-tas=renkli] .b1{color:#1B1F22;position:relative;padding-bottom:3mm}
+.sayfa[data-tas=renkli] .b1::after{content:'';position:absolute;left:0;bottom:0;width:46mm;height:2.2mm;background:var(--alt);border-radius:2mm;transform:skewX(-20deg)}
+.sayfa[data-tas=renkli] .folyo b{background:var(--alt);color:#1B1F22;padding:1.4mm 2.4mm}
+.sayfa[data-tas=akademi] .bas1{left:-3mm;right:-3mm;top:-3mm;height:15mm;align-items:flex-end;padding:0 15mm 2.4mm;background:linear-gradient(100deg,var(--m) 72%,var(--alt) 72.1%)}
+.sayfa[data-tas=akademi] .bas1 b{color:#fff;background:none;padding:0;font:800 11pt/1 var(--hf);text-transform:uppercase;letter-spacing:.04em}
+.sayfa[data-tas=akademi] .b1{color:var(--m);letter-spacing:-.02em}
+.sayfa[data-tas=akademi] .folyo b{background:var(--m);color:#fff;padding:1.6mm 2.4mm}
+.sayfa[data-tas=akademi] .soz{color:var(--alt)}
+.sayfa[data-tas=serit] .bas1{top:7mm}
+.sayfa[data-tas=serit] .bas1 b{background:var(--ki);color:#fff;padding:1.8mm 8mm 1.8mm 4mm;font:800 12pt/1 var(--hf);text-transform:uppercase;clip-path:polygon(0 0,100% 0,calc(100% - 4mm) 100%,0 100%);display:inline-block}
+.sayfa[data-tas=serit] .b1{color:var(--m);text-transform:none}
+.sayfa[data-tas=serit] .folyo b{color:var(--ki);background:none;font:800 14pt/1 var(--hf)}
+.sayfa[data-tas=firca] .bas1{top:8mm}
+.sayfa[data-tas=firca] .bas1 b{color:var(--m);background:none;padding:0;font:700 8pt/1 var(--hf);text-transform:uppercase;letter-spacing:.1em}
+.sayfa[data-tas=firca] .b1{color:var(--m);font-size:24pt;line-height:1.12;letter-spacing:-.01em;position:relative;padding-bottom:3.4mm}
+.sayfa[data-tas=firca] .b1::after{content:'';position:absolute;left:0;bottom:0;width:52mm;height:2.6mm;background:var(--alt);border-radius:60% 40% 55% 45%/70% 50% 50% 30%;transform:rotate(-1.5deg)}
+.sayfa[data-tas=firca] .folyo b{background:var(--alt);color:var(--m);border-radius:2mm;padding:1.4mm 2.6mm}
+/* kapaklar */
+.edzem{background:#FBF8F2}
+.sayfa[data-tas=editoryal] .edlogo{font:900 62pt/1 'Playfair Display',Georgia,serif;color:#1F2A44;text-transform:uppercase;letter-spacing:.01em;text-align:center}
+.edinfo{display:flex;justify-content:space-between;border-top:.35mm solid #B8863B;padding-top:1.4mm;font:700 6.5pt/1.2 'Libre Franklin',sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#1F2A44}
+.edcer{border:.6mm solid #B8863B;border-right:0;border-bottom:0;width:40mm!important;height:60mm!important}
+.edlab{display:inline-block;background:#B8863B;color:#fff;font:700 7.5pt/1 'Libre Franklin',sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:1.4mm 2.2mm;margin-bottom:3mm}
+.edana h1{font:900 20pt/1.08 'Libre Franklin',sans-serif;color:#1B1F22;text-transform:uppercase;letter-spacing:-.01em}
+.edlist p{font:700 13pt/1.3 'Libre Franklin',sans-serif;color:#1F2A44;margin-bottom:4mm;padding-top:1.6mm;border-top:.3mm solid #B8863B}
+.edbar{background:#fff;padding:1mm}.edbar svg{width:100%;height:100%;fill:#111}
+.edfoto p{font:800 12pt/1.25 'Libre Franklin',sans-serif;color:#fff;text-shadow:0 .4mm 1.6mm rgba(0,0,0,.7);margin-top:2mm}.edfoto p::before{content:'';display:block;width:12mm;height:.6mm;background:#E2B05C;margin-bottom:1.2mm}
+.rnkarart{background:linear-gradient(170deg,rgba(10,14,20,.78) 0%,rgba(10,14,20,.25) 45%,rgba(10,14,20,.1) 60%,rgba(10,14,20,.7) 100%)}
+.rnust{font:700 8pt/1 'Libre Franklin',sans-serif;color:#fff;text-transform:uppercase;letter-spacing:.14em}
+.rnserit{background:#C8202E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:7mm;gap:1.6mm;clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);font:400 11pt/1 'Libre Franklin',sans-serif}.rnserit b{font:800 14pt/1 'Libre Franklin',sans-serif}
+.sayfa[data-tas=renkli] .rnlogo{font:900 118pt/.9 'Playfair Display',Georgia,serif;color:#fff;text-shadow:.8mm .8mm 0 #F6C21C,0 1mm 4mm rgba(0,0,0,.5)}
+.rnsoz{font:400 18pt/1.15 'Patrick Hand',cursive;color:#fff;transform:rotate(-3deg);border-bottom:1.2mm solid #F6C21C;padding-bottom:1.6mm;display:inline-block}
+.rntag p{margin-bottom:4.4mm}.rntag b{display:inline-block;font:800 19pt/1.05 'Barlow Condensed',sans-serif;color:#fff;padding:1.4mm 3mm;text-transform:uppercase;box-shadow:0 .6mm 2mm rgba(0,0,0,.35)}
+.rntag .r0{background:#F6C21C;color:#1B1F22}.rntag .r1{background:#2D9CDB}.rntag .r2{background:#E2457A}.rntag .r3{background:#3BB273}
+.rnnot{background:#F3EBDD;padding:4mm 5mm;transform:rotate(-4deg);box-shadow:0 1mm 4mm rgba(0,0,0,.4)}.rnnot p{font:400 13pt/1.45 'Patrick Hand',cursive;color:#1B1F22}
+.akbar{background:#1F2D4F;color:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 'Libre Franklin',sans-serif;padding-top:3mm}
+.sayfa[data-tas=akademi] .aklogo{font:900 74pt/1 'Libre Franklin',sans-serif;color:#1F2D4F;text-transform:uppercase;letter-spacing:-.02em;text-align:center}
+.akalt{display:flex;align-items:center;gap:4mm;font:600 11pt/1.2 'Libre Franklin',sans-serif;color:#1F2D4F;text-transform:uppercase;letter-spacing:.04em;text-align:center}.akalt::before,.akalt::after{content:'';flex:1;height:.5mm;background:#F4C542}
+.akrib{background:#F4C542;color:#1F2D4F;display:flex;align-items:center;justify-content:center;font:900 11pt/1 'Libre Franklin',sans-serif;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(3% 0,97% 0,100% 50%,97% 100%,3% 100%,0 50%);z-index:2}
+.akgol{background:linear-gradient(transparent,rgba(15,22,40,.82))}
+.aklist p{font:800 15pt/1.25 'Libre Franklin',sans-serif;color:#fff;margin-bottom:3.6mm;padding-left:3mm;border-left:1.2mm solid #F4C542;text-transform:uppercase}
+.akbarc{background:#fff;padding:1.2mm}.akbarc svg{width:100%;height:100%;fill:#111}
+.srgol{background:linear-gradient(rgba(14,30,60,.72),transparent)}
+.srinfo{text-align:right;color:#fff;font:600 9.5pt/1.5 'Libre Franklin',sans-serif;text-shadow:0 .4mm 1.4mm rgba(0,0,0,.6)}
+.sayfa[data-tas=serit] .srlogo{font:800 130pt/.9 'Barlow Condensed',sans-serif;color:#E2262F;text-transform:uppercase;-webkit-text-stroke:1.6mm #fff;paint-order:stroke fill;letter-spacing:.01em;text-shadow:0 1.4mm 4mm rgba(0,0,0,.35)}
+.srsoz{font:400 17pt/1.2 'Patrick Hand',cursive;color:#fff;text-shadow:0 .4mm 1.6mm rgba(0,0,0,.7)}
+.srtab p{font:800 18pt/1 'Barlow Condensed',sans-serif;color:#fff;padding:3mm 8mm 3mm 9mm;margin-bottom:1.6mm;clip-path:polygon(0 0,100% 0,calc(100% - 5mm) 100%,0 100%);box-shadow:0 .6mm 2mm rgba(0,0,0,.3);text-transform:none;width:fit-content;min-width:58mm}
+.srtab .s0{background:#E8712B}.srtab .s1{background:#C1264B}.srtab .s2{background:#0F8B8D}.srtab .s3{background:#7A3E96}.srtab .s4{background:#E7A21B}.srtab .s5{background:#2E7D4F}.srtab .s6{background:#1F6FB2}
+.frgol{background:linear-gradient(rgba(16,32,70,.85),rgba(16,32,70,.35) 70%,transparent)}
+.frbad{background:#fff;border:.5mm dashed #1B2A4A;border-radius:3mm;outline:.8mm solid #fff;display:flex;align-items:center;justify-content:center;text-align:center;font:800 10.5pt/1.35 'Libre Franklin',sans-serif;color:#1B2A4A}
+.sayfa[data-tas=firca] .frlogo{font:800 92pt/1 Unbounded,sans-serif;color:#F5B800;letter-spacing:-.02em;text-shadow:0 1mm 4mm rgba(0,0,0,.35)}
+.frsoz{font:700 13pt/1.3 'Libre Franklin',sans-serif;color:#fff}
+.frfir p{display:block;width:fit-content;font:800 16.5pt/1.15 'Libre Franklin',sans-serif;color:#1B2A4A;padding:2.6mm 7mm 2.6mm 5mm;margin-bottom:3.6mm;border-radius:2mm 9mm 3mm 7mm/6mm 3mm 8mm 3mm;transform:rotate(-1.5deg)}
+.frfir .f0{background:#F5B800}.frfir .f1{background:#2CB5A8;color:#fff}.frfir .f2{background:#F27BAA}.frfir .f3{background:#3E7CC6;color:#fff}
+.frbig{background:#F5B800;color:#1B2A4A;display:flex;align-items:center;justify-content:center;text-align:center;font:800 italic 17pt/1.05 'Libre Franklin',sans-serif;transform:rotate(-5deg);border-radius:4mm 14mm 5mm 12mm/10mm 4mm 12mm 5mm;box-shadow:0 1mm 4mm rgba(0,0,0,.35)}
+.edbar svg{height:12.5mm!important;display:block}.akbarc svg{height:17.5mm!important;display:block}
