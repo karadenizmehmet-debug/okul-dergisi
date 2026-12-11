@@ -75,4 +75,5 @@ ${Y(21,'',`${B2('tarihBaslik','Başlık')}${FG('tarih','Yazarın fotoğrafı')}$
 ${[[22,'bulmaca','bulmacaBaslik'],[23,'matematik','matBaslik'],[25,'iman','imanBaslik'],[26,'kuran','kuranBaslik']].map(([n,g,b])=>Y(n,'',`${B2(b,'Başlık')}${FG(g,'Sayfa görseli','','tam')}`,varG(g))).join('')}
 ${Y(24,'',`${B2('gulBaslik','Başlık')}${[0,1,2,3,4,5].map(i=>FG('gul'+i,'Karikatür')).join('')}`)}
 <footer>${B2('arkaIcBaslik','Başlık')}${P('arkaIcMetin','Metin')}<h3>Künye</h3>${kunyeH()}<p class="kk">${T('o.kunyeNot','Künye notu')}</p><p class="kk">${kac(I.o.ad)}<br>${T('o.adres','Okul adresi')}<br>${T('o.tel','Telefon')}</p><p class="kk">© Mehmet Karadeniz, ${kac(I.yil)}</p></footer></div>`};
+Object.values(TASARIM).forEach(t=>t.onizle??=11);
 TASARIM.yanki={ad:'Yankı',acik:'Okulun ilk sayısı: krem, kırmızı, bol fotoğraf',renk:'kirmizi',font:['400 20px Gloock','400 20px "Abril Fatface"','400 20px Bungee','700 20px Prompt','400 20px Arimo','700 20px Arimo','400 20px Tinos','700 20px Tinos','400 20px "Comic Relief"','700 20px "Comic Relief"'],sayfa:{},liste:YP.map(p=>p.f),oku:yOKU,onizle:6};

@@ -58,5 +58,5 @@ const TASARIM={
 Object.assign(KAPAK,KAPAKLAR);
 SAYFALAR.forEach((f,i)=>SAYFALAR[i]=()=>(TASARIM[I.tasarim]?.sayfa[i+1]||f)());
 /* sayfa listesi tasarıma göre: Yankı kendi 28 sayfasını taşır */
-const SL=()=>TASARIM[I?.tasarim]?.liste||SAYFALAR;
+const SL=()=>TASARIM[I?.tasarim]?.liste||GP;
 const fontYukle=t=>Promise.all((TASARIM[t]?.font||[]).flatMap(f=>[document.fonts.load(f,'Aa'),document.fonts.load(f,'ŞğİĞış')])).catch(()=>{});

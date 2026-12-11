@@ -349,3 +349,11 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 #okuic[data-tas=yanki] .ym p.al{font-style:italic;text-align:center;margin:1rem 0}
 #okuic[data-tas=yanki] .ym p+p{margin-top:.8rem}
 #okuic[data-tas=yanki] .kg>div+div{margin-top:1rem}#okuic[data-tas=yanki] .kg h4{font-size:1rem}
+
+/* diğer tasarımlarda Yankı içeriği */
+.gs2{columns:2;column-gap:8mm}.gs2 .kita{break-inside:avoid;margin-bottom:3mm}
+.sayfa .ym h4{font:700 1.02em/1.3 var(--bf);margin:2.4mm 0 .8mm}.sayfa .ym h4:first-child{margin-top:0}.sayfa .ym p.al{font-style:italic;text-align:center;text-indent:0;margin:1.6mm 0}
+.gk .zi{columns:2;column-gap:10mm}.gk .kg{break-inside:avoid;margin-bottom:5mm}.gk h4{font:700 11pt/1.3 var(--bf);margin-bottom:1mm}.gk p+p{margin-top:1.4mm}
+.gtam{background:none!important}.gtam img{object-fit:contain!important}.gqr svg{width:100%;height:100%}
+.gs3{columns:3;column-gap:6mm}.gkh{margin-top:5mm!important}.gkad{columns:2;column-gap:6mm;font-size:.9em}.gkad p{break-inside:avoid;margin-bottom:1.2mm}
+.sayfa .gs2,.sayfa .gs2 div{font-size:11pt!important;line-height:15pt!important}
