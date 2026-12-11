@@ -28,9 +28,8 @@ const GP=[
  ()=>gYazi(19,'Yazı','sanalBaslik',['sanalMetin','sanalMetin2'],'sanal',0),
  ()=>GS(20,al('sanalBaslik'),K(15,20,180,184,YM('sanalMetin3','Yazının devamı','metin c2'))+K(15,206,180,0,`<p class="yazan">${AB('sanalYazan','sanalGorev')}</p>`)+R(15,222,87,54,'sanal1','Fotoğraf')+R(108,222,87,54,'sanal2','Fotoğraf')),
  ()=>gYazi(21,'Yazı','tarihBaslik',['tarihMetin','tarihMetin2','tarihMetin3'],'tarih',['tarihYazan','tarihGorev']),
- ()=>gTam(22,'','bulmaca'),()=>GS(23,al('matBaslik'),K(15,16,180,262,MATH(),'bilgi1')),
+ ()=>GS(22,al('bulmacaBaslik'),K(15,14,180,264,BUL(),'bilgi1')),()=>GS(23,al('matBaslik'),K(15,16,180,262,MATH(),'bilgi1')),
  ()=>gGaleri(24,al('gulBaslik'),'gulBaslik',[0,1,2,3,4,5].map(i=>['gul'+i,'']),'gtam'),
- ()=>GS(25,al('imanBaslik'),K(12,13,186,272,IMAN(),'bilgi1')),()=>gTam(26,'','kuran'),
- ()=>GS(27,'',K(15,40,180,40,T('arkaIcBaslik','Başlık'),'b1 dev')+K(15,96,118,80,YM('arkaIcMetin','Metin','metin buyuk'))+K(139,96,56,56,QR(),'gqr')),
+ ()=>GS(25,al('imanBaslik'),K(12,13,186,272,`<div class="im">${IMAN1()}</div>`,'bilgi1')),()=>GS(26,al('imanBaslik'),K(12,13,186,272,`<div class="im im2">${IMAN2()}</div>`,'bilgi1')),()=>GS(27,al('kuranBaslik'),K(15,14,180,264,KUR(),'bilgi1')),
  ()=>S(28,'',logo(15,20,180)+R(65,80,80,118,'o:logo','Okul logosu','gtam')+K(15,220,180,0,`<p class="giris">${kac(I.o.ad)}<br>${T('o.adres','Okul adresi')}</p>`)+K(15,262,180,0,`<p class="yazan">${kac(I.tarih)}, ${I.no}. sayı</p>`),'kapak')
 ];

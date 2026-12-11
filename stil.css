@@ -378,19 +378,19 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .mkb{display:grid;grid-template-columns:1fr 48mm;gap:7mm;align-items:center}
 .mk .kare{display:grid;grid-template-columns:repeat(3,16mm);grid-auto-rows:16mm;border:.8mm solid #1B1F22}.mk .kare i{border:.4mm solid #1B1F22;display:grid;place-items:center;font:700 8mm/1 Prompt,var(--bf);font-style:normal;background:#fff}
 .mk .coz{margin-top:5mm;font-size:3.4mm;color:#7a6f5a;transform:rotate(180deg);text-align:left}
-.im{font:400 2.95mm/1.32 Tinos,'Times New Roman',serif}
+.im{font:400 3.55mm/1.36 Tinos,'Times New Roman',serif}
 .im header{text-align:center;margin-bottom:2mm}.im .okk{font:700 3mm/1 Arimo,var(--gv);letter-spacing:.06em;text-transform:uppercase;color:var(--x3)}
-.im h2{font:400 12mm/1 Gloock,Georgia,serif;color:#1F3A5A;margin-top:1mm}
-.im h3{font:700 4.4mm/1.15 Tinos,serif;color:var(--x3);text-transform:uppercase;margin:0 0 1.6mm;display:flex;gap:2mm;align-items:center}
+.im h2{font:400 15mm/1 Gloock,Georgia,serif;color:#1F3A5A;margin-top:1mm}
+.im h3{font:700 5.4mm/1.15 Tinos,serif;color:var(--x3);text-transform:uppercase;margin:0 0 1.6mm;display:flex;gap:2mm;align-items:center}
 .im h3 i,.im .r5 i{font:400 3.4mm/1 Tinos,serif;font-style:normal;display:inline-grid;place-items:center;width:6mm;height:6mm;border:.4mm solid #1F3A5A;border-radius:50%;color:#1F3A5A;flex:none}
-.im h4{font:700 3.6mm/1.2 Tinos,serif;color:var(--x1);margin:0 0 1mm;text-align:center}
+.im h4{font:700 4.2mm/1.2 Tinos,serif;color:var(--x1);margin:0 0 1mm;text-align:center}
 .im .ima{border:.35mm solid var(--x3);border-radius:2mm;padding:2.4mm 4mm;text-align:center;margin-bottom:3mm}
-.im .ar{font:400 5.2mm/2.1 Amiri,serif;color:#1B1F22}.im .ar2{font-size:6.8mm;line-height:2;margin-top:1mm}
+.im .ar{font:400 6.6mm/2.1 Amiri,serif;color:#1B1F22}.im .ar2{font-size:8.6mm;line-height:2;margin-top:1mm}
 .im .okn{color:var(--x2);font-style:italic;margin:1mm 0}.im .anl{margin:1mm 0}
-.im .kay{font-size:2.45mm;color:var(--x1)}.im .ima .kay{color:#555}
+.im .kay{font-size:2.9mm;color:var(--x1)}.im .ima .kay{color:#555}
 .im .as{font-size:.8em;color:var(--x2);white-space:nowrap}
-.im .r2{display:grid;grid-template-columns:1fr 1.25fr;gap:5mm;border-bottom:.3mm solid var(--x2);padding-bottom:2.4mm;margin-bottom:2.4mm}
-.im .r2 section+section{margin-top:2.4mm}
+.im .r2{display:grid;grid-template-columns:1fr 1.25fr;gap:6mm;border-bottom:.3mm solid var(--x2);padding-bottom:4mm;margin-bottom:4mm}
+.im .r2 section+section{margin-top:4mm}.im li{margin:1mm 0}.im .ima{margin-bottom:5mm!important;padding:3.4mm 5mm!important}.im .r4{margin-top:4mm}.im .r4i{margin-top:3mm}.im .pey li{margin:1.6mm 0}.im .r5{margin-top:5mm!important;padding-top:3mm!important}.im .r5 p{margin:2.4mm 0!important}.im footer{margin-top:5mm!important;padding-top:3mm!important}.im .riv{margin-top:4mm!important;line-height:1.6}.im .ik{margin-bottom:5mm}.im .r3{gap:5mm!important}
 .im ul,.im ol{margin:0;padding:0 0 0 4.6mm}.im li{margin:.5mm 0}.im .ok{list-style:none;padding:0}.im .ok li::before{content:'✓';color:#fff;background:var(--x2);border-radius:50%;display:inline-grid;place-items:center;width:3.6mm;height:3.6mm;font-size:2.4mm;margin-right:1.6mm}
 .im .ok b,.im li b{color:var(--x2)}.im .sart li{font-weight:700}.im .mel li b{color:#1B1F22}
 .im .kr{color:var(--x1);text-align:center;margin-top:1mm}.im .ku2{border:.3mm solid var(--x2);color:var(--x2);text-align:center;padding:.6mm;margin:1mm 0}.im .mnot{text-align:center;margin-top:1mm}
@@ -399,8 +399,40 @@ nav button{display:grid;grid-template-columns:52px 1fr;width:100%;text-align:lef
 .im .kut{border:.3mm solid var(--x2);border-radius:1.5mm;padding:1.6mm 2.4mm;text-align:center}.im .kut ul{text-align:left}.im .r4i .kut{margin-top:2mm}
 .im .alt2i{text-align:center;background:#EEF6EF;border:.3mm solid var(--x2);padding:1mm;margin-bottom:1.6mm}
 .im .r4i{display:grid;grid-template-columns:1.25fr 1fr;gap:4mm}.im .pey{columns:2;column-gap:3mm;font-weight:700;padding-left:6mm}
-.im .ulu td{font-size:2.8mm}.im .ulu b{color:var(--x1)}
+.im .ulu td{font-size:3.4mm}.im .ulu b{color:var(--x1)}
 .im .riv{margin-top:1.6mm;border-left:.6mm solid var(--x2);padding-left:2mm}
 .im .r5{border-top:.3mm solid var(--x2);margin-top:2mm;padding-top:1.6mm}.im .r5 p{display:flex;gap:2mm;align-items:baseline;margin:.8mm 0}
-.im footer{text-align:center;color:var(--x2);font-size:3.2mm;margin-top:1.6mm;border-top:.3mm solid var(--x2);padding-top:1.4mm}.im .haz{font-size:2.6mm;color:#666}
+.im footer{text-align:center;color:var(--x2);font-size:3.8mm;margin-top:1.6mm;border-top:.3mm solid var(--x2);padding-top:1.4mm}.im .haz{font-size:3mm;color:#666}
 #oku .mk1,#oku .mk2,#oku .mkb,#oku .im .r2,#oku .im .r3,#oku .im .r4i{display:block}#oku .im .pey{columns:2}#oku .mk .pi,#oku .mk .sus{max-width:40%;margin:3mm auto}#oku .im,#oku .mk{font-size:1rem}#oku .mk h2{font-size:2rem}#oku .mk h3{font-size:1.3rem}#oku .mk p,#oku .mk li{font-size:1rem}#oku .im .ar{font-size:1.4rem}#oku .im .ar2{font-size:1.7rem}#oku .im .kay{font-size:.8rem}#oku .im h3{font-size:1.05rem}#oku .mk .kare{grid-template-columns:repeat(3,3rem);grid-auto-rows:3rem;margin:3mm 0}
+
+/* sarmal bulmaca */
+.bulm{--x1:var(--ki,#C0392B);--x2:var(--ha,#2C4A7A);color:#1B1F22;font:400 4mm/1.4 Arimo,var(--gv)}
+.yk .bulm{--x1:#C0392B;--x2:#2C4A7A}
+.bulm header{text-align:center}.bulm h2{font:400 15mm/1 'Abril Fatface',Gloock,serif;color:var(--x1);text-transform:uppercase;letter-spacing:.01em}
+.bulm .bal{font:700 5mm/1.2 Tinos,serif;font-style:italic;color:var(--x2);text-transform:uppercase;margin:2mm 0 1.4mm}
+.bulm header p:last-child{font:italic 4.2mm/1.35 Tinos,serif;max-width:165mm;margin:0 auto}
+.biz{display:grid;grid-template-columns:repeat(14,11.4mm);grid-template-rows:repeat(13,11.4mm);justify-content:center;margin:6mm 0 5mm;position:relative}
+.biz i{margin:.5mm;border:.4mm solid #1B1F22;border-radius:1.8mm;background:#fff;display:grid;place-items:center;font:700 italic 5.4mm/1 Tinos,serif}
+.biz i.h{border-radius:50%;background:#EDE3F7;border-color:#5B3E86;color:#1B1F22}
+.yk .biz i.h{background:#F3DCE6;border-color:#B0476F}
+.biz .bok{place-self:center;color:var(--x1);font-size:7mm;transform:rotate(0deg)}
+.biz .bic{place-self:center;text-align:center;font:400 9mm/1.1 'Abril Fatface',Gloock,serif;color:var(--x2);transform:rotate(-6deg)}
+.bip{list-style:none;margin:0;padding:0;columns:2;column-gap:8mm;font:400 4mm/1.35 Tinos,serif}
+.bip li{break-inside:avoid;display:flex;gap:2.4mm;align-items:baseline;margin:0 0 1.8mm}
+.bip i{flex:none;width:6.6mm;height:6.6mm;border-radius:50%;border:.35mm solid #1B1F22;background:#F3DCE6;display:inline-grid;place-items:center;font:700 italic 3.8mm/1 Tinos,serif;position:relative;top:1mm}
+/* kur'an bilgi kartları */
+.kurk{--x1:var(--ki,#A3262A);--x2:var(--ha,#B58A3C);color:#1B1F22}
+.yk .kurk{--x1:#A3262A;--x2:#B58A3C}
+.kurk header{text-align:center;padding-bottom:4mm;border-bottom:.5mm solid var(--x2);margin-bottom:5mm;position:relative}
+.kurk .okk{font:700 3.2mm/1 Arimo,var(--gv);letter-spacing:.08em;text-transform:uppercase;color:var(--x2)}
+.kurk h2{font:700 11.5mm/1.05 Prompt,var(--bf);color:#8A6A2E;text-transform:uppercase;margin-top:2mm;letter-spacing:.02em}
+.yk .kurk h2{color:#9A7631}
+.kkr{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm 6mm}
+.kkr section{border:.35mm solid var(--x2);border-radius:3mm;padding:3.4mm 3.4mm 3.8mm;text-align:center;background:#fff;position:relative}
+.kkr section::before{content:'';position:absolute;left:50%;top:-1.6mm;width:3mm;height:3mm;background:var(--x2);transform:translateX(-50%) rotate(45deg)}
+.kkr h3{font:700 4.3mm/1.2 Prompt,var(--bf);color:var(--x1);margin:0 0 1.8mm}
+.kkr p{font:500 3.9mm/1.38 Arimo,var(--gv)}.kkr b{color:var(--x1)}
+.kurk .kayn{text-align:center;font:400 2.9mm/1 Arimo,var(--gv);color:#777;margin-top:5mm}
+#oku .biz{grid-template-columns:repeat(14,1fr);grid-template-rows:none;grid-auto-rows:6.2vw}#oku .biz i{font-size:3.4vw;border-width:1px}#oku .bip{columns:1;font-size:1rem}#oku .bulm h2{font-size:2rem}#oku .kkr{grid-template-columns:1fr}#oku .kkr p{font-size:1rem}#oku .kkr h3{font-size:1.1rem}#oku .kurk h2{font-size:1.6rem}#oku .im{font-size:1rem}#oku .biz .bic{font-size:5vw}
+.im2{font-size:4.15mm;line-height:1.42}.im2 .ulu td{font-size:3.9mm}.im2 .kay{font-size:3.2mm}.im2 .pey li{margin:2.2mm 0}.im2 .kut{padding:2.6mm 3mm}.im2 .r5 p{margin:3.4mm 0!important}
+.kkr p{font-size:4.25mm}.kkr h3{font-size:4.7mm}.kkr section{padding:4.4mm 3.6mm 4.8mm}

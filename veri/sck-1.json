@@ -276,12 +276,7 @@
  "matBaslik": "Matematik Köşesi",
  "gulBaslik": "Gülelim, Düşünelim",
  "imanBaslik": "Bilgi Seli",
- "kuranBaslik": "Kur’an-ı Kerim’i Tanıyalım",
- "arkaIcBaslik": "Senin de sesin yankılansın",
- "arkaIcMetin": [
-  "Yazın, şiiriniz, resminiz ya da fotoğrafınız bir sonraki sayımızda yer alabilir. Çalışmalarınızı Türkçe öğretmenlerimize teslim edin.",
-  "Dergimizin internet sürümünü okumak için kodu telefonunuzla okutun."
- ],
+ "kuranBaslik": "Kur’an-ı Kerim’i Tanıyorum",
  "g": {
   "kapak": {
    "src": "gorsel/yanki/kapak.jpg",
@@ -436,12 +431,6 @@
    "src": "gorsel/yanki/okur.jpg",
    "y": 35
   },
-  "bulmaca": {
-   "src": "gorsel/yanki/bulmaca.jpg"
-  },
-  "kuran": {
-   "src": "gorsel/yanki/kuran.jpg"
-  },
   "gul0": {
    "src": "gorsel/yanki/gul1.jpg"
   },
@@ -461,5 +450,5 @@
    "src": "gorsel/yanki/gul6.jpg"
   }
  },
- "zaman": "2026-12-11T13:00:00Z"
+ "zaman": "2026-12-11T19:30:00Z"
 }

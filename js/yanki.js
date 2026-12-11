@@ -44,12 +44,12 @@ const YP=[
  {t:()=>al('sanalBaslik'),f:()=>YS(19,YZ('#FAF4E6')+K(10,11,190,0,T('sanalBaslik','Başlık'),'ysb')+K(8,22,195,163,YM('sanalMetin','Yazı (üst bölüm)','ysm'))+K(8,188,124,93,YM('sanalMetin2','Yazı (alt bölüm)','ysm'))+R(139,202.7,58,65.3,'sanal','Yazarın fotoğrafı','yr4'))},
  {t:()=>al('sanalBaslik'),f:()=>YS(20,YZ('#FAF4E6')+K(12,8,190,214,YM('sanalMetin3','Yazının devamı','ysm'))+K(128,226,72,0,AB('sanalYazan','sanalGorev'),'ysimza')+YB(-3,271.5,216,.5,'#222')+[[1,2,229,78,60,-8],[2,100,226,72,56,5]].map(([i,x,y,w,h,a])=>`<div class="k ydan" style="${mm(x,y,w,h)}transform:rotate(${a}deg)">${G('sanal'+i,'Etkinlik fotoğrafı')}<img src="gorsel/yanki/dantel.png" alt=""></div>`).join(''))},
  {t:()=>al('tarihBaslik'),f:()=>YS(21,YZ('linear-gradient(90deg,#C8F8DA,#93B4FF)')+K(10,4,190,0,T('tarihBaslik','Başlık'),'ytrb')+K(9,14,194,81,YM('tarihMetin','Yazı (üst)','ytr'))+K(9,98,106,93,YM('tarihMetin2','Yazı (fotoğraf yanı)','ytr'))+R(120.6,97,68.4,83,'tarih','Yazarın fotoğrafı','yr6')+K(9,193,194,72,YM('tarihMetin3','Yazı (alt)','ytr'))+K(117,266,60,0,AB('tarihYazan','tarihGorev'),'ytrimza'))},
- {t:()=>al('bulmacaBaslik'),f:()=>YS(22,YZ('#FAF4E6')+R(-3,-3,216,303,'bulmaca','Bulmaca sayfası','ytam'),'tam')},
+ {t:()=>al('bulmacaBaslik'),f:()=>YS(22,YZ('#FFF7EC')+K(10,9,190,281,BUL(),'bilgi1'))},
  {t:()=>al('matBaslik'),f:()=>YS(23,YZ('#FCE48A')+K(10,9,190,280,MATH(),'bilgi1'))},
  {t:()=>al('gulBaslik'),f:()=>YS(24,YZ('#FAF4E6')+YK(10,3,T('gulBaslik','Başlık'),'ygb',190)+[[-1,24,101,114,-2],[98,27,109,132,2],[-1,138,123,85,0],[142,159,67.5,69.6,5],[11,218,85.5,76.6,-3],[101.6,213,94,79,4]].map(([x,y,w,h,a],i)=>`<figure class="k r ygul" style="${mm(x,y,w,h)}transform:rotate(${a}deg)">${G('gul'+i,'Karikatür')}</figure>`).join(''))},
- {t:()=>al('imanBaslik'),f:()=>YS(25,YZ('#FFFDF8')+K(10,7,190,284,IMAN(),'bilgi1'))},
- {t:()=>al('kuranBaslik'),f:()=>YS(26,YZ('#fff')+R(-3,-3,216,303,'kuran','Bilgi sayfası','ytam'),'tam')},
- {f:()=>YS(27,YZ('#FAF3E6')+K(20,56,170,0,T('arkaIcBaslik','Başlık'),'yaib')+K(35,96,140,56,YM('arkaIcMetin','Metin','yaim'))+K(85,160,40,40,QR(),'yqr')+K(15,232,180,0,`${kac(I.o.ad)}<br>${T('o.adres','Okul adresi')}<br>${T('o.tel','Telefon')}<br>${T('o.site','İnternet sitesi')}`,'yadres'))},
+ {t:()=>al('imanBaslik'),f:()=>YS(25,YZ('#FFFDF8')+K(10,7,190,284,`<div class="im">${IMAN1()}</div>`,'bilgi1'))},
+ {t:()=>al('imanBaslik'),f:()=>YS(26,YZ('#FFFDF8')+K(10,7,190,284,`<div class="im im2">${IMAN2()}</div>`,'bilgi1'))},
+ {t:()=>al('kuranBaslik'),f:()=>YS(27,YZ('#FFFAEE')+K(10,8,190,282,KUR(),'bilgi1'))},
  {f:()=>YS(28,YZ('#B65A55')+YB(-3,-3,216,96,'#FBF4E4')+YK(13,4,T('o.dergi','Dergi adı'),'ymark',160)+K(13,49.5,180,0,T('kapakSoz','Kapak sözü'),'ysoz')+K(13,60.5,180,0,T('o.kapakAlt','Kapakta okulun adı'),'yokul')+`<div class="k ylogo buyuk" style="${mm(77,118,56,87)}">${G('o:logo','Okul logosu')}</div>`+K(15,222,180,0,`${kac(I.o.ad)}<br>${T('o.yer','İlçe, il')}`,'yarka')+K(15,262,180,0,`${kac(I.tarih)}, Sayı ${I.no}`,'yarka2'),'kapak')}
 ];
 const YTOC=()=>{const o=[];YP.forEach((p,i)=>{if(!p.t)return;const a=String(p.t()||'').trim();if(!a)return;const s=o.at(-1);if(s&&s.a===a&&s.b===i)s.b=i+1;else o.push({a,s:i+1,b:i+1})});return o.map(x=>[x.s===x.b?x.s-2:`${x.s-2}-${x.b-2}`,a(x.a),x.s]);function a(s){return s.toLocaleUpperCase('tr')}};
@@ -72,8 +72,8 @@ ${Y(17,'Bir şiir',`${FG('siir1','Şiir görseli')}${B2('siir1.ad','Şiirin adı
 ${Y(18,'',`${FG('anla','Yazı görseli')}${B2('anlaBaslik','Başlık')}${P('anlaMetin','Yazı')}<p class="yazan">${AB('anlaYazan','anlaGorev')}</p>`,dolu(I.anlaMetin))}
 ${Y(19,'',`${B2('sanalBaslik','Başlık')}${P('sanalMetin','Yazı')}${FG('sanal','Yazarın fotoğrafı')}${P('sanalMetin2','Yazı')}${P('sanalMetin3','Yazı')}<p class="yazan">${AB('sanalYazan','sanalGorev')}</p>${FG('sanal1','Fotoğraf')}${FG('sanal2','Fotoğraf')}`,dolu(I.sanalMetin))}
 ${Y(21,'',`${B2('tarihBaslik','Başlık')}${FG('tarih','Yazarın fotoğrafı')}${P('tarihMetin','Yazı')}${P('tarihMetin2','Yazı')}${P('tarihMetin3','Yazı')}<p class="yazan">${AB('tarihYazan','tarihGorev')}</p>`,dolu(I.tarihMetin))}
-${Y(23,'',MATH())}${Y(25,'',IMAN())}${[[22,'bulmaca','bulmacaBaslik'],[26,'kuran','kuranBaslik']].map(([n,g,b])=>Y(n,'',`${B2(b,'Başlık')}${FG(g,'Sayfa görseli','','tam')}`,varG(g))).join('')}
+${Y(22,'',BUL())}${Y(23,'',MATH())}${Y(25,'',IMAN())}${Y(27,'',KUR())}
 ${Y(24,'',`${B2('gulBaslik','Başlık')}${[0,1,2,3,4,5].map(i=>FG('gul'+i,'Karikatür')).join('')}`)}
-<footer>${B2('arkaIcBaslik','Başlık')}${P('arkaIcMetin','Metin')}<h3>Künye</h3>${kunyeH()}<p class="kk">${T('o.kunyeNot','Künye notu')}</p><p class="kk">${kac(I.o.ad)}<br>${T('o.adres','Okul adresi')}<br>${T('o.tel','Telefon')}</p><p class="kk">© Mehmet Karadeniz, ${kac(I.yil)}</p></footer></div>`};
+<footer><h3>Künye</h3>${kunyeH()}<p class="kk">${T('o.kunyeNot','Künye notu')}</p><p class="kk">${kac(I.o.ad)}<br>${T('o.adres','Okul adresi')}<br>${T('o.tel','Telefon')}</p><p class="kk">© Mehmet Karadeniz, ${kac(I.yil)}</p></footer></div>`};
 Object.values(TASARIM).forEach(t=>t.onizle??=11);
 TASARIM.yanki={ad:'Yankı',acik:'Okulun ilk sayısı: krem, kırmızı, bol fotoğraf',renk:'kirmizi',font:['400 20px Gloock','400 20px "Abril Fatface"','400 20px Bungee','700 20px Prompt','400 20px Arimo','700 20px Arimo','400 20px Tinos','700 20px Tinos','400 20px "Comic Relief"','700 20px "Comic Relief"'],sayfa:{},liste:YP.map(p=>p.f),oku:yOKU,onizle:6};
