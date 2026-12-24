@@ -96,7 +96,7 @@ COL={4,5,6,9,12,16,19,23,24,26,27,28,29,30,32};GOM={1,20,21,36};ATLA={34,35}
 def txt(rs):return''.join(r['characters'] for r in rs)
 def para(e,first):
   rs=e['textRegions'];f=rs[0]['formatting'];s=txt(rs).strip();fs=f['fontSize'];bold=f['fontWeight']=='bold'
-  if not s or s=='“':return'',first
+  if s in('','“',':)','?'):return'',first  # süs baloncukları okuma görünümüne girmez
   k=pal(rs)
   if k=='y' and fs>=40 or (i in(25,31) and re.fullmatch(r'\d{1,2}',s)):return'',first
   if k=='y':return f'<p class="cimza">{esc(s)}</p>',first
