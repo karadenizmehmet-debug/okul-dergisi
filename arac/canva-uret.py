@@ -43,10 +43,11 @@ def tst(rs):
 def bleed(e):
   l,t,w,h=e['left'],e['top'],e['width'],e['height'];r,b=l+w,t+h;B=11.4
   if w<3 or h<3:return l,t,w,h
-  if l<=0:l-=B
-  if t<=0:t-=B
-  if r>=793.5:r+=B
-  if b>=1122.5:b+=B
+  # kenara dayanan ya da Canva'da 12 px dışarı taşan öğeler tam 3 mm taşma payına getirilir
+  if -13<l<=0:l=-B
+  if -13<t<=0:t=-B
+  if 793.5<=r<807:r=794+B
+  if 1122.5<=b<1140:b=1123+B
   return l,t,r-l,b-t
 kn=0
 def el(e):
@@ -68,9 +69,14 @@ def el(e):
     m=media(e);b=m['imageBox'];k=max(W/e['width'],H/e['height']);a=(m.get('altText')or{}).get('text')or''
     bw,bh=b['width']*k,b['height']*k;x=(b['left']+b['width']/2-e['width']/2)*k+W/2-bw/2;y=(b['top']+b['height']/2-e['height']/2)*k+H/2-bh/2
     x=min(0,max(x,W-bw));y=min(0,max(y,H-bh))
+    # sayfanın üstünden taşan görsel yazdırırken kırpılmıyor; kırpmayı object-fit ile yap
+    ims=f'left:{n(x)}px;top:{n(y)}px;width:{n(bw)}px;height:{n(bh)}px'
+    if T_+y<-14 and min(bw/W,bh/H)<1.01:
+      yuz=lambda q,a:n(100*q/a) if abs(a)>.01 else '50'
+      ims=f'left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:{yuz(x,W-bw)}% {yuz(y,H-bh)}%'
     st=e['stroke'];bo=f'box-shadow:inset 0 0 0 {n(st["weight"])}px {st["color"]["color"]};' if st['weight'] else ''
     if IM.get(m['mediaId']) in YUVAR:bo+=f'border-radius:{YUVAR[IM[m["mediaId"]]]}px;'
-    return f'<b style="{pos}{bo}"><img src="{src(m["mediaId"])}" alt="{html.escape(a)}" style="left:{n(x)}px;top:{n(y)}px;width:{n(bw)}px;height:{n(bh)}px"></b>'
+    return f'<b style="{pos}{bo}"><img src="{src(m["mediaId"])}" alt="{html.escape(a)}" style="{ims}"></b>'
   ps=e['paths'];p=ps[0];d=p['d'];box=d=='M 0 0 H 100 V 100 H 0 Z';circ=d.startswith('M 50 0 A 50 50')and d.count('A')==2
   rs=[r for c in e['textContents'] for r in c['textRegions']];tx=''
   if ''.join(r['characters'] for r in rs).strip():tx=f'<p class="c{pal(rs)}" style="{tst(rs)}">{spans(rs)}</p>'
