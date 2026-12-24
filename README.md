@@ -5,7 +5,7 @@ Adres: https://karadenizmehmet-debug.github.io/okul-dergisi/
 
 - `veri/liste.json`: okullar ve yayındaki sayılar
 - `veri/<okul>-<no>.json`: bir sayının yazıları ve görsel listesi
-- `js/sayfalar.js`: 24 basılı sayfa (A4 + 3 mm taşma), `js/oku.js`: telefon görünümü
+- `js/sayfalar.js`: 24 basılı sayfa (A4 + 3 mm taşma)
 - `js/tasarim.js`: on tasarım; her birinin kapağı, sayfa düzenleri, yazı tipi ve rengi
 - `js/depo.js`: cihazdaki taslaklar, yedek ve yayınlama, `js/panel.js`: düzenleme pencereleri
 - Sürüm artırırken `js/app.js` içindeki `APP_VERSION`, `sw.js` içindeki `CACHE` ve `index.html` içindeki `?v=` birlikte değişir.
