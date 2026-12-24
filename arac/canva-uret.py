@@ -8,7 +8,7 @@ import math
 def lh(f):return math.floor(f['fontSize']*f['lineHeight']+1e-6) if f['lineHeight']>1.0 else f['fontSize']*f['lineHeight']
 Y='gorsel/yanki/'
 IM=dict(MAHd7KwRqUo='bina',MAHc2zmv6a8='logo',MAGruCuHVns='mars',MAHd7FAmclA='guvercin',MAHd7MLHGO4='hikaye',MAHd7IMoLtg='bayrak',MAHeni74Wn8='manzara',MAG2ywhT9C8='sema',MAHdVv34PJU='okur',MAGvTFWUJV0='gungor',MAGrk0kTgs0='karakas',MAGrjUt9yYg='sehit',MAHc8MFpEXU='pekmezci',MAHc8rrs1hw='oyun1',MAHc8l6rfVc='oyun2',MAHc2rmSna8='kadro',MAG9KtmWO4Q='kitap2',MAG9KpqJIu8='kitap3',MAG9KrgWYlc='kitap1',MAGrumEA2RM='gul1',MAGrumaQxjk='gul2',MAGrutyYtKY='gul5',MAGrunK71n4='gul4',MAGrujiD4OE='gul6',MAGruq6M_='gul3')
-IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye',MAHeokbqnNI='destek-basegmez',MAHeopoGhA4='destek-yaman')
+IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye',MAHeooQY9RQ='destek-basegmez-orta',MAHeopoGhA4='destek-yaman')
 OKU={'bant-kabe':'kabe-oku','bant-kubbe':'kubbe-oku','bant-kuran':'kuran-oku','bant-bayrak':'bayrak-oku','bant-suleymaniye':'suleymaniye-oku'}
 IM['MAHc259-Gng']='mudur';IM['MAGruq6M-00']='gul3'
 def media(e):return (e.get('fill')or{}).get('media')
