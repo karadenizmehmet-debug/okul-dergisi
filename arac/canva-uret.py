@@ -8,6 +8,8 @@ import math
 def lh(f):return math.floor(f['fontSize']*f['lineHeight']+1e-6) if f['lineHeight']>1.0 else f['fontSize']*f['lineHeight']
 Y='gorsel/yanki/'
 IM=dict(MAHd7KwRqUo='bina',MAHc2zmv6a8='logo',MAGruCuHVns='mars',MAHd7FAmclA='guvercin',MAHd7MLHGO4='hikaye',MAHd7IMoLtg='bayrak',MAHeni74Wn8='manzara',MAG2ywhT9C8='sema',MAHdVv34PJU='okur',MAGvTFWUJV0='gungor',MAGrk0kTgs0='karakas',MAGrjUt9yYg='sehit',MAHc8MFpEXU='pekmezci',MAHc8rrs1hw='oyun1',MAHc8l6rfVc='oyun2',MAHc2rmSna8='kadro',MAG9KtmWO4Q='kitap2',MAG9KpqJIu8='kitap3',MAG9KrgWYlc='kitap1',MAGrumEA2RM='gul1',MAGrumaQxjk='gul2',MAGrutyYtKY='gul5',MAGrunK71n4='gul4',MAGrujiD4OE='gul6',MAGruq6M_='gul3')
+IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran')
+OKU={'bant-kabe':'kabe-oku','bant-kubbe':'kubbe-oku','bant-kuran':'kuran-oku'}
 IM['MAHc259-Gng']='mudur';IM['MAGruq6M-00']='gul3'
 def media(e):return (e.get('fill')or{}).get('media')
 for pg,ns in{10:['okul01','okul00','okul02','okul04','okul03','okul05'],11:['okul06','okul07','okul08','okul09','okul12','okul11','okul13','okul10'],13:['etk00','etk01','etk02','etk03','etk04'],14:['etk05','etk06','etk07','etk08','etk09','etk10'],15:['etk11','etk13','etk12','etk14','etk15','etk16']}.items():
@@ -66,6 +68,7 @@ def el(e):
     bw,bh=b['width']*k,b['height']*k;x=(b['left']+b['width']/2-e['width']/2)*k+W/2-bw/2;y=(b['top']+b['height']/2-e['height']/2)*k+H/2-bh/2
     x=min(0,max(x,W-bw));y=min(0,max(y,H-bh))
     st=e['stroke'];bo=f'box-shadow:inset 0 0 0 {n(st["weight"])}px {st["color"]["color"]};' if st['weight'] else ''
+    if i in(31,33):bo+='border-radius:10px;'  # Canva okuması yuvarlatmayı vermiyor
     return f'<b style="{pos}{bo}"><img src="{src(m["mediaId"])}" alt="{html.escape(a)}" style="left:{n(x)}px;top:{n(y)}px;width:{n(bw)}px;height:{n(bh)}px"></b>'
   ps=e['paths'];p=ps[0];d=p['d'];box=d=='M 0 0 H 100 V 100 H 0 Z';circ=d.startswith('M 50 0 A 50 50')and d.count('A')==2
   rs=[r for c in e['textContents'] for r in c['textRegions']];tx=''
@@ -138,6 +141,12 @@ for i,p in enumerate(P,1):
   for t in [e for e in E if e['type']=='text']:
     for m in ims:
       if inside(t,m) and i in(10,11,13,14,15):cap[id(m)]=txt(t['textRegions']);E.remove(t);break
+  # görselin altındaki küçük yazı ve kapak fotoğrafının künyesi resim yazısıdır
+  for t in [e for e in E if e['type']=='text']:
+    if t['textRegions'][0]['formatting']['fontSize']>9.6:continue
+    for m in ims:
+      alti=0<=t['top']-m['top']-m['height']<14 and abs(t['left']-m['left'])<4
+      if alti or i in(23,24,25,30) and 'otoğraf' in txt(t['textRegions']):cap[id(m)]=txt(t['textRegions']);E.remove(t);break
   def row(l):
     o=[];
     for e in sorted(l,key=lambda e:e['top']):
@@ -184,7 +193,8 @@ for i,p in enumerate(P,1):
     if e['type']=='rect':
       c=cap.get(id(e));m=media(e)['mediaId']
       if m=='MAHc2zmv6a8':continue
-      h+=f'<figure{" class=ckit" if i==17 else ""}><img src="{src(m)}" alt="{esc(c or "")}" loading="lazy">'+(f'<figcaption>{esc(c)}</figcaption>' if c else'')+'</figure>'
+      s_=src(m);a_=IM.get(m);s_=Y+OKU[a_]+'.jpg' if a_ in OKU else s_
+      h+=f'<figure{" class=ckit" if i==17 else ""}><img src="{s_}" alt="{esc((media(e).get("altText")or{}).get("text") or c or "")}" loading="lazy">'+(f'<figcaption>{esc(c)}</figcaption>' if c else'')+'</figure>'
     else:
       a,first=para(e,first);h+=a
   k=f'<p class="kicker">{esc(tab)}</p>' if tab and tab!=last else'';last=tab
