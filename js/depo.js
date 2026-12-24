@@ -20,6 +20,8 @@ const yukle=async()=>{let l={okullar:[],sayilar:[]},hata=0;try{l=await getir('ve
   else{const a=k.slice(5),y=SY.get(a);if(y&&!v.degisti&&(v.zaman||'')<y.yayin)continue;SY.set(a,{m:{okul:v.okul,no:v.no,tarih:v.tarih},v,yayin:y?.yayin,yeni:!!(y&&v.degisti&&y.yayin>(v.temel||''))})}}for(const[k,o]of OK)if(!o.degisti)ASIL.set(k,yalin(o));return hata};const ASIL=new Map;
 const resimAc=async o=>{for(const g of Object.values(o?.g||{}))if(g?.src&&!g.src.startsWith('gorsel/')&&!RES.has(g.src)){const b=await okuR(g.src.replace(/^img:/,'')).catch(()=>null);if(b)RES.set(g.src,URL.createObjectURL(b))}};
 const sayiVer=async a=>{const s=SY.get(a);if(!s)return null;if(!s.v){s.v=await getir(`veri/${a}.json`)}else if(s.yeni){const v=s.v;v.taban??=v.temel===ILK?await getir(`veri/ilk/${a}.json`).catch(()=>null):null;if(v.taban){const u=await getir(`veri/${a}.json`);cakisma=0;s.v=birlesKayit(v,u);s.eski=false;await yazK('sayi:'+a,s.v);bildir(cakisma?`Yeni eklenenler alındı. ${cakisma} yer iki tarafta da değişmişti, senin yazdığın kaldı.`:'Yeni eklenenler senin değişikliklerinle birleştirildi.')}else s.eski=true;s.yeni=false}
+ /* Canva'daki son hâl geldi: cihazdaki eski taslak bir kez yeni tasarıma geçer, yazıları korunur; sonra seçilen tasarım kalır */
+ if(a==='sck-1'&&!hal('canvaGecis')){if(s.v.tasarim!=='canva'){s.v.tasarim='canva';s.v.renk='turkuaz';if(s.v.degisti)await yazK('sayi:'+a,s.v).catch(()=>{})}halK('canvaGecis','1')}
  if(!s.v.degisti)s.asil=yalin(s.v);await resimAc(s.v);await resimAc(OK.get(s.m.okul));return s.v};
 const birlestir=v=>({...v,o:OK.get(v.okul)});
 const BOS=(okul,no,tarih,yil,tasarim,renk)=>({okul,no,tarih,yil,tasarim,renk,g:{},h0:{},h1:{},h2:{},h3:{},h4:{},siir0:{},siir1:{},resim:[],kelimeler:[],kapakYan:[]});
