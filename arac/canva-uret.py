@@ -8,7 +8,7 @@ import math
 def lh(f):return math.floor(f['fontSize']*f['lineHeight']+1e-6) if f['lineHeight']>1.0 else f['fontSize']*f['lineHeight']
 Y='gorsel/yanki/'
 IM=dict(MAHd7KwRqUo='bina',MAHc2zmv6a8='logo',MAGruCuHVns='mars',MAHd7FAmclA='guvercin',MAHd7MLHGO4='hikaye',MAHd7IMoLtg='bayrak',MAHeni74Wn8='manzara',MAG2ywhT9C8='sema',MAHdVv34PJU='okur',MAGvTFWUJV0='gungor',MAGrk0kTgs0='karakas',MAGrjUt9yYg='sehit',MAHc8MFpEXU='pekmezci',MAHc8rrs1hw='oyun1',MAHc8l6rfVc='oyun2',MAHc2rmSna8='kadro',MAG9KtmWO4Q='kitap2',MAG9KpqJIu8='kitap3',MAG9KrgWYlc='kitap1',MAGrumEA2RM='gul1',MAGrumaQxjk='gul2',MAGrutyYtKY='gul5',MAGrunK71n4='gul4',MAGrujiD4OE='gul6',MAGruq6M_='gul3')
-IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye')
+IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye',MAHeokbqnNI='destek-basegmez',MAHeopoGhA4='destek-yaman')
 OKU={'bant-kabe':'kabe-oku','bant-kubbe':'kubbe-oku','bant-kuran':'kuran-oku','bant-bayrak':'bayrak-oku','bant-suleymaniye':'suleymaniye-oku'}
 IM['MAHc259-Gng']='mudur';IM['MAGruq6M-00']='gul3'
 def media(e):return (e.get('fill')or{}).get('media')
@@ -94,7 +94,7 @@ for e,no in nums:
   pages[2]+=f'<a data-git="{no}" style="left:380px;top:{n(e["top"]-6)}px;width:366px;height:38px"></a>'
 nav.append((32,'İmam Hatiplerin Hikâyesi','1913’ten günümüze bir eğitim yolculuğu'));pages[2]+='<a data-git="32" style="left:48px;top:790px;width:300px;height:108px"></a>'
 # --- telefonda okuma ---
-COL={4,5,6,9,12,16,19,23,24,26,27,28,29,30,32};GOM={1,20,21,36};ATLA={34,35}
+COL={4,5,6,9,12,16,19,23,24,26,27,28,29,30,32};GOM={1,20,21,36};ATLA={35}
 def txt(rs):return''.join(r['characters'] for r in rs)
 def para(e,first):
   rs=e['textRegions'];f=rs[0]['formatting'];s=txt(rs).strip();fs=f['fontSize'];bold=f['fontWeight']=='bold'
@@ -124,6 +124,13 @@ def inside(a,b):return b['left']-2<=a['left'] and a['left']+a['width']<=b['left'
 oku=[];last=''
 for i,p in enumerate(P,1):
   if i in ATLA:continue
+  if i==34:  # destekçiler: fotoğraf, firma adı, teşekkür
+    h='';ms=sorted([e for e in p['elements'] if e['type']=='rect'],key=lambda e:e['top'])
+    for m in ms:
+      ad=media(m)['altText']['text']
+      ts=[txt(e['textRegions']) for e in sorted(p['elements'],key=lambda e:e['top']) if e['type']=='text' and m['top']<=e['top']<m['top']+m['height']]
+      h+=f'<figure><img src="{src(media(m)["mediaId"])}" alt="{esc(ad)}" loading="lazy"></figure><h3>{esc(ad)}</h3><p>{esc(ts[-1].replace(chr(10)," "))}</p>'
+    oku.append(f'<article id="b34"><p class="kicker">SPONSOR</p><h2>Destekçilerimiz</h2>{h}</article>');last='SPONSOR';continue
   if i in GOM:oku.append(f'<article id="b{i}" class="cgom"><div class="cvg">@@{i}@@</div></article>');continue
   if i==3:
     oku.append('<article id="b3"><h2>İçindekiler</h2><nav>'+''.join(f'<button data-git="{a}"><b>{a:02d}</b><span><strong>{esc(b)}</strong>{esc(c)}</span></button>' for a,b,c in nav)+'</nav></article>');continue
