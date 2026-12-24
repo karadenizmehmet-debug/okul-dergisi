@@ -9,7 +9,7 @@ def lh(f):return math.floor(f['fontSize']*f['lineHeight']+1e-6) if f['lineHeight
 Y='gorsel/yanki/'
 IM=dict(MAHd7KwRqUo='bina',MAHc2zmv6a8='logo',MAGruCuHVns='mars',MAHd7FAmclA='guvercin',MAHd7MLHGO4='hikaye',MAHd7IMoLtg='bayrak',MAHeni74Wn8='manzara',MAG2ywhT9C8='sema',MAHdVv34PJU='okur',MAGvTFWUJV0='gungor',MAGrk0kTgs0='karakas',MAGrjUt9yYg='sehit',MAHc8MFpEXU='pekmezci',MAHc8rrs1hw='oyun1',MAHc8l6rfVc='oyun2',MAHc2rmSna8='kadro',MAG9KtmWO4Q='kitap2',MAG9KpqJIu8='kitap3',MAG9KrgWYlc='kitap1',MAGrumEA2RM='gul1',MAGrumaQxjk='gul2',MAGrutyYtKY='gul5',MAGrunK71n4='gul4',MAGrujiD4OE='gul6',MAGruq6M_='gul3')
 IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye',MAHeooQY9RQ='destek-basegmez-orta',MAHeopoGhA4='destek-yaman')
-IM.update(MAHeo0dL6GE='kemer-kubbe',MAHeo1HhfQE='orta-kuran',MAHeox6Atd4='alt-bayrak',MAHeo_E3Y1Q='okul-orta',MAHeo3GTGP4='dikey-suleymaniye')
+IM.update(MAHeo0dL6GE='kemer-kubbe',MAHeo1HhfQE='orta-kuran',MAHeox6Atd4='alt-bayrak',MAHeo_E3Y1Q='okul-orta',MAHepXTsu3I='celal-hoca')
 PNG={'kemer-kubbe'};YUVAR={'okul-orta':14}  # köşe yuvarlaklığı Canva okumasında gelmiyor
 IM['MAHc259-Gng']='mudur';IM['MAGruq6M-00']='gul3'
 def media(e):return (e.get('fill')or{}).get('media')
