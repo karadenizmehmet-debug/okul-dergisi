@@ -1,4 +1,4 @@
-const APP_VERSION='0.7.0',kok=document.documentElement,MMP=96/25.4;let N=SAYFALAR.length;
+const APP_VERSION='0.8.0',kok=document.documentElement,MMP=96/25.4;let N=SAYFALAR.length;
 const hal=k=>{try{return localStorage.getItem(k)}catch{return null}},halK=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 $('#surum').textContent='v'+APP_VERSION;
 const ayS='<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5Z"/>',gunS='<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>';
@@ -22,7 +22,7 @@ $('#geri').onclick=()=>adimla(-1);$('#ileri').onclick=()=>adimla(1);$('#surgu').
 addEventListener('keydown',e=>{if(pen.open)return;if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('[data-y],[data-g]')&&duzen){e.preventDefault();return e.target.click()}if(kip!=='dergi'||$('#dergi').hidden||e.target.matches('input,textarea'))return;if(e.key==='ArrowRight')adimla(1);if(e.key==='ArrowLeft')adimla(-1)});
 let bx=null;sahne.addEventListener('pointerdown',e=>bx=e.clientX);sahne.addEventListener('pointerup',e=>{if(tek||bx===null||visualViewport?.scale>1.05)return;const d=e.clientX-bx;bx=null;if(Math.abs(d)>40)adimla(d<0?1:-1);else if(!duzen&&!e.target.closest('[data-git]')&&Math.abs(d)<6&&!String(getSelection()))adimla(e.clientX>innerWidth/2?1:-1)});
 /* --- okuma --- */
-const okuKur=()=>{const y=scrollY;$('#oku').innerHTML=OKU();sigdir($('#oku'));scrollTo({top:y,behavior:'instant'})};
+const okuKur=()=>{const y=scrollY;$('#oku').innerHTML=OKU();sigdir($('#oku'));cvSig();scrollTo({top:y,behavior:'instant'})};
 const gor2=k=>{pc=k==='pc';if(pc)k='dergi';kip=k;sahne.classList.toggle('pc',pc);$('#dergi').hidden=k!=='dergi';$('#oku').hidden=k!=='oku';$('#kDergi').ariaPressed=k==='dergi'&&!pc;$('#kPc').ariaPressed=pc;$('#kOku').ariaPressed=k==='oku';if(k==='oku'){sahne.innerHTML='';tek=null;okuKur()}else{$('#oku').innerHTML='';kur(true)}};
 $('#kPc').onclick=()=>{gor2('pc');halK('gorunum','pc');if(innerWidth<innerHeight)bildir('PC görünümü. Büyütmek için iki parmağını aç ya da telefonu yan çevir.')};visualViewport?.addEventListener('resize',()=>sahne.classList.toggle('yakin',visualViewport.scale>1.05));
 $('#kDergi').onclick=()=>{gor2('dergi');halK('gorunum','dergi')};$('#kOku').onclick=()=>{gor2('oku');scrollTo(0,0);halK('gorunum','oku')};
@@ -51,7 +51,7 @@ $('#raf').onclick=async e=>{const b=e.target.closest('button');if(!b)return;cons
  if(d.sil){const s=SY.get(d.sil);sor(s.yayin?'Yayındakine dön':'Taslağı sil',`${s.m.no}. sayıda bu cihazda yaptığın değişiklikler silinir. Geri alınamaz.`,s.yayin?'Değişiklikleri sil':'Sil',async()=>{try{await silK('sayi:'+d.sil);await yukle();raf()}catch(h){hataGoster(h)}})}};
 $('#don').onclick=()=>{location.hash=I?I.okul:'okullar'};
 const duzenYap=v=>{duzen=v;document.body.classList.toggle('duz',v);$('#kalem').ariaPressed=v;$('#kalem').title=$('#kalem').ariaLabel=v?'Düzenlemeyi kapat':'Düzenle';halK('duzen',v?1:'')};
-$('#kalem').onclick=()=>{duzenYap(!duzen);I?tazele():raf();if(duzen&&I)bildir('Değiştirmek istediğin yazıya veya fotoğrafa dokun')};
+$('#kalem').onclick=()=>{duzenYap(!duzen);I?tazele():raf();if(duzen&&I)bildir(I.tasarim==='canva'?'Bu sayının sayfaları Canva’dan geliyor. Değişikliği Canva’da yap.':'Değiştirmek istediğin yazıya veya fotoğrafa dokun')};
 const yol=async()=>{const h=location.hash.slice(1),m=/^([a-z0-9]+)-(\d+)$/.exec(h);if(pen.open)kapat();if(m&&SY.has(h)){try{const v=await sayiVer(h);await fontYukle(v.tasarim);I=birlestir(v);rafOkul=m[1];halK('okul',rafOkul);$('#raf').hidden=true;sayfa=1;avB={};suB={};baslik();scrollTo(0,0);gor2(hal('gorunum')||(innerWidth<700?'oku':'dergi'));cubuk()}catch{bildir('Bu sayı açılamadı. İnternet bağlantını kontrol et.');rafOkul=m[1];raf()}return}
  rafOkul=OK.has(h)?h:h==='okullar'?'':OK.has(hal('okul'))&&!h?hal('okul'):'';if(OK.has(h))halK('okul',h);scrollTo(0,0);raf()};
 (async()=>{duzenYap(!!hal('duzen'));const h=await yukle().catch(()=>1);await document.fonts.ready;if(h)bildir('Yayındaki sayılar alınamadı. İnternet bağlantını kontrol et.');addEventListener('hashchange',yol);yol()})();

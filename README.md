@@ -25,3 +25,7 @@ Panel ile repo aynı anda değişebilir; panel iki tarafı alan alan birleştiri
 5. `veri/ilk/` klasörüne dokunma: v0.3.0 taslaklarını birleştirmek için gerekli.
 
 Sayfa ve alan adlarının karşılığı `js/sayfalar.js` içinde (`T('alan')`, `M('alan')`, `R(..., 'çerçeve')`).
+
+## Canva'dan gelen sayı
+
+`sck-1` sayısı `canva` tasarımını kullanır: sayfalar `js/canva.js` içindedir ve Canva'daki tasarımdan üretilir, elle değiştirilmez. Değişiklik önce Canva'da yapılır, sonra dosya `arac/canva-uret.py` ile yeniden üretilir: `python3 arac/canva-uret.py canva.json` (`canva.json`: Canva bağlayıcısının `read-design` çıktısı). Yeni görsel eklenirse betikteki görsel eşlemesine ve `gorsel/yanki/` klasörüne eklenir. Ardından sürüm ve `zaman` alanları artırılır.
