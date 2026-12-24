@@ -9,13 +9,15 @@ def lh(f):return math.floor(f['fontSize']*f['lineHeight']+1e-6) if f['lineHeight
 Y='gorsel/yanki/'
 IM=dict(MAHd7KwRqUo='bina',MAHc2zmv6a8='logo',MAGruCuHVns='mars',MAHd7FAmclA='guvercin',MAHd7MLHGO4='hikaye',MAHd7IMoLtg='bayrak',MAHeni74Wn8='manzara',MAG2ywhT9C8='sema',MAHdVv34PJU='okur',MAGvTFWUJV0='gungor',MAGrk0kTgs0='karakas',MAGrjUt9yYg='sehit',MAHc8MFpEXU='pekmezci',MAHc8rrs1hw='oyun1',MAHc8l6rfVc='oyun2',MAHc2rmSna8='kadro',MAG9KtmWO4Q='kitap2',MAG9KpqJIu8='kitap3',MAG9KrgWYlc='kitap1',MAGrumEA2RM='gul1',MAGrumaQxjk='gul2',MAGrutyYtKY='gul5',MAGrunK71n4='gul4',MAGrujiD4OE='gul6',MAGruq6M_='gul3')
 IM.update(MAHeoiRXZKw='kopru',MAHeogm3seA='anit',MAHeoqGkX9A='mushaf',MAHeog9LQQA='bant-kabe',MAHeonO7V5c='bant-kubbe',MAHeoihGwNE='bant-kuran',MAHeokzC2pE='bant-bayrak',MAHeosSLVr4='bant-suleymaniye',MAHeooQY9RQ='destek-basegmez-orta',MAHeopoGhA4='destek-yaman')
-OKU={'bant-kabe':'kabe-oku','bant-kubbe':'kubbe-oku','bant-kuran':'kuran-oku','bant-bayrak':'bayrak-oku','bant-suleymaniye':'suleymaniye-oku'}
+IM.update(MAHeo0dL6GE='kemer-kubbe',MAHeo1HhfQE='orta-kuran',MAHeox6Atd4='alt-bayrak',MAHeo_E3Y1Q='okul-orta',MAHeo3GTGP4='dikey-suleymaniye')
+OKU={'bant-kabe':'kabe-oku','bant-kubbe':'kubbe-oku','bant-kuran':'kuran-oku','bant-bayrak':'bayrak-oku','bant-suleymaniye':'suleymaniye-oku','kemer-kubbe':'kubbe-oku','orta-kuran':'kuran-oku','alt-bayrak':'bayrak-oku','dikey-suleymaniye':'suleymaniye-oku'}
+PNG={'kemer-kubbe'};YUVAR={'okul-orta':14}  # köşe yuvarlaklığı Canva okumasında gelmiyor
 IM['MAHc259-Gng']='mudur';IM['MAGruq6M-00']='gul3'
 def media(e):return (e.get('fill')or{}).get('media')
 for pg,ns in{10:['okul01','okul00','okul02','okul04','okul03','okul05'],11:['okul06','okul07','okul08','okul09','okul12','okul11','okul13','okul10'],13:['etk00','etk01','etk02','etk03','etk04'],14:['etk05','etk06','etk07','etk08','etk09','etk10'],15:['etk11','etk13','etk12','etk14','etk15','etk16']}.items():
   l=[e for e in P[pg-1]['elements'] if media(e)];l.sort(key=lambda e:(round(e['top']),e['left']))
   for e,n in zip(l,ns,strict=True):IM[media(e)['mediaId']]=n
-def src(m):return 'gorsel/okul-bina-icindekiler.jpg' if m=='MAHd7FYWato' else Y+IM[m]+'.jpg'
+def src(m):return 'gorsel/okul-bina-icindekiler.jpg' if m=='MAHd7FYWato' else Y+IM[m]+('.png' if IM[m] in PNG else '.jpg')
 FN={'YAFdtQi73Xs':'m','YAFdJt8dAY0':'o','YAHNdTKbNkE':'y','YALBs2ploWQ':'c','YACgEZ1cb1Q':'a'}
 n=lambda v:('%.2f'%v).rstrip('0').rstrip('.') or '0'
 esc=lambda s:html.escape(s,quote=False)
@@ -68,6 +70,7 @@ def el(e):
     bw,bh=b['width']*k,b['height']*k;x=(b['left']+b['width']/2-e['width']/2)*k+W/2-bw/2;y=(b['top']+b['height']/2-e['height']/2)*k+H/2-bh/2
     x=min(0,max(x,W-bw));y=min(0,max(y,H-bh))
     st=e['stroke'];bo=f'box-shadow:inset 0 0 0 {n(st["weight"])}px {st["color"]["color"]};' if st['weight'] else ''
+    if IM.get(m['mediaId']) in YUVAR:bo+=f'border-radius:{YUVAR[IM[m["mediaId"]]]}px;'
     return f'<b style="{pos}{bo}"><img src="{src(m["mediaId"])}" alt="{html.escape(a)}" style="left:{n(x)}px;top:{n(y)}px;width:{n(bw)}px;height:{n(bh)}px"></b>'
   ps=e['paths'];p=ps[0];d=p['d'];box=d=='M 0 0 H 100 V 100 H 0 Z';circ=d.startswith('M 50 0 A 50 50')and d.count('A')==2
   rs=[r for c in e['textContents'] for r in c['textRegions']];tx=''
@@ -134,6 +137,7 @@ for i,p in enumerate(P,1):
   if i in GOM:oku.append(f'<article id="b{i}" class="cgom"><div class="cvg">@@{i}@@</div></article>');continue
   if i==3:
     oku.append('<article id="b3"><h2>İçindekiler</h2><nav>'+''.join(f'<button data-git="{a}"><b>{a:02d}</b><span><strong>{esc(b)}</strong>{esc(c)}</span></button>' for a,b,c in nav)+'</nav></article>');continue
+  kunye=lambda e:e['type']=='text' and i in(23,24,25,30,31,33) and e['textRegions'][0]['formatting']['fontSize']<=9.6 and re.search('Foto(ğraf|:)|fotoğraf',txt(e['textRegions']))
   E=[];tab=''
   for e in p['elements']:
     if e['type']=='shape':
@@ -141,7 +145,7 @@ for i,p in enumerate(P,1):
       if not txt(rs).strip():continue
       if e['top']==0 and e['height']==44:tab=txt(rs);continue
       e={**e,'type':'text','textRegions':rs}
-    if e['type'] not in('text','rect') or e['top']>1040:continue
+    if e['type'] not in('text','rect') or e['top']>1040 and not kunye(e):continue
     E.append(e)
   ims=[e for e in E if e['type']=='rect'];cap={}
   for t in [e for e in E if e['type']=='text']:
@@ -152,7 +156,7 @@ for i,p in enumerate(P,1):
     if t['textRegions'][0]['formatting']['fontSize']>9.6:continue
     for m in ims:
       alti=0<=t['top']-m['top']-m['height']<14 and abs(t['left']-m['left'])<4
-      if alti or i in(23,24,25,30,31,33) and re.search('Foto(ğraf|:)|fotoğraf',txt(t['textRegions'])):cap[id(m)]=txt(t['textRegions']);E.remove(t);break
+      if alti or kunye(t):cap[id(m)]=txt(t['textRegions']);E.remove(t);break
   def row(l):
     o=[];
     for e in sorted(l,key=lambda e:e['top']):
@@ -189,7 +193,7 @@ for i,p in enumerate(P,1):
       j=next(n for n,e in enumerate(out) if e['top']>500);out[j:j]=c
     else:out+=c
   # yazar/konu görseli başlığın hemen altına
-  erk=[e for e in out if e['type']=='rect' and e['top']<260 and i in(5,12,16,28)]
+  erk=[e for e in out if e['type']=='rect' and (e['top']<260 and i in(5,12,16,28) or i in(24,25,31,33))]
   first=True;h=''
   # başlık öne
   big=[e for e in out if e['type']=='text' and pal(e['textRegions'])=='m' and e['textRegions'][0]['formatting']['fontSize']>=26 and e['top']<420 and len(txt(e['textRegions']))<70]
